@@ -1,0 +1,14 @@
+# Private/reference material that should not be pushed to GitHub
+/Literature/
+/Paper/
+/CADRA_end_to_end.md
+/CADRA_scope_and_validation_spec.md
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Generated Python and Jupyter cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
