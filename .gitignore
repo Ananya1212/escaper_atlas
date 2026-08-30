@@ -1,18 +1,20 @@
-# Private/reference material that should not be pushed to GitHub
-/Literature/
-/Paper/
-/CADRA_end_to_end.md
-/CADRA_scope_and_validation_spec.md
+# Root allowlist: only the reproducible project assets below are versioned
+/*
+!/.gitignore
+!/README.md
+!/environment.yml
+!/Figures/
+!/cell_lines_analysis/
 
-# Large source datasets and reference PDFs (kept locally, not versioned)
+# Local-only analysis inputs, references, and internal notes
 /cell_lines_analysis/nips/
 /Figures/generated/figure_[1-4]_full.png
-
-# macOS metadata
-.DS_Store
-**/.DS_Store
 
 # Generated Python and Jupyter cache files
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
