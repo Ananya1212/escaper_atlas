@@ -1,0 +1,2 @@
+nutlin_p53_rho,sens_pctneg_std0.05,sens_meanrho_std0.05,sens_pctneg_std0.1,sens_meanrho_std0.1,sens_pctneg_std0.15,sens_meanrho_std0.15,downsample_mean_corr,escape_vs_respmag_mean,escape_sens_mean,respmag_sens_mean,opposite_sign_frac,predictability_auc,predictability_frac_above_chance
+-0.539,72.7,-0.153,70.0,-0.144,62.5,-0.144,0.917,-0.763,-0.137,0.135,0.667,0.557,0.833

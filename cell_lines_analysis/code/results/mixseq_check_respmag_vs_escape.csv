@@ -1,0 +1,15 @@
+drug,n,rho_escape_vs_respmag,rho_escape_sens,rho_respmag_sens
+AZD5591,68,,0.105,-0.089
+AZD5591,77,-0.967,,
+Afatinib,61,,-0.223,0.251
+Afatinib,65,-0.957,,
+Dabrafenib,89,,0.077,-0.024
+Dabrafenib,94,-0.966,,
+Everolimus,60,,-0.022,0.051
+Everolimus,70,-0.933,,
+Navitoclax,85,,0.008,0.001
+Navitoclax,87,-0.974,,
+Nutlin,24,-0.956,-0.474,0.578
+Taselisib,57,,-0.247,0.185
+Taselisib,60,-0.932,,
+Trametinib_e1,24,-0.925,-0.384,0.468

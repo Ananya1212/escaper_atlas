@@ -1,0 +1,4 @@
+line,seed,n_treated_escapers,base,flip_true,flip_random,flip_wrong,flip_p53,flip_xline_K562,flip_xline_MCF7,flip_xline_A549
+A549,0,1047,1.0,0.1452,0.0124,0.0067,0.0401,0.0888,0.0793,
+K562,0,639,1.0,0.0595,0.0047,0.0,0.0016,,0.025,0.025
+MCF7,0,2544,1.0,0.1789,0.0047,0.0071,0.0401,0.1289,,0.0739

@@ -1,0 +1,742 @@
+line,drug,dose,pathway,n,escaper_frac
+K562,(+)-JQ1,0.001,Epigenetic regulation,85,0.9176470588235294
+K562,(+)-JQ1,0.01,Epigenetic regulation,100,0.94
+K562,(+)-JQ1,0.1,Epigenetic regulation,87,0.8850574712643678
+K562,(+)-JQ1,1.0,Epigenetic regulation,101,0.9405940594059405
+K562,2-Methoxyestradiol,0.001,HIF signaling,78,0.9102564102564102
+K562,2-Methoxyestradiol,0.01,HIF signaling,116,0.9310344827586207
+K562,2-Methoxyestradiol,0.1,HIF signaling,94,0.8936170212765957
+K562,2-Methoxyestradiol,1.0,HIF signaling,54,0.7962962962962963
+K562,A-366,0.001,Epigenetic regulation,100,0.94
+K562,A-366,0.01,Epigenetic regulation,94,0.9148936170212766
+K562,A-366,0.1,Epigenetic regulation,160,0.90625
+K562,A-366,1.0,Epigenetic regulation,172,0.9069767441860465
+K562,ABT-737,0.001,Apoptotic regulation,92,0.8695652173913043
+K562,ABT-737,0.01,Apoptotic regulation,114,0.9210526315789473
+K562,ABT-737,0.1,Apoptotic regulation,112,0.9375
+K562,ABT-737,1.0,Apoptotic regulation,145,0.9586206896551724
+K562,AC480,0.001,Tyrosine kinase signaling,82,0.8536585365853658
+K562,AC480,0.01,Tyrosine kinase signaling,99,0.8383838383838383
+K562,AC480,0.1,Tyrosine kinase signaling,175,0.9142857142857143
+K562,AC480,1.0,Tyrosine kinase signaling,120,0.9166666666666666
+K562,AG-14361,0.001,DNA damage & DNA repair,84,0.8809523809523809
+K562,AG-14361,0.01,DNA damage & DNA repair,114,0.9210526315789473
+K562,AG-14361,0.1,DNA damage & DNA repair,138,0.9057971014492754
+K562,AG-14361,1.0,DNA damage & DNA repair,177,0.864406779661017
+K562,AG-490,0.001,Tyrosine kinase signaling,95,0.8631578947368421
+K562,AG-490,0.01,Tyrosine kinase signaling,112,0.9107142857142857
+K562,AG-490,0.1,Tyrosine kinase signaling,182,0.9010989010989011
+K562,AG-490,1.0,Tyrosine kinase signaling,193,0.8652849740932642
+K562,AICAR,0.001,PKC signaling,80,0.9125
+K562,AICAR,0.01,PKC signaling,125,0.92
+K562,AICAR,0.1,PKC signaling,145,0.8758620689655172
+K562,AICAR,1.0,PKC signaling,204,0.8529411764705882
+K562,AMG-900,0.001,Cell cycle regulation,76,0.868421052631579
+K562,AMG-900,0.01,Cell cycle regulation,88,0.8863636363636364
+K562,AMG-900,0.1,Cell cycle regulation,130,0.9
+K562,AMG-900,1.0,Cell cycle regulation,151,0.9139072847682119
+K562,AR-42,0.001,Epigenetic regulation,94,0.8829787234042553
+K562,AR-42,0.01,Epigenetic regulation,78,0.8846153846153846
+K562,AR-42,0.1,Epigenetic regulation,57,0.38596491228070173
+K562,AR-42,1.0,Epigenetic regulation,58,0.1724137931034483
+K562,AT9283,0.001,JAK/STAT signaling,77,0.8441558441558441
+K562,AT9283,0.01,JAK/STAT signaling,83,0.9156626506024096
+K562,AT9283,0.1,JAK/STAT signaling,74,0.918918918918919
+K562,AT9283,1.0,JAK/STAT signaling,69,0.9710144927536232
+K562,AZ,0.001,JAK/STAT signaling,89,0.8651685393258427
+K562,AZ,0.01,JAK/STAT signaling,118,0.8728813559322034
+K562,AZ,0.1,JAK/STAT signaling,101,0.8712871287128713
+K562,AZ,1.0,JAK/STAT signaling,109,0.7981651376146789
+K562,AZD1480,0.001,JAK/STAT signaling,100,0.9
+K562,AZD1480,0.01,JAK/STAT signaling,108,0.9259259259259259
+K562,AZD1480,0.1,JAK/STAT signaling,124,0.8790322580645161
+K562,AZD1480,1.0,JAK/STAT signaling,78,0.9487179487179487
+K562,Abexinostat,0.001,Epigenetic regulation,72,0.8333333333333334
+K562,Abexinostat,0.01,Epigenetic regulation,79,0.7974683544303798
+K562,Abexinostat,0.1,Epigenetic regulation,74,0.12162162162162163
+K562,Abexinostat,1.0,Epigenetic regulation,57,0.17543859649122806
+K562,Alendronate,0.001,Metabolic regulation,119,0.9243697478991597
+K562,Alendronate,0.01,Metabolic regulation,110,0.9363636363636364
+K562,Alendronate,0.1,Metabolic regulation,131,0.9236641221374046
+K562,Alendronate,1.0,Metabolic regulation,201,0.9104477611940298
+K562,Alisertib,0.001,Cell cycle regulation,36,0.8333333333333334
+K562,Alisertib,0.01,Cell cycle regulation,72,0.8611111111111112
+K562,Alisertib,0.1,Cell cycle regulation,117,0.905982905982906
+K562,Alisertib,1.0,Cell cycle regulation,92,0.7934782608695652
+K562,Altretamine,0.001,DNA damage & DNA repair,96,0.8645833333333334
+K562,Altretamine,0.01,DNA damage & DNA repair,126,0.9365079365079365
+K562,Altretamine,0.1,DNA damage & DNA repair,180,0.9166666666666666
+K562,Altretamine,1.0,DNA damage & DNA repair,158,0.9050632911392406
+K562,Alvespimycin,0.001,Protein folding & Protein degradation,88,0.8522727272727273
+K562,Alvespimycin,0.01,Protein folding & Protein degradation,52,0.8461538461538461
+K562,Alvespimycin,0.1,Protein folding & Protein degradation,74,0.7567567567567568
+K562,Alvespimycin,1.0,Protein folding & Protein degradation,81,0.654320987654321
+K562,Aminoglutethimide,0.001,Metabolic regulation,101,0.9306930693069307
+K562,Aminoglutethimide,0.01,Metabolic regulation,117,0.9316239316239316
+K562,Aminoglutethimide,0.1,Metabolic regulation,167,0.9101796407185628
+K562,Aminoglutethimide,1.0,Metabolic regulation,211,0.9004739336492891
+K562,Amisulpride,0.001,Neuronal signaling,117,0.9145299145299145
+K562,Amisulpride,0.01,Neuronal signaling,113,0.8495575221238938
+K562,Amisulpride,0.1,Neuronal signaling,170,0.888235294117647
+K562,Amisulpride,1.0,Neuronal signaling,224,0.8839285714285714
+K562,Anacardic,0.001,Epigenetic regulation,92,0.9456521739130435
+K562,Anacardic,0.01,Epigenetic regulation,112,0.9196428571428571
+K562,Anacardic,0.1,Epigenetic regulation,131,0.9083969465648855
+K562,Anacardic,1.0,Epigenetic regulation,164,0.8719512195121951
+K562,Andarine,0.001,Nuclear receptor signaling,81,0.8395061728395061
+K562,Andarine,0.01,Nuclear receptor signaling,118,0.8983050847457628
+K562,Andarine,0.1,Nuclear receptor signaling,153,0.8758169934640523
+K562,Andarine,1.0,Nuclear receptor signaling,208,0.8605769230769231
+K562,Aurora,0.001,Cell cycle regulation,90,0.9111111111111111
+K562,Aurora,0.01,Cell cycle regulation,111,0.918918918918919
+K562,Aurora,0.1,Cell cycle regulation,164,0.8963414634146342
+K562,Aurora,1.0,Cell cycle regulation,115,0.9130434782608695
+K562,Avagacestat,0.001,Protein folding & Protein degradation,92,0.9456521739130435
+K562,Avagacestat,0.01,Protein folding & Protein degradation,109,0.908256880733945
+K562,Avagacestat,0.1,Protein folding & Protein degradation,145,0.8827586206896552
+K562,Avagacestat,1.0,Protein folding & Protein degradation,135,0.9111111111111111
+K562,Azacitidine,0.001,Epigenetic regulation,88,0.9318181818181818
+K562,Azacitidine,0.01,Epigenetic regulation,87,0.9080459770114943
+K562,Azacitidine,0.1,Epigenetic regulation,104,0.9326923076923077
+K562,Azacitidine,1.0,Epigenetic regulation,153,0.8823529411764706
+K562,BMS-265246,0.001,Cell cycle regulation,100,0.94
+K562,BMS-265246,0.01,Cell cycle regulation,115,0.8782608695652174
+K562,BMS-265246,0.1,Cell cycle regulation,158,0.930379746835443
+K562,BMS-265246,1.0,Cell cycle regulation,155,0.896774193548387
+K562,BMS-536924,0.001,Tyrosine kinase signaling,90,0.9333333333333333
+K562,BMS-536924,0.01,Tyrosine kinase signaling,119,0.8739495798319328
+K562,BMS-536924,0.1,Tyrosine kinase signaling,188,0.8936170212765957
+K562,BMS-536924,1.0,Tyrosine kinase signaling,165,0.9212121212121213
+K562,BMS-754807,0.001,Tyrosine kinase signaling,88,0.8522727272727273
+K562,BMS-754807,0.01,Tyrosine kinase signaling,125,0.896
+K562,BMS-754807,0.1,Tyrosine kinase signaling,161,0.906832298136646
+K562,BMS-754807,1.0,Tyrosine kinase signaling,159,0.8805031446540881
+K562,BMS-911543,0.001,JAK/STAT signaling,70,0.9
+K562,BMS-911543,0.01,JAK/STAT signaling,94,0.8723404255319149
+K562,BMS-911543,0.1,JAK/STAT signaling,150,0.9
+K562,BMS-911543,1.0,JAK/STAT signaling,194,0.9175257731958762
+K562,BRD4770,0.001,Epigenetic regulation,99,0.8282828282828283
+K562,BRD4770,0.01,Epigenetic regulation,96,0.9270833333333334
+K562,BRD4770,0.1,Epigenetic regulation,139,0.8561151079136691
+K562,BRD4770,1.0,Epigenetic regulation,157,0.910828025477707
+K562,Barasertib,0.001,Cell cycle regulation,66,0.8787878787878788
+K562,Barasertib,0.01,Cell cycle regulation,73,0.8082191780821918
+K562,Barasertib,0.1,Cell cycle regulation,99,0.8282828282828283
+K562,Barasertib,1.0,Cell cycle regulation,140,0.8928571428571429
+K562,Baricitinib,0.001,JAK/STAT signaling,89,0.9325842696629213
+K562,Baricitinib,0.01,JAK/STAT signaling,97,0.9072164948453608
+K562,Baricitinib,0.1,JAK/STAT signaling,174,0.9022988505747126
+K562,Baricitinib,1.0,JAK/STAT signaling,203,0.8719211822660099
+K562,Belinostat,0.001,Epigenetic regulation,85,0.9529411764705882
+K562,Belinostat,0.01,Epigenetic regulation,108,0.9166666666666666
+K562,Belinostat,0.1,Epigenetic regulation,127,0.7716535433070866
+K562,Belinostat,1.0,Epigenetic regulation,47,0.19148936170212766
+K562,Bisindolylmaleimide,0.001,PKC signaling,96,0.90625
+K562,Bisindolylmaleimide,0.01,PKC signaling,97,0.8969072164948454
+K562,Bisindolylmaleimide,0.1,PKC signaling,138,0.9202898550724637
+K562,Bosutinib,0.001,Tyrosine kinase signaling,75,0.8933333333333333
+K562,Bosutinib,0.01,Tyrosine kinase signaling,65,0.6
+K562,Bosutinib,0.1,Tyrosine kinase signaling,51,0.6666666666666666
+K562,Bosutinib,1.0,Tyrosine kinase signaling,40,0.85
+K562,Busulfan,0.001,DNA damage & DNA repair,101,0.9504950495049505
+K562,Busulfan,0.01,DNA damage & DNA repair,125,0.888
+K562,Busulfan,0.1,DNA damage & DNA repair,197,0.9289340101522843
+K562,Busulfan,1.0,DNA damage & DNA repair,205,0.9170731707317074
+K562,CEP-33779,0.001,JAK/STAT signaling,99,0.8888888888888888
+K562,CEP-33779,0.01,JAK/STAT signaling,92,0.9347826086956522
+K562,CEP-33779,0.1,JAK/STAT signaling,149,0.912751677852349
+K562,CEP-33779,1.0,JAK/STAT signaling,169,0.9112426035502958
+K562,CUDC-101,0.001,Epigenetic regulation,105,0.8857142857142857
+K562,CUDC-101,0.01,Epigenetic regulation,90,0.9
+K562,CUDC-101,0.1,Epigenetic regulation,112,0.8482142857142857
+K562,CUDC-101,1.0,Epigenetic regulation,51,0.1568627450980392
+K562,CUDC-907,0.001,Epigenetic regulation,44,0.36363636363636365
+K562,CUDC-907,0.01,Epigenetic regulation,30,0.3333333333333333
+K562,CUDC-907,0.1,Epigenetic regulation,57,0.15789473684210525
+K562,CYC116,0.001,Cell cycle regulation,88,0.9318181818181818
+K562,CYC116,0.01,Cell cycle regulation,102,0.8921568627450981
+K562,CYC116,0.1,Cell cycle regulation,156,0.9230769230769231
+K562,CYC116,1.0,Cell cycle regulation,138,0.9202898550724637
+K562,Capecitabine,0.001,DNA damage & DNA repair,94,0.9574468085106383
+K562,Capecitabine,0.01,DNA damage & DNA repair,115,0.9565217391304348
+K562,Capecitabine,0.1,DNA damage & DNA repair,163,0.9263803680981595
+K562,Capecitabine,1.0,DNA damage & DNA repair,230,0.9
+K562,Carmofur,0.001,DNA damage & DNA repair,106,0.8584905660377359
+K562,Carmofur,0.01,DNA damage & DNA repair,109,0.8899082568807339
+K562,Carmofur,0.1,DNA damage & DNA repair,181,0.9171270718232044
+K562,Carmofur,1.0,DNA damage & DNA repair,213,0.9014084507042254
+K562,Cediranib,0.001,Tyrosine kinase signaling,99,0.898989898989899
+K562,Cediranib,0.01,Tyrosine kinase signaling,131,0.916030534351145
+K562,Cediranib,0.1,Tyrosine kinase signaling,169,0.9349112426035503
+K562,Cediranib,1.0,Tyrosine kinase signaling,85,0.9176470588235294
+K562,Celecoxib,0.001,Other,70,0.8142857142857143
+K562,Celecoxib,0.01,Other,107,0.9065420560747663
+K562,Celecoxib,0.1,Other,172,0.8372093023255814
+K562,Celecoxib,1.0,Other,206,0.8786407766990292
+K562,Cerdulatinib,0.001,JAK/STAT signaling,112,0.9107142857142857
+K562,Cerdulatinib,0.01,JAK/STAT signaling,114,0.9298245614035088
+K562,Cerdulatinib,0.1,JAK/STAT signaling,148,0.8986486486486487
+K562,Cerdulatinib,1.0,JAK/STAT signaling,157,0.910828025477707
+K562,Cimetidine,0.001,Other,82,0.9024390243902439
+K562,Cimetidine,0.01,Other,109,0.926605504587156
+K562,Cimetidine,0.1,Other,140,0.9142857142857143
+K562,Cimetidine,1.0,Other,177,0.8870056497175142
+K562,Clevudine,0.001,DNA damage & DNA repair,94,0.851063829787234
+K562,Clevudine,0.01,DNA damage & DNA repair,104,0.9134615384615384
+K562,Clevudine,0.1,DNA damage & DNA repair,148,0.9324324324324325
+K562,Clevudine,1.0,DNA damage & DNA repair,188,0.925531914893617
+K562,Costunolide,0.001,JAK/STAT signaling,111,0.954954954954955
+K562,Costunolide,0.01,JAK/STAT signaling,138,0.9565217391304348
+K562,Costunolide,0.1,JAK/STAT signaling,146,0.9452054794520548
+K562,Costunolide,1.0,JAK/STAT signaling,197,0.8527918781725888
+K562,Crizotinib,0.001,Tyrosine kinase signaling,89,0.9213483146067416
+K562,Crizotinib,0.01,Tyrosine kinase signaling,99,0.8686868686868687
+K562,Crizotinib,0.1,Tyrosine kinase signaling,83,0.8433734939759037
+K562,Crizotinib,1.0,Tyrosine kinase signaling,61,0.6557377049180327
+K562,Curcumin,0.001,Other,105,0.9047619047619048
+K562,Curcumin,0.01,Other,91,0.9230769230769231
+K562,Curcumin,0.1,Other,161,0.9316770186335404
+K562,Curcumin,1.0,Other,193,0.9015544041450777
+K562,Cyclocytidine,0.001,DNA damage & DNA repair,89,0.9325842696629213
+K562,Cyclocytidine,0.01,DNA damage & DNA repair,118,0.9322033898305084
+K562,Cyclocytidine,0.1,DNA damage & DNA repair,134,0.8880597014925373
+K562,Cyclocytidine,1.0,DNA damage & DNA repair,174,0.9022988505747126
+K562,Dacinostat,0.001,Epigenetic regulation,51,0.5294117647058824
+K562,Dacinostat,0.01,Epigenetic regulation,53,0.24528301886792453
+K562,Dacinostat,0.1,Epigenetic regulation,70,0.1
+K562,Dacinostat,1.0,Epigenetic regulation,62,0.0967741935483871
+K562,Danusertib,0.001,Cell cycle regulation,72,0.875
+K562,Danusertib,0.01,Cell cycle regulation,64,0.84375
+K562,Danusertib,0.1,Cell cycle regulation,73,0.726027397260274
+K562,Danusertib,1.0,Cell cycle regulation,93,0.6774193548387096
+K562,Daphnetin,0.001,Antioxidant,102,0.9215686274509803
+K562,Daphnetin,0.01,Antioxidant,104,0.8846153846153846
+K562,Daphnetin,0.1,Antioxidant,150,0.9133333333333333
+K562,Daphnetin,1.0,Antioxidant,147,0.8979591836734694
+K562,Dasatinib,0.001,Tyrosine kinase signaling,44,0.4772727272727273
+K562,Dasatinib,0.01,Tyrosine kinase signaling,62,0.5967741935483871
+K562,Dasatinib,0.1,Tyrosine kinase signaling,65,0.5846153846153846
+K562,Dasatinib,1.0,Tyrosine kinase signaling,81,0.7530864197530864
+K562,Decitabine,0.001,Epigenetic regulation,88,0.8863636363636364
+K562,Decitabine,0.01,Epigenetic regulation,101,0.8712871287128713
+K562,Decitabine,0.1,Epigenetic regulation,113,0.9292035398230089
+K562,Decitabine,1.0,Epigenetic regulation,154,0.8831168831168831
+K562,Disulfiram,0.001,Metabolic regulation,92,0.8804347826086957
+K562,Disulfiram,0.01,Metabolic regulation,118,0.8813559322033898
+K562,Disulfiram,0.1,Metabolic regulation,175,0.8971428571428571
+K562,Disulfiram,1.0,Metabolic regulation,179,0.9273743016759777
+K562,Divalproex,0.001,Epigenetic regulation,92,0.8260869565217391
+K562,Divalproex,0.01,Epigenetic regulation,95,0.8842105263157894
+K562,Divalproex,0.1,Epigenetic regulation,171,0.8596491228070176
+K562,Divalproex,1.0,Epigenetic regulation,183,0.8852459016393442
+K562,Droxinostat,0.001,Epigenetic regulation,86,0.9418604651162791
+K562,Droxinostat,0.01,Epigenetic regulation,102,0.8431372549019608
+K562,Droxinostat,0.1,Epigenetic regulation,153,0.8888888888888888
+K562,Droxinostat,1.0,Epigenetic regulation,146,0.8424657534246576
+K562,EED226,0.001,Epigenetic regulation,85,0.8705882352941177
+K562,EED226,0.01,Epigenetic regulation,105,0.8952380952380953
+K562,EED226,0.1,Epigenetic regulation,154,0.8831168831168831
+K562,EED226,1.0,Epigenetic regulation,165,0.9030303030303031
+K562,ENMD-2076,0.001,Cell cycle regulation,174,0.867816091954023
+K562,ENMD-2076,0.01,Cell cycle regulation,187,0.9090909090909091
+K562,ENMD-2076,0.1,Cell cycle regulation,212,0.8537735849056604
+K562,ENMD-2076,1.0,Cell cycle regulation,232,0.8491379310344828
+K562,Ellagic,0.001,Antioxidant,74,0.8513513513513513
+K562,Ellagic,0.01,Antioxidant,105,0.9047619047619048
+K562,Ellagic,0.1,Antioxidant,115,0.9130434782608695
+K562,Ellagic,1.0,Antioxidant,205,0.9121951219512195
+K562,Entacapone,0.001,Neuronal signaling,87,0.9540229885057471
+K562,Entacapone,0.01,Neuronal signaling,94,0.9574468085106383
+K562,Entacapone,0.1,Neuronal signaling,144,0.8888888888888888
+K562,Entacapone,1.0,Neuronal signaling,187,0.8823529411764706
+K562,Entinostat,0.001,Epigenetic regulation,78,0.8333333333333334
+K562,Entinostat,0.01,Epigenetic regulation,104,0.8653846153846154
+K562,Entinostat,0.1,Epigenetic regulation,135,0.674074074074074
+K562,Entinostat,1.0,Epigenetic regulation,86,0.19767441860465115
+K562,Enzastaurin,0.001,PKC signaling,59,0.8813559322033898
+K562,Enzastaurin,0.01,PKC signaling,101,0.8811881188118812
+K562,Enzastaurin,0.1,PKC signaling,164,0.9085365853658537
+K562,Enzastaurin,1.0,PKC signaling,133,0.8796992481203008
+K562,Epothilone,0.001,Cell cycle regulation,42,0.9285714285714286
+K562,Epothilone,0.1,Cell cycle regulation,37,0.8918918918918919
+K562,Epothilone,1.0,Cell cycle regulation,55,0.8363636363636363
+K562,FLLL32,0.001,JAK/STAT signaling,102,0.8921568627450981
+K562,FLLL32,0.01,JAK/STAT signaling,101,0.9108910891089109
+K562,FLLL32,0.1,JAK/STAT signaling,147,0.9183673469387755
+K562,FLLL32,1.0,JAK/STAT signaling,69,0.7246376811594203
+K562,Fasudil,0.001,Focal adhesion signaling,83,0.8554216867469879
+K562,Fasudil,0.01,Focal adhesion signaling,99,0.9191919191919192
+K562,Fasudil,0.1,Focal adhesion signaling,142,0.8943661971830986
+K562,Fasudil,1.0,Focal adhesion signaling,162,0.9135802469135802
+K562,Fedratinib,0.001,JAK/STAT signaling,77,0.8961038961038961
+K562,Fedratinib,0.01,JAK/STAT signaling,70,0.9285714285714286
+K562,Fedratinib,0.1,JAK/STAT signaling,102,0.9117647058823529
+K562,Fedratinib,1.0,JAK/STAT signaling,43,0.9069767441860465
+K562,Filgotinib,0.001,JAK/STAT signaling,90,0.8666666666666667
+K562,Filgotinib,0.01,JAK/STAT signaling,96,0.84375
+K562,Filgotinib,0.1,JAK/STAT signaling,142,0.9507042253521126
+K562,Filgotinib,1.0,JAK/STAT signaling,182,0.8681318681318682
+K562,Flavopiridol,0.001,Cell cycle regulation,85,0.9176470588235294
+K562,Flavopiridol,0.01,Cell cycle regulation,68,0.9558823529411765
+K562,Fluorouracil,0.001,DNA damage & DNA repair,96,0.8333333333333334
+K562,Fluorouracil,0.01,DNA damage & DNA repair,107,0.9252336448598131
+K562,Fluorouracil,0.1,DNA damage & DNA repair,152,0.9078947368421053
+K562,Fluorouracil,1.0,DNA damage & DNA repair,220,0.9409090909090909
+K562,Fulvestrant,0.001,Nuclear receptor signaling,88,0.875
+K562,Fulvestrant,0.01,Nuclear receptor signaling,116,0.896551724137931
+K562,Fulvestrant,0.1,Nuclear receptor signaling,142,0.9154929577464789
+K562,Fulvestrant,1.0,Nuclear receptor signaling,176,0.9375
+K562,G007-LK,0.001,TGF/BMP signaling,85,0.9294117647058824
+K562,G007-LK,0.01,TGF/BMP signaling,84,0.9047619047619048
+K562,G007-LK,0.1,TGF/BMP signaling,129,0.8682170542635659
+K562,G007-LK,1.0,TGF/BMP signaling,152,0.9473684210526315
+K562,GSK,0.001,Epigenetic regulation,87,0.9195402298850575
+K562,GSK,0.01,Epigenetic regulation,110,0.9454545454545454
+K562,GSK,0.1,Epigenetic regulation,166,0.8795180722891566
+K562,GSK,1.0,Epigenetic regulation,155,0.9096774193548387
+K562,GSK-LSD1,0.001,Epigenetic regulation,104,0.8461538461538461
+K562,GSK-LSD1,0.01,Epigenetic regulation,89,0.8876404494382022
+K562,GSK-LSD1,0.1,Epigenetic regulation,118,0.8559322033898306
+K562,GSK-LSD1,1.0,Epigenetic regulation,174,0.9195402298850575
+K562,GSK1070916,0.001,Cell cycle regulation,57,0.8421052631578947
+K562,GSK1070916,0.01,Cell cycle regulation,81,0.8271604938271605
+K562,GSK1070916,0.1,Cell cycle regulation,86,0.8488372093023255
+K562,GSK1070916,1.0,Cell cycle regulation,117,0.9145299145299145
+K562,Gandotinib,0.001,JAK/STAT signaling,76,0.9605263157894737
+K562,Gandotinib,0.01,JAK/STAT signaling,101,0.900990099009901
+K562,Gandotinib,0.1,JAK/STAT signaling,141,0.9078014184397163
+K562,Gandotinib,1.0,JAK/STAT signaling,146,0.910958904109589
+K562,Givinostat,0.001,Epigenetic regulation,72,0.875
+K562,Givinostat,0.01,Epigenetic regulation,91,0.7692307692307693
+K562,Givinostat,0.1,Epigenetic regulation,92,0.6413043478260869
+K562,Givinostat,1.0,Epigenetic regulation,65,0.12307692307692308
+K562,Glesatinib?(MGCD265),0.001,Tyrosine kinase signaling,95,0.9263157894736842
+K562,Glesatinib?(MGCD265),0.01,Tyrosine kinase signaling,125,0.88
+K562,Glesatinib?(MGCD265),0.1,Tyrosine kinase signaling,159,0.9119496855345912
+K562,Glesatinib?(MGCD265),1.0,Tyrosine kinase signaling,77,0.4675324675324675
+K562,Hesperadin,0.001,Cell cycle regulation,68,0.8970588235294118
+K562,Hesperadin,0.01,Cell cycle regulation,78,0.8974358974358975
+K562,Hesperadin,0.1,Cell cycle regulation,128,0.921875
+K562,Hesperadin,1.0,Cell cycle regulation,94,0.9361702127659575
+K562,INO-1001,0.001,DNA damage & DNA repair,83,0.9036144578313253
+K562,INO-1001,0.01,DNA damage & DNA repair,116,0.9396551724137931
+K562,INO-1001,0.1,DNA damage & DNA repair,164,0.9390243902439024
+K562,INO-1001,1.0,DNA damage & DNA repair,185,0.8702702702702703
+K562,IOX2,0.001,HIF signaling,90,0.9
+K562,IOX2,0.01,HIF signaling,126,0.8968253968253969
+K562,IOX2,0.1,HIF signaling,134,0.8955223880597015
+K562,IOX2,1.0,HIF signaling,190,0.868421052631579
+K562,ITSA-1,0.001,Epigenetic regulation,83,0.8795180722891566
+K562,ITSA-1,0.01,Epigenetic regulation,105,0.9714285714285714
+K562,ITSA-1,0.1,Epigenetic regulation,132,0.8863636363636364
+K562,ITSA-1,1.0,Epigenetic regulation,151,0.9006622516556292
+K562,Iniparib,0.001,DNA damage & DNA repair,67,0.8805970149253731
+K562,Iniparib,0.01,DNA damage & DNA repair,81,0.9135802469135802
+K562,Iniparib,0.1,DNA damage & DNA repair,163,0.8957055214723927
+K562,Iniparib,1.0,DNA damage & DNA repair,145,0.9172413793103448
+K562,Ivosidenib,0.001,Metabolic regulation,68,0.8970588235294118
+K562,Ivosidenib,0.01,Metabolic regulation,119,0.8823529411764706
+K562,Ivosidenib,0.1,Metabolic regulation,169,0.8875739644970414
+K562,Ivosidenib,1.0,Metabolic regulation,145,0.8827586206896552
+K562,JNJ-26854165,0.001,Apoptotic regulation,85,0.9294117647058824
+K562,JNJ-26854165,0.01,Apoptotic regulation,77,0.961038961038961
+K562,JNJ-26854165,0.1,Apoptotic regulation,159,0.9119496855345912
+K562,JNJ-26854165,1.0,Apoptotic regulation,175,0.92
+K562,JNJ-7706621,0.001,Cell cycle regulation,84,0.8333333333333334
+K562,JNJ-7706621,0.01,Cell cycle regulation,111,0.9099099099099099
+K562,JNJ-7706621,0.1,Cell cycle regulation,112,0.8839285714285714
+K562,JNJ-7706621,1.0,Cell cycle regulation,63,0.8253968253968254
+K562,KW-2449,0.001,Tyrosine kinase signaling,82,0.9024390243902439
+K562,KW-2449,0.01,Tyrosine kinase signaling,115,0.9217391304347826
+K562,KW-2449,0.1,Tyrosine kinase signaling,127,0.8976377952755905
+K562,KW-2449,1.0,Tyrosine kinase signaling,127,0.8503937007874016
+K562,Ki16425,0.001,Other,98,0.9285714285714286
+K562,Ki16425,0.01,Other,101,0.9405940594059405
+K562,Ki16425,0.1,Other,155,0.896774193548387
+K562,Ki16425,1.0,Other,182,0.9065934065934066
+K562,Ki8751,0.001,Tyrosine kinase signaling,79,0.9240506329113924
+K562,Ki8751,0.01,Tyrosine kinase signaling,102,0.8823529411764706
+K562,Ki8751,0.1,Tyrosine kinase signaling,157,0.910828025477707
+K562,Ki8751,1.0,Tyrosine kinase signaling,138,0.9202898550724637
+K562,Lapatinib,0.001,Tyrosine kinase signaling,88,0.8522727272727273
+K562,Lapatinib,0.01,Tyrosine kinase signaling,115,0.9043478260869565
+K562,Lapatinib,0.1,Tyrosine kinase signaling,125,0.896
+K562,Lapatinib,1.0,Tyrosine kinase signaling,142,0.9154929577464789
+K562,Lenalidomide,0.001,Protein folding & Protein degradation,84,0.9166666666666666
+K562,Lenalidomide,0.01,Protein folding & Protein degradation,99,0.9595959595959596
+K562,Lenalidomide,0.1,Protein folding & Protein degradation,150,0.8866666666666667
+K562,Lenalidomide,1.0,Protein folding & Protein degradation,187,0.8823529411764706
+K562,Linifanib,0.001,Tyrosine kinase signaling,88,0.875
+K562,Linifanib,0.01,Tyrosine kinase signaling,104,0.9038461538461539
+K562,Linifanib,0.1,Tyrosine kinase signaling,158,0.8924050632911392
+K562,Linifanib,1.0,Tyrosine kinase signaling,190,0.9315789473684211
+K562,Lomustine,0.001,DNA damage & DNA repair,89,0.9438202247191011
+K562,Lomustine,0.01,DNA damage & DNA repair,114,0.8947368421052632
+K562,Lomustine,0.1,DNA damage & DNA repair,149,0.8791946308724832
+K562,Lomustine,1.0,DNA damage & DNA repair,159,0.8742138364779874
+K562,Luminespib,0.001,Protein folding & Protein degradation,75,0.9066666666666666
+K562,Luminespib,0.01,Protein folding & Protein degradation,45,0.7333333333333333
+K562,Luminespib,0.1,Protein folding & Protein degradation,51,0.6862745098039216
+K562,Luminespib,1.0,Protein folding & Protein degradation,68,0.8088235294117647
+K562,M344,0.001,Epigenetic regulation,95,0.9157894736842105
+K562,M344,0.01,Epigenetic regulation,101,0.9207920792079208
+K562,M344,0.1,Epigenetic regulation,99,0.696969696969697
+K562,M344,1.0,Epigenetic regulation,43,0.13953488372093023
+K562,MC1568,0.001,Epigenetic regulation,74,0.8918918918918919
+K562,MC1568,0.01,Epigenetic regulation,103,0.912621359223301
+K562,MC1568,0.1,Epigenetic regulation,176,0.9318181818181818
+K562,MC1568,1.0,Epigenetic regulation,185,0.8972972972972973
+K562,MK-0752,0.001,Protein folding & Protein degradation,91,0.9560439560439561
+K562,MK-0752,0.01,Protein folding & Protein degradation,104,0.8942307692307693
+K562,MK-0752,0.1,Protein folding & Protein degradation,168,0.8809523809523809
+K562,MK-0752,1.0,Protein folding & Protein degradation,180,0.8777777777777778
+K562,MK-5108,0.001,Cell cycle regulation,97,0.9175257731958762
+K562,MK-5108,0.01,Cell cycle regulation,89,0.9213483146067416
+K562,MK-5108,0.1,Cell cycle regulation,132,0.8560606060606061
+K562,MK-5108,1.0,Cell cycle regulation,53,0.9245283018867925
+K562,MLN8054,0.001,Cell cycle regulation,63,0.8571428571428571
+K562,MLN8054,0.01,Cell cycle regulation,52,0.9038461538461539
+K562,MLN8054,0.1,Cell cycle regulation,109,0.8440366972477065
+K562,MLN8054,1.0,Cell cycle regulation,155,0.8774193548387097
+K562,Maraviroc,0.001,Other,66,0.8484848484848485
+K562,Maraviroc,0.01,Other,106,0.8490566037735849
+K562,Maraviroc,0.1,Other,177,0.903954802259887
+K562,Maraviroc,1.0,Other,172,0.9069767441860465
+K562,Meprednisone,0.001,Nuclear receptor signaling,82,0.8658536585365854
+K562,Meprednisone,0.01,Nuclear receptor signaling,126,0.8968253968253969
+K562,Meprednisone,0.1,Nuclear receptor signaling,157,0.9363057324840764
+K562,Meprednisone,1.0,Nuclear receptor signaling,235,0.9148936170212766
+K562,Mercaptopurine,0.001,DNA damage & DNA repair,85,0.8823529411764706
+K562,Mercaptopurine,0.01,DNA damage & DNA repair,115,0.9217391304347826
+K562,Mercaptopurine,0.1,DNA damage & DNA repair,113,0.9380530973451328
+K562,Mercaptopurine,1.0,DNA damage & DNA repair,130,0.8538461538461538
+K562,Mesna,0.001,Antioxidant,93,0.8709677419354839
+K562,Mesna,0.01,Antioxidant,127,0.8503937007874016
+K562,Mesna,0.1,Antioxidant,176,0.9090909090909091
+K562,Mesna,1.0,Antioxidant,226,0.911504424778761
+K562,Mocetinostat,0.001,Epigenetic regulation,60,0.8666666666666667
+K562,Mocetinostat,0.01,Epigenetic regulation,90,0.9
+K562,Mocetinostat,0.1,Epigenetic regulation,102,0.5784313725490197
+K562,Mocetinostat,1.0,Epigenetic regulation,58,0.22413793103448276
+K562,Momelotinib,0.001,JAK/STAT signaling,86,0.9069767441860465
+K562,Momelotinib,0.01,JAK/STAT signaling,105,0.9142857142857143
+K562,Momelotinib,0.1,JAK/STAT signaling,133,0.9172932330827067
+K562,Momelotinib,1.0,JAK/STAT signaling,119,0.9327731092436975
+K562,Motesanib,0.001,Tyrosine kinase signaling,84,0.8809523809523809
+K562,Motesanib,0.01,Tyrosine kinase signaling,123,0.9186991869918699
+K562,Motesanib,0.1,Tyrosine kinase signaling,166,0.9216867469879518
+K562,Motesanib,1.0,Tyrosine kinase signaling,180,0.8888888888888888
+K562,NVP-BSK805,0.001,JAK/STAT signaling,91,0.9230769230769231
+K562,NVP-BSK805,0.01,JAK/STAT signaling,107,0.9065420560747663
+K562,NVP-BSK805,0.1,JAK/STAT signaling,134,0.9328358208955224
+K562,NVP-BSK805,1.0,JAK/STAT signaling,113,0.9203539823008849
+K562,Navitoclax,0.001,Apoptotic regulation,78,0.9230769230769231
+K562,Navitoclax,0.01,Apoptotic regulation,109,0.9174311926605505
+K562,Navitoclax,0.1,Apoptotic regulation,141,0.9078014184397163
+K562,Navitoclax,1.0,Apoptotic regulation,32,0.875
+K562,Nilotinib,0.001,Tyrosine kinase signaling,88,0.9090909090909091
+K562,Nilotinib,0.01,Tyrosine kinase signaling,70,0.8285714285714286
+K562,Nilotinib,0.1,Tyrosine kinase signaling,69,0.6376811594202898
+K562,Nilotinib,1.0,Tyrosine kinase signaling,110,0.5181818181818182
+K562,Nintedanib,0.001,Tyrosine kinase signaling,100,0.88
+K562,Nintedanib,0.01,Tyrosine kinase signaling,100,0.9
+K562,Nintedanib,0.1,Tyrosine kinase signaling,104,0.8557692307692307
+K562,Nintedanib,1.0,Tyrosine kinase signaling,52,0.7692307692307693
+K562,Obatoclax,0.001,Apoptotic regulation,97,0.8350515463917526
+K562,Obatoclax,0.01,Apoptotic regulation,127,0.9291338582677166
+K562,Obatoclax,0.1,Apoptotic regulation,154,0.8961038961038961
+K562,Obatoclax,1.0,Apoptotic regulation,64,0.78125
+K562,Ofloxacin,0.001,Other,101,0.9108910891089109
+K562,Ofloxacin,0.01,Other,109,0.8623853211009175
+K562,Ofloxacin,0.1,Other,180,0.9222222222222223
+K562,Ofloxacin,1.0,Other,193,0.9119170984455959
+K562,PCI-34051,0.001,Epigenetic regulation,88,0.9318181818181818
+K562,PCI-34051,0.01,Epigenetic regulation,114,0.9035087719298246
+K562,PCI-34051,0.1,Epigenetic regulation,151,0.9139072847682119
+K562,PCI-34051,1.0,Epigenetic regulation,153,0.869281045751634
+K562,PD173074,0.001,Tyrosine kinase signaling,95,0.9473684210526315
+K562,PD173074,0.01,Tyrosine kinase signaling,124,0.9435483870967742
+K562,PD173074,0.1,Tyrosine kinase signaling,170,0.9058823529411765
+K562,PD173074,1.0,Tyrosine kinase signaling,166,0.927710843373494
+K562,PD98059,0.001,Tyrosine kinase signaling,93,0.8924731182795699
+K562,PD98059,0.01,Tyrosine kinase signaling,106,0.9056603773584906
+K562,PD98059,0.1,Tyrosine kinase signaling,163,0.8588957055214724
+K562,PD98059,1.0,Tyrosine kinase signaling,172,0.8837209302325582
+K562,PF-3845,0.001,Metabolic regulation,80,0.9
+K562,PF-3845,0.01,Metabolic regulation,94,0.8404255319148937
+K562,PF-3845,0.1,Metabolic regulation,141,0.9645390070921985
+K562,PF-3845,1.0,Metabolic regulation,178,0.9325842696629213
+K562,PF-573228,0.001,Focal adhesion signaling,48,0.9375
+K562,PF-573228,0.01,Focal adhesion signaling,89,0.9101123595505618
+K562,PF-573228,0.1,Focal adhesion signaling,156,0.9102564102564102
+K562,PF-573228,1.0,Focal adhesion signaling,148,0.9391891891891891
+K562,PFI-1,0.001,Epigenetic regulation,111,0.9279279279279279
+K562,PFI-1,0.01,Epigenetic regulation,125,0.904
+K562,PFI-1,0.1,Epigenetic regulation,133,0.8947368421052632
+K562,PFI-1,1.0,Epigenetic regulation,89,0.8876404494382022
+K562,PHA-680632,0.001,Cell cycle regulation,83,0.927710843373494
+K562,PHA-680632,0.01,Cell cycle regulation,94,0.9148936170212766
+K562,PHA-680632,0.1,Cell cycle regulation,105,0.8571428571428571
+K562,PHA-680632,1.0,Cell cycle regulation,81,0.6296296296296297
+K562,PJ34,0.001,DNA damage & DNA repair,96,0.9375
+K562,PJ34,0.01,DNA damage & DNA repair,112,0.9196428571428571
+K562,PJ34,0.1,DNA damage & DNA repair,162,0.9259259259259259
+K562,PJ34,1.0,DNA damage & DNA repair,147,0.9251700680272109
+K562,Panobinostat,0.001,Epigenetic regulation,61,0.5409836065573771
+K562,Panobinostat,0.01,Epigenetic regulation,46,0.32608695652173914
+K562,Panobinostat,0.1,Epigenetic regulation,48,0.14583333333333334
+K562,Panobinostat,1.0,Epigenetic regulation,51,0.11764705882352941
+K562,Patupilone,0.1,Cell cycle regulation,60,0.8666666666666667
+K562,Patupilone,1.0,Cell cycle regulation,47,0.851063829787234
+K562,Pelitinib,0.001,Tyrosine kinase signaling,92,0.9021739130434783
+K562,Pelitinib,0.01,Tyrosine kinase signaling,115,0.9478260869565217
+K562,Pelitinib,0.1,Tyrosine kinase signaling,144,0.8888888888888888
+K562,Pelitinib,1.0,Tyrosine kinase signaling,70,0.9571428571428572
+K562,Pirarubicin,0.001,DNA damage & DNA repair,72,0.875
+K562,Pirarubicin,0.01,DNA damage & DNA repair,94,0.9148936170212766
+K562,Pirarubicin,0.1,DNA damage & DNA repair,123,0.8943089430894309
+K562,Pirarubicin,1.0,DNA damage & DNA repair,130,0.9461538461538461
+K562,Pracinostat,0.001,Epigenetic regulation,89,0.8764044943820225
+K562,Pracinostat,0.01,Epigenetic regulation,85,0.7176470588235294
+K562,Pracinostat,0.1,Epigenetic regulation,73,0.4246575342465753
+K562,Pracinostat,1.0,Epigenetic regulation,65,0.16923076923076924
+K562,Prednisone,0.001,Nuclear receptor signaling,87,0.8045977011494253
+K562,Prednisone,0.01,Nuclear receptor signaling,102,0.9019607843137255
+K562,Prednisone,0.1,Nuclear receptor signaling,170,0.9058823529411765
+K562,Prednisone,1.0,Nuclear receptor signaling,187,0.9037433155080213
+K562,Quercetin,0.001,Antioxidant,77,0.9090909090909091
+K562,Quercetin,0.01,Antioxidant,101,0.900990099009901
+K562,Quercetin,0.1,Antioxidant,148,0.8581081081081081
+K562,Quercetin,1.0,Antioxidant,136,0.9117647058823529
+K562,Quisinostat,0.001,Epigenetic regulation,40,0.175
+K562,Quisinostat,0.01,Epigenetic regulation,52,0.11538461538461539
+K562,Quisinostat,0.1,Epigenetic regulation,56,0.07142857142857142
+K562,Quisinostat,1.0,Epigenetic regulation,61,0.21311475409836064
+K562,RG108,0.001,Epigenetic regulation,91,0.8681318681318682
+K562,RG108,0.01,Epigenetic regulation,97,0.8762886597938144
+K562,RG108,0.1,Epigenetic regulation,143,0.8741258741258742
+K562,RG108,1.0,Epigenetic regulation,162,0.8950617283950617
+K562,Raltitrexed,0.001,DNA damage & DNA repair,59,0.864406779661017
+K562,Raltitrexed,0.01,DNA damage & DNA repair,80,0.8125
+K562,Raltitrexed,0.1,DNA damage & DNA repair,111,0.8648648648648649
+K562,Raltitrexed,1.0,DNA damage & DNA repair,156,0.8525641025641025
+K562,Ramelteon,0.001,Neuronal signaling,80,0.9625
+K562,Ramelteon,0.01,Neuronal signaling,113,0.8672566371681416
+K562,Ramelteon,0.1,Neuronal signaling,170,0.9058823529411765
+K562,Ramelteon,1.0,Neuronal signaling,209,0.8851674641148325
+K562,Regorafenib,0.001,Tyrosine kinase signaling,58,0.9137931034482759
+K562,Regorafenib,0.01,Tyrosine kinase signaling,96,0.90625
+K562,Regorafenib,0.1,Tyrosine kinase signaling,158,0.8860759493670886
+K562,Regorafenib,1.0,Tyrosine kinase signaling,67,0.8507462686567164
+K562,Resminostat,0.001,Epigenetic regulation,103,0.912621359223301
+K562,Resminostat,0.01,Epigenetic regulation,87,0.9080459770114943
+K562,Resminostat,0.1,Epigenetic regulation,125,0.88
+K562,Resminostat,1.0,Epigenetic regulation,88,0.2727272727272727
+K562,Resveratrol,0.001,Epigenetic regulation,81,0.9382716049382716
+K562,Resveratrol,0.01,Epigenetic regulation,108,0.8888888888888888
+K562,Resveratrol,0.1,Epigenetic regulation,158,0.9177215189873418
+K562,Resveratrol,1.0,Epigenetic regulation,199,0.8793969849246231
+K562,Rigosertib,0.001,Tyrosine kinase signaling,76,0.881578947368421
+K562,Rigosertib,0.01,Tyrosine kinase signaling,83,0.8192771084337349
+K562,Rigosertib,0.1,Tyrosine kinase signaling,41,0.6829268292682927
+K562,Rigosertib,1.0,Tyrosine kinase signaling,37,0.8378378378378378
+K562,Roscovitine,0.001,Cell cycle regulation,93,0.8817204301075269
+K562,Roscovitine,0.01,Cell cycle regulation,109,0.8532110091743119
+K562,Roscovitine,0.1,Cell cycle regulation,159,0.9119496855345912
+K562,Roscovitine,1.0,Cell cycle regulation,216,0.9027777777777778
+K562,Roxadustat,0.001,HIF signaling,76,0.9210526315789473
+K562,Roxadustat,0.01,HIF signaling,78,0.9230769230769231
+K562,Roxadustat,0.1,HIF signaling,161,0.9006211180124224
+K562,Roxadustat,1.0,HIF signaling,197,0.868020304568528
+K562,Rucaparib,0.001,DNA damage & DNA repair,115,0.8956521739130435
+K562,Rucaparib,0.01,DNA damage & DNA repair,87,0.9195402298850575
+K562,Rucaparib,0.1,DNA damage & DNA repair,111,0.9099099099099099
+K562,Rucaparib,1.0,DNA damage & DNA repair,166,0.9036144578313253
+K562,Ruxolitinib,0.001,JAK/STAT signaling,82,0.9146341463414634
+K562,Ruxolitinib,0.01,JAK/STAT signaling,98,0.9081632653061225
+K562,Ruxolitinib,0.1,JAK/STAT signaling,118,0.8728813559322034
+K562,Ruxolitinib,1.0,JAK/STAT signaling,197,0.8934010152284264
+K562,S-Ruxolitinib,0.001,JAK/STAT signaling,85,0.8588235294117647
+K562,S-Ruxolitinib,0.01,JAK/STAT signaling,101,0.9108910891089109
+K562,S-Ruxolitinib,0.1,JAK/STAT signaling,128,0.859375
+K562,S-Ruxolitinib,1.0,JAK/STAT signaling,178,0.9157303370786517
+K562,S3I-201,0.001,JAK/STAT signaling,95,0.9157894736842105
+K562,S3I-201,0.01,JAK/STAT signaling,115,0.9304347826086956
+K562,S3I-201,0.1,JAK/STAT signaling,179,0.9106145251396648
+K562,S3I-201,1.0,JAK/STAT signaling,231,0.9307359307359307
+K562,SB431542,0.001,TGF/BMP signaling,78,0.8974358974358975
+K562,SB431542,0.01,TGF/BMP signaling,101,0.900990099009901
+K562,SB431542,0.1,TGF/BMP signaling,145,0.9310344827586207
+K562,SB431542,1.0,TGF/BMP signaling,231,0.9307359307359307
+K562,SGI-1776,0.001,JAK/STAT signaling,75,0.8933333333333333
+K562,SGI-1776,0.01,JAK/STAT signaling,120,0.925
+K562,SGI-1776,0.1,JAK/STAT signaling,126,0.873015873015873
+K562,SGI-1776,1.0,JAK/STAT signaling,40,0.875
+K562,SL-327,0.001,Tyrosine kinase signaling,77,0.948051948051948
+K562,SL-327,0.01,Tyrosine kinase signaling,90,0.8888888888888888
+K562,SL-327,0.1,Tyrosine kinase signaling,154,0.922077922077922
+K562,SL-327,1.0,Tyrosine kinase signaling,179,0.8770949720670391
+K562,SNS-314,0.001,Cell cycle regulation,60,0.8666666666666667
+K562,SNS-314,0.01,Cell cycle regulation,76,0.8947368421052632
+K562,SNS-314,0.1,Cell cycle regulation,136,0.8382352941176471
+K562,SNS-314,1.0,Cell cycle regulation,131,0.9541984732824428
+K562,SRT1720,0.001,Epigenetic regulation,98,0.8673469387755102
+K562,SRT1720,0.01,Epigenetic regulation,123,0.8943089430894309
+K562,SRT1720,0.1,Epigenetic regulation,183,0.9289617486338798
+K562,SRT1720,1.0,Epigenetic regulation,48,0.6875
+K562,SRT2104,0.001,Epigenetic regulation,99,0.898989898989899
+K562,SRT2104,0.01,Epigenetic regulation,127,0.8976377952755905
+K562,SRT2104,0.1,Epigenetic regulation,182,0.9230769230769231
+K562,SRT2104,1.0,Epigenetic regulation,202,0.8465346534653465
+K562,SRT3025,0.001,Epigenetic regulation,79,0.9240506329113924
+K562,SRT3025,0.01,Epigenetic regulation,98,0.9285714285714286
+K562,SRT3025,0.1,Epigenetic regulation,122,0.8852459016393442
+K562,SRT3025,1.0,Epigenetic regulation,145,0.903448275862069
+K562,Selisistat,0.001,Epigenetic regulation,82,0.9024390243902439
+K562,Selisistat,0.01,Epigenetic regulation,105,0.8666666666666667
+K562,Selisistat,0.1,Epigenetic regulation,134,0.8880597014925373
+K562,Selisistat,1.0,Epigenetic regulation,209,0.9186602870813397
+K562,Sirtinol,0.001,Epigenetic regulation,83,0.8674698795180723
+K562,Sirtinol,0.01,Epigenetic regulation,101,0.8712871287128713
+K562,Sirtinol,0.1,Epigenetic regulation,146,0.8972602739726028
+K562,Sirtinol,1.0,Epigenetic regulation,200,0.885
+K562,Sodium,0.001,Epigenetic regulation,66,0.9242424242424242
+K562,Sodium,0.01,Epigenetic regulation,97,0.8865979381443299
+K562,Sodium,0.1,Epigenetic regulation,150,0.8933333333333333
+K562,Sodium,1.0,Epigenetic regulation,155,0.9096774193548387
+K562,Sorafenib,0.001,Tyrosine kinase signaling,85,0.9411764705882353
+K562,Sorafenib,0.01,Tyrosine kinase signaling,113,0.8584070796460177
+K562,Sorafenib,0.1,Tyrosine kinase signaling,153,0.8888888888888888
+K562,Sorafenib,1.0,Tyrosine kinase signaling,85,0.8941176470588236
+K562,Streptozotocin,0.001,DNA damage & DNA repair,83,0.8313253012048193
+K562,Streptozotocin,0.01,DNA damage & DNA repair,124,0.9274193548387096
+K562,Streptozotocin,0.1,DNA damage & DNA repair,142,0.8943661971830986
+K562,Streptozotocin,1.0,DNA damage & DNA repair,201,0.9054726368159204
+K562,TAK-901,0.001,Tyrosine kinase signaling,82,0.9390243902439024
+K562,TAK-901,0.01,Tyrosine kinase signaling,84,0.9523809523809523
+K562,TAK-901,0.1,Tyrosine kinase signaling,74,0.8918918918918919
+K562,TAK-901,1.0,Tyrosine kinase signaling,50,0.94
+K562,TG101209,0.001,JAK/STAT signaling,88,0.9090909090909091
+K562,TG101209,0.01,JAK/STAT signaling,106,0.8867924528301887
+K562,TG101209,0.1,JAK/STAT signaling,106,0.9245283018867925
+K562,TG101209,1.0,JAK/STAT signaling,53,0.9245283018867925
+K562,TGX-221,0.001,Tyrosine kinase signaling,83,0.8674698795180723
+K562,TGX-221,0.01,Tyrosine kinase signaling,105,0.8761904761904762
+K562,TGX-221,0.1,Tyrosine kinase signaling,157,0.9171974522292994
+K562,TGX-221,1.0,Tyrosine kinase signaling,178,0.9382022471910112
+K562,TMP195,0.001,Epigenetic regulation,79,0.8987341772151899
+K562,TMP195,0.01,Epigenetic regulation,78,0.9358974358974359
+K562,TMP195,0.1,Epigenetic regulation,126,0.8650793650793651
+K562,TMP195,1.0,Epigenetic regulation,172,0.8895348837209303
+K562,Tacedinaline,0.001,Epigenetic regulation,96,0.9583333333333334
+K562,Tacedinaline,0.01,Epigenetic regulation,101,0.8910891089108911
+K562,Tacedinaline,0.1,Epigenetic regulation,147,0.9387755102040817
+K562,Tacedinaline,1.0,Epigenetic regulation,111,0.5135135135135135
+K562,Tanespimycin,0.001,Protein folding & Protein degradation,71,0.9154929577464789
+K562,Tanespimycin,0.01,Protein folding & Protein degradation,86,0.9186046511627907
+K562,Tanespimycin,0.1,Protein folding & Protein degradation,85,0.8470588235294118
+K562,Tanespimycin,1.0,Protein folding & Protein degradation,77,0.6233766233766234
+K562,Tazemetostat,0.001,Epigenetic regulation,93,0.9247311827956989
+K562,Tazemetostat,0.01,Epigenetic regulation,126,0.9126984126984127
+K562,Tazemetostat,0.1,Epigenetic regulation,160,0.9125
+K562,Tazemetostat,1.0,Epigenetic regulation,180,0.8944444444444445
+K562,Temsirolimus,0.001,Tyrosine kinase signaling,66,0.9242424242424242
+K562,Temsirolimus,0.01,Tyrosine kinase signaling,86,0.8953488372093024
+K562,Temsirolimus,0.1,Tyrosine kinase signaling,134,0.9104477611940298
+K562,Temsirolimus,1.0,Tyrosine kinase signaling,99,0.9292929292929293
+K562,Thalidomide,0.001,Protein folding & Protein degradation,77,0.8571428571428571
+K562,Thalidomide,0.01,Protein folding & Protein degradation,103,0.9223300970873787
+K562,Thalidomide,0.1,Protein folding & Protein degradation,159,0.9371069182389937
+K562,Thalidomide,1.0,Protein folding & Protein degradation,177,0.8926553672316384
+K562,Thiotepa,0.001,DNA damage & DNA repair,99,0.9393939393939394
+K562,Thiotepa,0.01,DNA damage & DNA repair,131,0.916030534351145
+K562,Thiotepa,0.1,DNA damage & DNA repair,180,0.9333333333333333
+K562,Thiotepa,1.0,DNA damage & DNA repair,226,0.8938053097345132
+K562,Tie2,0.001,Tyrosine kinase signaling,96,0.9479166666666666
+K562,Tie2,0.01,Tyrosine kinase signaling,106,0.8490566037735849
+K562,Tie2,0.1,Tyrosine kinase signaling,182,0.9230769230769231
+K562,Tie2,1.0,Tyrosine kinase signaling,215,0.9302325581395349
+K562,Tofacitinib,0.001,JAK/STAT signaling,103,0.8543689320388349
+K562,Tofacitinib,0.01,JAK/STAT signaling,104,0.9326923076923077
+K562,Tofacitinib,0.1,JAK/STAT signaling,148,0.9324324324324325
+K562,Tofacitinib,1.0,JAK/STAT signaling,178,0.9044943820224719
+K562,Toremifene,0.001,Nuclear receptor signaling,91,0.9560439560439561
+K562,Toremifene,0.01,Nuclear receptor signaling,120,0.9416666666666667
+K562,Toremifene,0.1,Nuclear receptor signaling,194,0.9329896907216495
+K562,Toremifene,1.0,Nuclear receptor signaling,107,0.9158878504672897
+K562,Tozasertib,0.001,Cell cycle regulation,72,0.9166666666666666
+K562,Tozasertib,0.01,Cell cycle regulation,58,0.8793103448275862
+K562,Tozasertib,0.1,Cell cycle regulation,62,0.8064516129032258
+K562,Tozasertib,1.0,Cell cycle regulation,95,0.7263157894736842
+K562,Trametinib,0.001,Tyrosine kinase signaling,46,0.6304347826086957
+K562,Trametinib,0.01,Tyrosine kinase signaling,76,0.7368421052631579
+K562,Trametinib,0.1,Tyrosine kinase signaling,118,0.652542372881356
+K562,Trametinib,1.0,Tyrosine kinase signaling,126,0.7222222222222222
+K562,Tranylcypromine,0.001,Neuronal signaling,83,0.9156626506024096
+K562,Tranylcypromine,0.01,Neuronal signaling,100,0.88
+K562,Tranylcypromine,0.1,Neuronal signaling,163,0.9079754601226994
+K562,Tranylcypromine,1.0,Neuronal signaling,193,0.9119170984455959
+K562,Triamcinolone,0.001,Nuclear receptor signaling,103,0.9320388349514563
+K562,Triamcinolone,0.01,Nuclear receptor signaling,101,0.9405940594059405
+K562,Triamcinolone,0.1,Nuclear receptor signaling,187,0.9251336898395722
+K562,Triamcinolone,1.0,Nuclear receptor signaling,228,0.9429824561403509
+K562,Trichostatin,0.001,Epigenetic regulation,100,0.91
+K562,Trichostatin,0.01,Epigenetic regulation,105,0.8857142857142857
+K562,Trichostatin,0.1,Epigenetic regulation,132,0.8333333333333334
+K562,Trichostatin,1.0,Epigenetic regulation,69,0.3333333333333333
+K562,Tubastatin,0.001,Epigenetic regulation,94,0.8723404255319149
+K562,Tubastatin,0.01,Epigenetic regulation,85,0.8588235294117647
+K562,Tubastatin,0.1,Epigenetic regulation,147,0.9319727891156463
+K562,Tubastatin,1.0,Epigenetic regulation,179,0.88268156424581
+K562,Tucidinostat,0.001,Epigenetic regulation,91,0.8021978021978022
+K562,Tucidinostat,0.01,Epigenetic regulation,78,0.8717948717948718
+K562,Tucidinostat,0.1,Epigenetic regulation,103,0.8155339805825242
+K562,Tucidinostat,1.0,Epigenetic regulation,105,0.24761904761904763
+K562,UNC0379,0.001,Epigenetic regulation,77,0.922077922077922
+K562,UNC0379,0.01,Epigenetic regulation,111,0.9009009009009009
+K562,UNC0379,0.1,Epigenetic regulation,151,0.9403973509933775
+K562,UNC0379,1.0,Epigenetic regulation,134,0.8731343283582089
+K562,UNC0631,0.001,Epigenetic regulation,101,0.8910891089108911
+K562,UNC0631,0.01,Epigenetic regulation,108,0.8888888888888888
+K562,UNC0631,0.1,Epigenetic regulation,130,0.9230769230769231
+K562,UNC0631,1.0,Epigenetic regulation,160,0.9
+K562,UNC1999,0.001,Epigenetic regulation,101,0.900990099009901
+K562,UNC1999,0.01,Epigenetic regulation,105,0.8380952380952381
+K562,UNC1999,0.1,Epigenetic regulation,143,0.916083916083916
+K562,UNC1999,1.0,Epigenetic regulation,157,0.9617834394904459
+K562,Valproic,0.001,Epigenetic regulation,82,0.8902439024390244
+K562,Valproic,0.01,Epigenetic regulation,85,0.8470588235294118
+K562,Valproic,0.1,Epigenetic regulation,147,0.9183673469387755
+K562,Valproic,1.0,Epigenetic regulation,201,0.900497512437811
+K562,Vandetanib,0.001,Tyrosine kinase signaling,80,0.875
+K562,Vandetanib,0.01,Tyrosine kinase signaling,101,0.8712871287128713
+K562,Vandetanib,0.1,Tyrosine kinase signaling,143,0.9020979020979021
+K562,Vandetanib,1.0,Tyrosine kinase signaling,57,0.6842105263157895
+K562,Veliparib,0.001,DNA damage & DNA repair,99,0.8888888888888888
+K562,Veliparib,0.01,DNA damage & DNA repair,110,0.9454545454545454
+K562,Veliparib,0.1,DNA damage & DNA repair,148,0.9054054054054054
+K562,Veliparib,1.0,DNA damage & DNA repair,201,0.8855721393034826
+K562,WHI-P154,0.001,JAK/STAT signaling,94,0.9148936170212766
+K562,WHI-P154,0.01,JAK/STAT signaling,110,0.9
+K562,WHI-P154,0.1,JAK/STAT signaling,160,0.85625
+K562,WHI-P154,1.0,JAK/STAT signaling,147,0.8979591836734694
+K562,WP1066,0.001,JAK/STAT signaling,82,0.8780487804878049
+K562,WP1066,0.01,JAK/STAT signaling,114,0.9210526315789473
+K562,WP1066,0.1,JAK/STAT signaling,137,0.9124087591240876
+K562,WP1066,1.0,JAK/STAT signaling,172,0.936046511627907
+K562,XAV-939,0.001,TGF/BMP signaling,58,0.9137931034482759
+K562,XAV-939,0.01,TGF/BMP signaling,102,0.8725490196078431
+K562,XAV-939,0.1,TGF/BMP signaling,179,0.9106145251396648
+K562,XAV-939,1.0,TGF/BMP signaling,144,0.9444444444444444
+K562,YM155,0.001,Apoptotic regulation,77,0.8311688311688312
+K562,YM155,0.01,Apoptotic regulation,77,0.8051948051948052
+K562,YM155,0.1,Apoptotic regulation,68,0.8676470588235294
+K562,YM155,1.0,Apoptotic regulation,64,0.734375
+K562,ZM,0.001,Cell cycle regulation,96,0.8958333333333334
+K562,ZM,0.01,Cell cycle regulation,101,0.9306930693069307
+K562,ZM,0.1,Cell cycle regulation,130,0.9076923076923077
+K562,ZM,1.0,Cell cycle regulation,169,0.8757396449704142
+K562,Zileuton,0.001,Metabolic regulation,77,0.9090909090909091
+K562,Zileuton,0.01,Metabolic regulation,109,0.8990825688073395
+K562,Zileuton,0.1,Metabolic regulation,160,0.9
+K562,Zileuton,1.0,Metabolic regulation,206,0.8689320388349514

@@ -1,0 +1,4 @@
+auc_sparse,auc_dense,n_nonzero_pcs,n_conditions,line,seed
+0.7864,0.8183,7,13,A549,1
+0.7735,0.8517,3,11,K562,1
+0.7887,0.8174,10,19,MCF7,1

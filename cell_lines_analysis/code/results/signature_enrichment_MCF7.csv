@@ -1,0 +1,3 @@
+line,collection,term,NES,FDR,direction
+MCF7,MSigDB_Hallmark_2020,TNF-alpha Signaling via NF-kB,-1.496,0.1016,down_in_escaper_prone
+MCF7,MSigDB_Hallmark_2020,Complement,-1.38,0.2435,down_in_escaper_prone

@@ -1,0 +1,4 @@
+pair,corr_all,corr_filtered
+A549-K562,0.016,0.055
+A549-MCF7,0.108,0.178
+K562-MCF7,0.071,0.051

@@ -1,0 +1,5 @@
+check,value,p,n
+1_nutlin_p53,-0.528,0.007962434032743918,24
+2_varfilter_std0.1_pctneg,67.0,,9
+3b_downsample_mean_corr,0.98,,8
+4_escape_vs_respmag_mean,-0.951,,8

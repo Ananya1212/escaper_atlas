@@ -1,0 +1,9 @@
+drug,n,corr_full_vs_downsampled
+Nutlin,24,0.934
+Bortezomib,22,0.593
+Trametinib_e1,24,0.964
+BRD3379,94,0.968
+Dabrafenib,94,0.978
+Navitoclax,87,0.987
+Trametinib_e3,94,0.781
+Everolimus,70,0.999

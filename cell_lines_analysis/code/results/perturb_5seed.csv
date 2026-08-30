@@ -1,0 +1,4 @@
+line,n_escapers_mean,flip_true_mean,flip_true_sem,flip_random_mean,flip_random_sem,flip_wrong_mean,flip_wrong_sem,flip_p53_mean,flip_p53_sem
+A549,1072,0.1209,0.0111,0.0143,0.0022,0.0058,0.0016,0.0322,0.0026
+K562,709,0.0673,0.0031,0.004,0.0014,0.0014,0.0004,0.0055,0.0012
+MCF7,2440,0.1736,0.0022,0.014,0.0042,0.0058,0.0005,0.0367,0.0022

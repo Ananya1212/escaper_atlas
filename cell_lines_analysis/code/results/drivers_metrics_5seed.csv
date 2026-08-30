@@ -1,0 +1,4 @@
+line,auc_sparse_mean,auc_sparse_sem,auc_dense_mean,auc_dense_sem,n_pcs_mean
+A549,0.7813,0.0142,0.8382,0.0077,7.6
+K562,0.7553,0.0065,0.8455,0.003,3.6
+MCF7,0.755,0.0146,0.8016,0.0051,8.8

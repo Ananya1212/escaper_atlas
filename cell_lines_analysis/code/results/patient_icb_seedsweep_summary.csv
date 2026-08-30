@@ -1,0 +1,5 @@
+esc_R_mean,esc_R_sem,esc_NR_mean,esc_NR_sem,mw_p_mean,mw_p_sem,n_R,n_NR,n_seeds,analysis
+0.465,0.0039,0.7577,0.0015,0.0315,0.0045,4,7,5,melanoma_allcells
+0.2585,0.0058,0.428,0.0061,0.0467,0.02,3,7,5,melanoma_cd8
+0.5846,0.0002,0.737,0.0007,0.4087,0.0199,6,5,5,bcc_allcells
+0.3521,0.0017,0.3271,0.0022,0.9417,0.0146,6,5,5,bcc_cd8

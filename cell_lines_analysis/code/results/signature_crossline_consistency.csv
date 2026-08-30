@@ -1,0 +1,10 @@
+term,n_lines_sig,same_direction,lines,NES_A549,NES_K562,NES_MCF7
+Cholesterol Homeostasis,1,True,K562:up,-1.15,1.59,-1.27
+Complement,1,True,MCF7:down,-0.96,-1.04,-1.38
+E2F Targets,1,True,K562:up,1.02,1.63,-1.25
+Epithelial Mesenchymal Transition,1,True,K562:down,-1.15,-1.61,-1.2
+Myc Targets V1,1,True,K562:up,1.09,1.63,-1.13
+TNF-alpha Signaling via NF-kB,1,True,MCF7:down,-1.43,-0.94,-1.5
+heme Metabolism,1,True,K562:down,-0.88,-1.68,-0.87
+mTORC1 Signaling,1,True,K562:up,-1.16,1.57,-1.4
+p53 Pathway,1,True,A549:down,-1.56,1.0,-1.1

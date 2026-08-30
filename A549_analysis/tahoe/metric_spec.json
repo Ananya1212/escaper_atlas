@@ -1,7 +1,0 @@
-{
-  "metric": "cohen_d (=residual shift / per-MP residual SD) + floors_above (=|shift|/noise floor)",
-  "note": "NO hit threshold imposed; sparse-vs-graded is read post-hoc from the distribution",
-  "nboot": 300,
-  "top_dose": 5.0,
-  "min_cells": 30
-}

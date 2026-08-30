@@ -1,0 +1,4 @@
+pair,pearson_NES,spearman_NES
+A549-K562,0.171,-0.058
+A549-MCF7,-0.055,0.048
+K562-MCF7,-0.032,-0.056

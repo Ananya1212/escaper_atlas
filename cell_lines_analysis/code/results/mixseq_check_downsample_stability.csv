@@ -1,0 +1,9 @@
+drug,n,corr_full_vs_downsampled
+Nutlin,24,0.959
+Trametinib_e1,24,0.965
+Dabrafenib,94,0.967
+Navitoclax,87,0.987
+Afatinib,65,0.997
+Taselisib,60,0.994
+AZD5591,77,0.979
+Everolimus,70,0.995

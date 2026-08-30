@@ -1,0 +1,7 @@
+line,collection,term,NES,FDR,direction
+K562,MSigDB_Hallmark_2020,Myc Targets V1,1.631,0.1582,up_in_escaper_prone
+K562,MSigDB_Hallmark_2020,E2F Targets,1.63,0.0815,up_in_escaper_prone
+K562,MSigDB_Hallmark_2020,Cholesterol Homeostasis,1.589,0.086,up_in_escaper_prone
+K562,MSigDB_Hallmark_2020,mTORC1 Signaling,1.574,0.0726,up_in_escaper_prone
+K562,MSigDB_Hallmark_2020,heme Metabolism,-1.683,0.0565,down_in_escaper_prone
+K562,MSigDB_Hallmark_2020,Epithelial Mesenchymal Transition,-1.614,0.0626,down_in_escaper_prone

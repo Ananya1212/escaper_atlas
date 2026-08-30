@@ -1,0 +1,1931 @@
+line,drug,dose,pathway,kernel_escaper_frac
+A549,(+)-JQ1,0.1,Epigenetic regulation,0.8740740740740741
+A549,(+)-JQ1,1.0,Epigenetic regulation,0.8282208588957055
+A549,2-Methoxyestradiol,0.01,HIF signaling,0.8875
+A549,2-Methoxyestradiol,0.1,HIF signaling,0.8582677165354331
+A549,2-Methoxyestradiol,1.0,HIF signaling,0.7699115044247787
+A549,A-366,0.001,Epigenetic regulation,0.9381443298969072
+A549,A-366,0.01,Epigenetic regulation,0.8974358974358975
+A549,A-366,0.1,Epigenetic regulation,0.8888888888888888
+A549,A-366,1.0,Epigenetic regulation,0.8537735849056604
+A549,ABT-737,0.01,Apoptotic regulation,0.839622641509434
+A549,ABT-737,0.1,Apoptotic regulation,0.9398496240601504
+A549,ABT-737,1.0,Apoptotic regulation,0.9166666666666666
+A549,AC480,0.001,Tyrosine kinase signaling,0.9012345679012346
+A549,AC480,0.01,Tyrosine kinase signaling,0.8876404494382022
+A549,AC480,0.1,Tyrosine kinase signaling,0.8607594936708861
+A549,AC480,1.0,Tyrosine kinase signaling,0.8717948717948718
+A549,AG-14361,0.001,DNA damage & DNA repair,0.9042553191489362
+A549,AG-14361,0.01,DNA damage & DNA repair,0.8958333333333334
+A549,AG-14361,0.1,DNA damage & DNA repair,0.9035087719298246
+A549,AG-14361,1.0,DNA damage & DNA repair,0.8525641025641025
+A549,AG-490,0.01,Tyrosine kinase signaling,0.8706896551724138
+A549,AG-490,0.1,Tyrosine kinase signaling,0.84375
+A549,AG-490,1.0,Tyrosine kinase signaling,0.925
+A549,AICAR,0.001,PKC signaling,0.9166666666666666
+A549,AICAR,0.01,PKC signaling,0.9166666666666666
+A549,AICAR,0.1,PKC signaling,0.8571428571428571
+A549,AICAR,1.0,PKC signaling,0.9136363636363637
+A549,AMG-900,0.1,Cell cycle regulation,0.6989247311827957
+A549,AMG-900,1.0,Cell cycle regulation,0.8936170212765957
+A549,AR-42,0.01,Epigenetic regulation,0.8230088495575221
+A549,AR-42,0.1,Epigenetic regulation,0.1308411214953271
+A549,AR-42,1.0,Epigenetic regulation,0.0
+A549,AT9283,0.1,JAK/STAT signaling,0.7764705882352941
+A549,AZ,0.01,JAK/STAT signaling,0.9107142857142857
+A549,AZ,0.1,JAK/STAT signaling,0.8837209302325582
+A549,AZ,1.0,JAK/STAT signaling,0.6442307692307693
+A549,AZD1480,0.01,JAK/STAT signaling,0.896551724137931
+A549,AZD1480,0.1,JAK/STAT signaling,0.8448275862068966
+A549,AZD1480,1.0,JAK/STAT signaling,0.7142857142857143
+A549,Abexinostat,0.01,Epigenetic regulation,0.8932038834951457
+A549,Abexinostat,0.1,Epigenetic regulation,0.18584070796460178
+A549,Abexinostat,1.0,Epigenetic regulation,0.0
+A549,Alendronate,0.001,Metabolic regulation,0.9230769230769231
+A549,Alendronate,0.1,Metabolic regulation,0.9130434782608695
+A549,Alendronate,1.0,Metabolic regulation,0.9044585987261147
+A549,Altretamine,0.001,DNA damage & DNA repair,0.9339622641509434
+A549,Altretamine,0.01,DNA damage & DNA repair,0.9097222222222222
+A549,Altretamine,0.1,DNA damage & DNA repair,0.8804347826086957
+A549,Altretamine,1.0,DNA damage & DNA repair,0.8802083333333334
+A549,Alvespimycin,0.001,Protein folding & Protein degradation,0.9223300970873787
+A549,Alvespimycin,1.0,Protein folding & Protein degradation,0.8292682926829268
+A549,Aminoglutethimide,0.001,Metabolic regulation,0.8910891089108911
+A549,Aminoglutethimide,0.01,Metabolic regulation,0.8484848484848485
+A549,Aminoglutethimide,0.1,Metabolic regulation,0.8461538461538461
+A549,Aminoglutethimide,1.0,Metabolic regulation,0.8813559322033898
+A549,Amisulpride,0.001,Neuronal signaling,0.8863636363636364
+A549,Amisulpride,0.01,Neuronal signaling,0.9439252336448598
+A549,Amisulpride,0.1,Neuronal signaling,0.8846153846153846
+A549,Amisulpride,1.0,Neuronal signaling,0.8918918918918919
+A549,Anacardic,0.001,Epigenetic regulation,0.8823529411764706
+A549,Anacardic,0.01,Epigenetic regulation,0.8869565217391304
+A549,Anacardic,0.1,Epigenetic regulation,0.8343949044585988
+A549,Anacardic,1.0,Epigenetic regulation,0.8930232558139535
+A549,Andarine,0.001,Nuclear receptor signaling,0.8484848484848485
+A549,Andarine,0.01,Nuclear receptor signaling,0.897196261682243
+A549,Andarine,0.1,Nuclear receptor signaling,0.8896103896103896
+A549,Andarine,1.0,Nuclear receptor signaling,0.88
+A549,Aurora,0.001,Cell cycle regulation,0.8953488372093024
+A549,Aurora,0.1,Cell cycle regulation,0.9523809523809523
+A549,Aurora,1.0,Cell cycle regulation,0.75
+A549,Avagacestat,0.001,Protein folding & Protein degradation,0.8690476190476191
+A549,Avagacestat,0.01,Protein folding & Protein degradation,0.8877551020408163
+A549,Avagacestat,0.1,Protein folding & Protein degradation,0.910958904109589
+A549,Avagacestat,1.0,Protein folding & Protein degradation,0.9333333333333333
+A549,Azacitidine,0.001,Epigenetic regulation,0.9012345679012346
+A549,Azacitidine,0.01,Epigenetic regulation,0.912
+A549,Azacitidine,0.1,Epigenetic regulation,0.9064748201438849
+A549,Azacitidine,1.0,Epigenetic regulation,0.6923076923076923
+A549,BMS-265246,0.001,Cell cycle regulation,0.8421052631578947
+A549,BMS-265246,0.01,Cell cycle regulation,0.912
+A549,BMS-265246,0.1,Cell cycle regulation,0.8992248062015504
+A549,BMS-265246,1.0,Cell cycle regulation,0.8363636363636363
+A549,BMS-536924,0.001,Tyrosine kinase signaling,0.9
+A549,BMS-536924,0.01,Tyrosine kinase signaling,0.8888888888888888
+A549,BMS-536924,0.1,Tyrosine kinase signaling,0.9385964912280702
+A549,BMS-536924,1.0,Tyrosine kinase signaling,0.8585858585858586
+A549,BMS-754807,0.01,Tyrosine kinase signaling,0.9072164948453608
+A549,BMS-754807,0.1,Tyrosine kinase signaling,0.9130434782608695
+A549,BMS-754807,1.0,Tyrosine kinase signaling,0.7982456140350878
+A549,BMS-911543,0.1,JAK/STAT signaling,0.8257575757575758
+A549,BMS-911543,1.0,JAK/STAT signaling,0.9134615384615384
+A549,BRD4770,0.001,Epigenetic regulation,0.8876404494382022
+A549,BRD4770,0.01,Epigenetic regulation,0.9019607843137255
+A549,BRD4770,0.1,Epigenetic regulation,0.8926174496644296
+A549,BRD4770,1.0,Epigenetic regulation,0.888268156424581
+A549,Barasertib,1.0,Cell cycle regulation,0.7441860465116279
+A549,Baricitinib,0.001,JAK/STAT signaling,0.9506172839506173
+A549,Baricitinib,0.01,JAK/STAT signaling,0.8691588785046729
+A549,Baricitinib,0.1,JAK/STAT signaling,0.9389312977099237
+A549,Baricitinib,1.0,JAK/STAT signaling,0.8855721393034826
+A549,Belinostat,0.01,Epigenetic regulation,0.8942307692307693
+A549,Belinostat,0.1,Epigenetic regulation,0.7482993197278912
+A549,Belinostat,1.0,Epigenetic regulation,0.0
+A549,Bisindolylmaleimide,0.001,PKC signaling,0.9230769230769231
+A549,Bisindolylmaleimide,0.01,PKC signaling,0.8823529411764706
+A549,Bisindolylmaleimide,0.1,PKC signaling,0.9122807017543859
+A549,Bosutinib,0.001,Tyrosine kinase signaling,0.9
+A549,Bosutinib,0.01,Tyrosine kinase signaling,0.8559322033898306
+A549,Bosutinib,0.1,Tyrosine kinase signaling,0.8846153846153846
+A549,Bosutinib,1.0,Tyrosine kinase signaling,0.875
+A549,Busulfan,0.001,DNA damage & DNA repair,0.9120879120879121
+A549,Busulfan,0.01,DNA damage & DNA repair,0.9326923076923077
+A549,Busulfan,0.1,DNA damage & DNA repair,0.935064935064935
+A549,Busulfan,1.0,DNA damage & DNA repair,0.8920454545454546
+A549,CEP-33779,0.001,JAK/STAT signaling,0.8536585365853658
+A549,CEP-33779,0.01,JAK/STAT signaling,0.916030534351145
+A549,CEP-33779,0.1,JAK/STAT signaling,0.9329268292682927
+A549,CEP-33779,1.0,JAK/STAT signaling,0.9074074074074074
+A549,CUDC-101,0.001,Epigenetic regulation,0.8484848484848485
+A549,CUDC-101,0.01,Epigenetic regulation,0.8557692307692307
+A549,CUDC-101,0.1,Epigenetic regulation,0.8939393939393939
+A549,CUDC-101,1.0,Epigenetic regulation,0.29411764705882354
+A549,CUDC-907,0.001,Epigenetic regulation,0.8105263157894737
+A549,CUDC-907,0.01,Epigenetic regulation,0.8241758241758241
+A549,CUDC-907,0.1,Epigenetic regulation,0.17142857142857143
+A549,CYC116,0.001,Cell cycle regulation,0.7875
+A549,CYC116,0.01,Cell cycle regulation,0.8505747126436781
+A549,CYC116,0.1,Cell cycle regulation,0.8181818181818182
+A549,CYC116,1.0,Cell cycle regulation,0.8333333333333334
+A549,Capecitabine,0.001,DNA damage & DNA repair,0.9156626506024096
+A549,Capecitabine,0.01,DNA damage & DNA repair,0.8368794326241135
+A549,Capecitabine,0.1,DNA damage & DNA repair,0.9069767441860465
+A549,Capecitabine,1.0,DNA damage & DNA repair,0.8685714285714285
+A549,Carmofur,0.001,DNA damage & DNA repair,0.8555555555555555
+A549,Carmofur,0.01,DNA damage & DNA repair,0.9296875
+A549,Carmofur,0.1,DNA damage & DNA repair,0.8705035971223022
+A549,Carmofur,1.0,DNA damage & DNA repair,0.3629032258064516
+A549,Cediranib,0.001,Tyrosine kinase signaling,0.8367346938775511
+A549,Cediranib,0.01,Tyrosine kinase signaling,0.8469387755102041
+A549,Cediranib,0.1,Tyrosine kinase signaling,0.8992248062015504
+A549,Cediranib,1.0,Tyrosine kinase signaling,0.8583333333333333
+A549,Celecoxib,0.001,Other,0.8452380952380952
+A549,Celecoxib,0.1,Other,0.8846153846153846
+A549,Celecoxib,1.0,Other,0.9010416666666666
+A549,Cerdulatinib,0.001,JAK/STAT signaling,0.9146341463414634
+A549,Cerdulatinib,0.01,JAK/STAT signaling,0.8990825688073395
+A549,Cerdulatinib,0.1,JAK/STAT signaling,0.8355263157894737
+A549,Cerdulatinib,1.0,JAK/STAT signaling,0.6153846153846154
+A549,Cimetidine,0.001,Other,0.8791208791208791
+A549,Cimetidine,0.01,Other,0.8529411764705882
+A549,Cimetidine,0.1,Other,0.8189655172413793
+A549,Cimetidine,1.0,Other,0.7669902912621359
+A549,Clevudine,0.001,DNA damage & DNA repair,0.93
+A549,Clevudine,0.01,DNA damage & DNA repair,0.8932038834951457
+A549,Clevudine,0.1,DNA damage & DNA repair,0.9025974025974026
+A549,Clevudine,1.0,DNA damage & DNA repair,0.9073170731707317
+A549,Costunolide,0.001,JAK/STAT signaling,0.9555555555555556
+A549,Costunolide,0.01,JAK/STAT signaling,0.8598130841121495
+A549,Costunolide,0.1,JAK/STAT signaling,0.918918918918919
+A549,Costunolide,1.0,JAK/STAT signaling,0.8548387096774194
+A549,Crizotinib,0.001,Tyrosine kinase signaling,0.8795180722891566
+A549,Crizotinib,0.01,Tyrosine kinase signaling,0.89
+A549,Crizotinib,0.1,Tyrosine kinase signaling,0.8375
+A549,Crizotinib,1.0,Tyrosine kinase signaling,0.8367346938775511
+A549,Curcumin,0.001,Other,0.9080459770114943
+A549,Curcumin,0.01,Other,0.9459459459459459
+A549,Curcumin,0.1,Other,0.9154929577464789
+A549,Curcumin,1.0,Other,0.9065420560747663
+A549,Cyclocytidine,0.001,DNA damage & DNA repair,0.8292682926829268
+A549,Cyclocytidine,0.01,DNA damage & DNA repair,0.8875
+A549,Cyclocytidine,0.1,DNA damage & DNA repair,0.8454545454545455
+A549,Cyclocytidine,1.0,DNA damage & DNA repair,0.4393939393939394
+A549,Dacinostat,1.0,Epigenetic regulation,0.0
+A549,Danusertib,0.1,Cell cycle regulation,0.7701149425287356
+A549,Danusertib,1.0,Cell cycle regulation,0.735632183908046
+A549,Daphnetin,0.001,Antioxidant,0.875
+A549,Daphnetin,0.01,Antioxidant,0.8780487804878049
+A549,Daphnetin,0.1,Antioxidant,0.9115646258503401
+A549,Daphnetin,1.0,Antioxidant,0.8797814207650273
+A549,Dasatinib,0.001,Tyrosine kinase signaling,0.9666666666666667
+A549,Dasatinib,0.01,Tyrosine kinase signaling,0.8555555555555555
+A549,Dasatinib,0.1,Tyrosine kinase signaling,0.8854166666666666
+A549,Dasatinib,1.0,Tyrosine kinase signaling,0.912
+A549,Decitabine,0.1,Epigenetic regulation,0.9158878504672897
+A549,Decitabine,1.0,Epigenetic regulation,0.8428571428571429
+A549,Disulfiram,0.001,Metabolic regulation,0.8705882352941177
+A549,Disulfiram,0.01,Metabolic regulation,0.8526315789473684
+A549,Disulfiram,0.1,Metabolic regulation,0.8705882352941177
+A549,Disulfiram,1.0,Metabolic regulation,0.885
+A549,Divalproex,1.0,Epigenetic regulation,0.8888888888888888
+A549,Droxinostat,0.001,Epigenetic regulation,0.825
+A549,Droxinostat,0.01,Epigenetic regulation,0.8018018018018018
+A549,Droxinostat,0.1,Epigenetic regulation,0.9176470588235294
+A549,Droxinostat,1.0,Epigenetic regulation,0.8791208791208791
+A549,EED226,0.1,Epigenetic regulation,0.9290780141843972
+A549,EED226,1.0,Epigenetic regulation,0.8768115942028986
+A549,ENMD-2076,0.001,Cell cycle regulation,0.8846153846153846
+A549,ENMD-2076,0.01,Cell cycle regulation,0.9236947791164659
+A549,ENMD-2076,0.1,Cell cycle regulation,0.8476190476190476
+A549,ENMD-2076,1.0,Cell cycle regulation,0.7239583333333334
+A549,Ellagic,0.1,Antioxidant,0.9090909090909091
+A549,Ellagic,1.0,Antioxidant,0.8819444444444444
+A549,Entacapone,0.001,Neuronal signaling,0.9278350515463918
+A549,Entacapone,0.01,Neuronal signaling,0.9215686274509803
+A549,Entacapone,0.1,Neuronal signaling,0.8848920863309353
+A549,Entacapone,1.0,Neuronal signaling,0.907103825136612
+A549,Entinostat,0.001,Epigenetic regulation,0.9238095238095239
+A549,Entinostat,0.01,Epigenetic regulation,0.8461538461538461
+A549,Entinostat,0.1,Epigenetic regulation,0.8604651162790697
+A549,Entinostat,1.0,Epigenetic regulation,0.3609467455621302
+A549,Enzastaurin,0.01,PKC signaling,0.8125
+A549,Enzastaurin,0.1,PKC signaling,0.910958904109589
+A549,Enzastaurin,1.0,PKC signaling,0.8136645962732919
+A549,Epothilone,1.0,Cell cycle regulation,0.6021505376344086
+A549,FLLL32,0.1,JAK/STAT signaling,0.9583333333333334
+A549,FLLL32,1.0,JAK/STAT signaling,0.8740157480314961
+A549,Fasudil,0.1,Focal adhesion signaling,0.8974358974358975
+A549,Fasudil,1.0,Focal adhesion signaling,0.88125
+A549,Fedratinib,0.001,JAK/STAT signaling,0.8681318681318682
+A549,Fedratinib,0.01,JAK/STAT signaling,0.9263157894736842
+A549,Fedratinib,0.1,JAK/STAT signaling,0.8803418803418803
+A549,Filgotinib,0.001,JAK/STAT signaling,0.9074074074074074
+A549,Filgotinib,0.01,JAK/STAT signaling,0.9008264462809917
+A549,Filgotinib,0.1,JAK/STAT signaling,0.9007633587786259
+A549,Filgotinib,1.0,JAK/STAT signaling,0.893048128342246
+A549,Flavopiridol,0.1,Cell cycle regulation,0.7407407407407407
+A549,Flavopiridol,1.0,Cell cycle regulation,0.81
+A549,Fluorouracil,0.001,DNA damage & DNA repair,0.8125
+A549,Fluorouracil,0.01,DNA damage & DNA repair,0.8602150537634409
+A549,Fluorouracil,0.1,DNA damage & DNA repair,0.821917808219178
+A549,Fluorouracil,1.0,DNA damage & DNA repair,0.3283582089552239
+A549,Fulvestrant,0.01,Nuclear receptor signaling,0.8673469387755102
+A549,Fulvestrant,0.1,Nuclear receptor signaling,0.8296296296296296
+A549,Fulvestrant,1.0,Nuclear receptor signaling,0.9036697247706422
+A549,G007-LK,0.1,TGF/BMP signaling,0.9425287356321839
+A549,G007-LK,1.0,TGF/BMP signaling,0.9153846153846154
+A549,GSK,0.001,Epigenetic regulation,0.8440366972477065
+A549,GSK,0.01,Epigenetic regulation,0.865979381443299
+A549,GSK,0.1,Epigenetic regulation,0.8926174496644296
+A549,GSK,1.0,Epigenetic regulation,0.8865979381443299
+A549,GSK-LSD1,0.001,Epigenetic regulation,0.875
+A549,GSK-LSD1,0.01,Epigenetic regulation,0.8627450980392157
+A549,GSK-LSD1,0.1,Epigenetic regulation,0.8598726114649682
+A549,GSK-LSD1,1.0,Epigenetic regulation,0.9052132701421801
+A549,GSK1070916,0.1,Cell cycle regulation,0.7727272727272727
+A549,GSK1070916,1.0,Cell cycle regulation,0.7272727272727273
+A549,Gandotinib,0.01,JAK/STAT signaling,0.9122807017543859
+A549,Gandotinib,0.1,JAK/STAT signaling,0.9051094890510949
+A549,Gandotinib,1.0,JAK/STAT signaling,0.7068965517241379
+A549,Givinostat,0.01,Epigenetic regulation,0.9541284403669725
+A549,Givinostat,0.1,Epigenetic regulation,0.5851851851851851
+A549,Givinostat,1.0,Epigenetic regulation,0.0
+A549,Glesatinib?(MGCD265),0.001,Tyrosine kinase signaling,0.8941176470588236
+A549,Glesatinib?(MGCD265),0.01,Tyrosine kinase signaling,0.8888888888888888
+A549,Glesatinib?(MGCD265),0.1,Tyrosine kinase signaling,0.85
+A549,Glesatinib?(MGCD265),1.0,Tyrosine kinase signaling,0.8888888888888888
+A549,Hesperadin,0.1,Cell cycle regulation,0.7176470588235294
+A549,Hesperadin,1.0,Cell cycle regulation,0.7764705882352941
+A549,INO-1001,0.01,DNA damage & DNA repair,0.8526315789473684
+A549,INO-1001,0.1,DNA damage & DNA repair,0.841726618705036
+A549,INO-1001,1.0,DNA damage & DNA repair,0.8595505617977528
+A549,IOX2,0.001,HIF signaling,0.8522727272727273
+A549,IOX2,0.01,HIF signaling,0.8529411764705882
+A549,IOX2,0.1,HIF signaling,0.8881118881118881
+A549,IOX2,1.0,HIF signaling,0.8995433789954338
+A549,ITSA-1,0.01,Epigenetic regulation,0.8505747126436781
+A549,ITSA-1,0.1,Epigenetic regulation,0.8934426229508197
+A549,ITSA-1,1.0,Epigenetic regulation,0.8978102189781022
+A549,Iniparib,0.1,DNA damage & DNA repair,0.8707482993197279
+A549,Ivosidenib,0.01,Metabolic regulation,0.8928571428571429
+A549,Ivosidenib,0.1,Metabolic regulation,0.8170731707317073
+A549,JNJ-26854165,0.001,Apoptotic regulation,0.8541666666666666
+A549,JNJ-26854165,0.01,Apoptotic regulation,0.908256880733945
+A549,JNJ-26854165,0.1,Apoptotic regulation,0.9050632911392406
+A549,JNJ-26854165,1.0,Apoptotic regulation,0.8852459016393442
+A549,JNJ-7706621,0.01,Cell cycle regulation,0.8877551020408163
+A549,JNJ-7706621,0.1,Cell cycle regulation,0.7886178861788617
+A549,JNJ-7706621,1.0,Cell cycle regulation,0.7752808988764045
+A549,KW-2449,0.001,Tyrosine kinase signaling,0.8780487804878049
+A549,KW-2449,0.01,Tyrosine kinase signaling,0.9230769230769231
+A549,KW-2449,0.1,Tyrosine kinase signaling,0.7731958762886598
+A549,KW-2449,1.0,Tyrosine kinase signaling,0.7349397590361446
+A549,Ki16425,0.01,Other,0.9439252336448598
+A549,Ki16425,0.1,Other,0.9205298013245033
+A549,Ki16425,1.0,Other,0.9488636363636364
+A549,Ki8751,0.001,Tyrosine kinase signaling,0.9
+A549,Ki8751,0.01,Tyrosine kinase signaling,0.9298245614035088
+A549,Ki8751,0.1,Tyrosine kinase signaling,0.8857142857142857
+A549,Ki8751,1.0,Tyrosine kinase signaling,0.8653846153846154
+A549,Lapatinib,0.001,Tyrosine kinase signaling,0.7870370370370371
+A549,Lapatinib,0.01,Tyrosine kinase signaling,0.8442622950819673
+A549,Lapatinib,0.1,Tyrosine kinase signaling,0.91875
+A549,Lapatinib,1.0,Tyrosine kinase signaling,0.9181818181818182
+A549,Lenalidomide,0.001,Protein folding & Protein degradation,0.8764044943820225
+A549,Lenalidomide,0.01,Protein folding & Protein degradation,0.9083333333333333
+A549,Lenalidomide,0.1,Protein folding & Protein degradation,0.9155844155844156
+A549,Lenalidomide,1.0,Protein folding & Protein degradation,0.9197080291970803
+A549,Linifanib,0.001,Tyrosine kinase signaling,0.8977272727272727
+A549,Linifanib,0.01,Tyrosine kinase signaling,0.9090909090909091
+A549,Linifanib,0.1,Tyrosine kinase signaling,0.891566265060241
+A549,Linifanib,1.0,Tyrosine kinase signaling,0.8457446808510638
+A549,Lomustine,0.001,DNA damage & DNA repair,0.8414634146341463
+A549,Lomustine,0.01,DNA damage & DNA repair,0.8518518518518519
+A549,Lomustine,0.1,DNA damage & DNA repair,0.8813559322033898
+A549,Lomustine,1.0,DNA damage & DNA repair,0.912751677852349
+A549,Luminespib,0.1,Protein folding & Protein degradation,0.9148936170212766
+A549,Luminespib,1.0,Protein folding & Protein degradation,0.8397435897435898
+A549,M344,0.001,Epigenetic regulation,0.900990099009901
+A549,M344,0.01,Epigenetic regulation,0.9047619047619048
+A549,M344,0.1,Epigenetic regulation,0.85
+A549,M344,1.0,Epigenetic regulation,0.0
+A549,MC1568,0.01,Epigenetic regulation,0.8947368421052632
+A549,MC1568,0.1,Epigenetic regulation,0.8831168831168831
+A549,MC1568,1.0,Epigenetic regulation,0.9302325581395349
+A549,MK-0752,0.001,Protein folding & Protein degradation,0.8899082568807339
+A549,MK-0752,0.01,Protein folding & Protein degradation,0.8421052631578947
+A549,MK-0752,0.1,Protein folding & Protein degradation,0.9014084507042254
+A549,MK-0752,1.0,Protein folding & Protein degradation,0.9014778325123153
+A549,MK-5108,0.01,Cell cycle regulation,0.8598130841121495
+A549,MK-5108,0.1,Cell cycle regulation,0.8525641025641025
+A549,MK-5108,1.0,Cell cycle regulation,0.6938775510204082
+A549,MLN8054,1.0,Cell cycle regulation,0.7888888888888889
+A549,Maraviroc,0.001,Other,0.8585858585858586
+A549,Maraviroc,0.01,Other,0.8842105263157894
+A549,Maraviroc,0.1,Other,0.8931297709923665
+A549,Maraviroc,1.0,Other,0.9108910891089109
+A549,Meprednisone,0.001,Nuclear receptor signaling,0.875
+A549,Meprednisone,0.01,Nuclear receptor signaling,0.9134615384615384
+A549,Meprednisone,0.1,Nuclear receptor signaling,0.864516129032258
+A549,Meprednisone,1.0,Nuclear receptor signaling,0.898936170212766
+A549,Mercaptopurine,0.001,DNA damage & DNA repair,0.8690476190476191
+A549,Mercaptopurine,0.01,DNA damage & DNA repair,0.9090909090909091
+A549,Mercaptopurine,0.1,DNA damage & DNA repair,0.8735632183908046
+A549,Mercaptopurine,1.0,DNA damage & DNA repair,0.896
+A549,Mesna,0.001,Antioxidant,0.9090909090909091
+A549,Mesna,0.01,Antioxidant,0.8736842105263158
+A549,Mesna,0.1,Antioxidant,0.8333333333333334
+A549,Mesna,1.0,Antioxidant,0.9128205128205128
+A549,Mocetinostat,0.1,Epigenetic regulation,0.8776978417266187
+A549,Mocetinostat,1.0,Epigenetic regulation,0.297029702970297
+A549,Momelotinib,0.001,JAK/STAT signaling,0.8452380952380952
+A549,Momelotinib,0.01,JAK/STAT signaling,0.868421052631579
+A549,Momelotinib,0.1,JAK/STAT signaling,0.896969696969697
+A549,Momelotinib,1.0,JAK/STAT signaling,0.7567567567567568
+A549,Motesanib,0.001,Tyrosine kinase signaling,0.927710843373494
+A549,Motesanib,0.01,Tyrosine kinase signaling,0.8682170542635659
+A549,Motesanib,0.1,Tyrosine kinase signaling,0.8413793103448276
+A549,Motesanib,1.0,Tyrosine kinase signaling,0.9124423963133641
+A549,NVP-BSK805,0.001,JAK/STAT signaling,0.8369565217391305
+A549,NVP-BSK805,0.01,JAK/STAT signaling,0.8787878787878788
+A549,NVP-BSK805,0.1,JAK/STAT signaling,0.8823529411764706
+A549,NVP-BSK805,1.0,JAK/STAT signaling,0.8654970760233918
+A549,Navitoclax,0.01,Apoptotic regulation,0.889763779527559
+A549,Navitoclax,0.1,Apoptotic regulation,0.8529411764705882
+A549,Navitoclax,1.0,Apoptotic regulation,0.7747747747747747
+A549,Nilotinib,0.001,Tyrosine kinase signaling,0.8433734939759037
+A549,Nilotinib,0.01,Tyrosine kinase signaling,0.8421052631578947
+A549,Nilotinib,0.1,Tyrosine kinase signaling,0.8417721518987342
+A549,Nilotinib,1.0,Tyrosine kinase signaling,0.8837209302325582
+A549,Nintedanib,0.001,Tyrosine kinase signaling,0.9130434782608695
+A549,Nintedanib,0.01,Tyrosine kinase signaling,0.927536231884058
+A549,Nintedanib,0.1,Tyrosine kinase signaling,0.8994413407821229
+A549,Nintedanib,1.0,Tyrosine kinase signaling,0.9261744966442953
+A549,Obatoclax,0.001,Apoptotic regulation,0.8365384615384616
+A549,Obatoclax,0.01,Apoptotic regulation,0.8849557522123894
+A549,Obatoclax,0.1,Apoptotic regulation,0.8820224719101124
+A549,Obatoclax,1.0,Apoptotic regulation,0.8516129032258064
+A549,Ofloxacin,0.01,Other,0.9008264462809917
+A549,Ofloxacin,0.1,Other,0.8974358974358975
+A549,Ofloxacin,1.0,Other,0.9357142857142857
+A549,PCI-34051,0.01,Epigenetic regulation,0.9090909090909091
+A549,PCI-34051,0.1,Epigenetic regulation,0.9351851851851852
+A549,PCI-34051,1.0,Epigenetic regulation,0.9487179487179487
+A549,PD173074,0.001,Tyrosine kinase signaling,0.9404761904761905
+A549,PD173074,0.01,Tyrosine kinase signaling,0.9302325581395349
+A549,PD173074,0.1,Tyrosine kinase signaling,0.916083916083916
+A549,PD173074,1.0,Tyrosine kinase signaling,0.8888888888888888
+A549,PD98059,0.001,Tyrosine kinase signaling,0.9361702127659575
+A549,PD98059,0.01,Tyrosine kinase signaling,0.9243697478991597
+A549,PD98059,0.1,Tyrosine kinase signaling,0.9310344827586207
+A549,PD98059,1.0,Tyrosine kinase signaling,0.92
+A549,PF-3845,0.01,Metabolic regulation,0.91
+A549,PF-3845,0.1,Metabolic regulation,0.8689655172413793
+A549,PF-3845,1.0,Metabolic regulation,0.8705035971223022
+A549,PF-573228,0.01,Focal adhesion signaling,0.7967479674796748
+A549,PF-573228,0.1,Focal adhesion signaling,0.8723404255319149
+A549,PF-573228,1.0,Focal adhesion signaling,0.8015873015873016
+A549,PFI-1,0.1,Epigenetic regulation,0.9043478260869565
+A549,PFI-1,1.0,Epigenetic regulation,0.8686131386861314
+A549,PHA-680632,0.1,Cell cycle regulation,0.675
+A549,PHA-680632,1.0,Cell cycle regulation,0.8155339805825242
+A549,PJ34,0.01,DNA damage & DNA repair,0.9354838709677419
+A549,PJ34,0.1,DNA damage & DNA repair,0.8449612403100775
+A549,PJ34,1.0,DNA damage & DNA repair,0.9078947368421053
+A549,Panobinostat,1.0,Epigenetic regulation,0.0
+A549,Patupilone,0.1,Cell cycle regulation,0.7049180327868853
+A549,Patupilone,1.0,Cell cycle regulation,0.7291666666666666
+A549,Pelitinib,0.001,Tyrosine kinase signaling,0.8351648351648352
+A549,Pelitinib,0.01,Tyrosine kinase signaling,0.8762886597938144
+A549,Pelitinib,0.1,Tyrosine kinase signaling,0.8861788617886179
+A549,Pelitinib,1.0,Tyrosine kinase signaling,0.9172413793103448
+A549,Pirarubicin,0.01,DNA damage & DNA repair,0.9340659340659341
+A549,Pirarubicin,0.1,DNA damage & DNA repair,0.8470588235294118
+A549,Pirarubicin,1.0,DNA damage & DNA repair,0.6966292134831461
+A549,Pracinostat,0.01,Epigenetic regulation,0.8936170212765957
+A549,Pracinostat,0.1,Epigenetic regulation,0.5441176470588235
+A549,Pracinostat,1.0,Epigenetic regulation,0.0
+A549,Prednisone,0.001,Nuclear receptor signaling,0.8764044943820225
+A549,Prednisone,0.01,Nuclear receptor signaling,0.9719626168224299
+A549,Prednisone,0.1,Nuclear receptor signaling,0.8758169934640523
+A549,Prednisone,1.0,Nuclear receptor signaling,0.9147727272727273
+A549,Quercetin,0.001,Antioxidant,0.9191919191919192
+A549,Quercetin,0.01,Antioxidant,0.9032258064516129
+A549,Quercetin,0.1,Antioxidant,0.8775510204081632
+A549,Quercetin,1.0,Antioxidant,0.8690476190476191
+A549,RG108,0.001,Epigenetic regulation,0.8536585365853658
+A549,RG108,0.01,Epigenetic regulation,0.868421052631579
+A549,RG108,0.1,Epigenetic regulation,0.8956043956043956
+A549,RG108,1.0,Epigenetic regulation,0.8599033816425121
+A549,Raltitrexed,0.01,DNA damage & DNA repair,0.7722772277227723
+A549,Raltitrexed,0.1,DNA damage & DNA repair,0.49514563106796117
+A549,Raltitrexed,1.0,DNA damage & DNA repair,0.41935483870967744
+A549,Ramelteon,0.001,Neuronal signaling,0.9886363636363636
+A549,Ramelteon,0.01,Neuronal signaling,0.918918918918919
+A549,Ramelteon,0.1,Neuronal signaling,0.8806818181818182
+A549,Ramelteon,1.0,Neuronal signaling,0.8636363636363636
+A549,Regorafenib,0.001,Tyrosine kinase signaling,0.9090909090909091
+A549,Regorafenib,0.01,Tyrosine kinase signaling,0.9344262295081968
+A549,Regorafenib,0.1,Tyrosine kinase signaling,0.9261744966442953
+A549,Regorafenib,1.0,Tyrosine kinase signaling,0.9125
+A549,Resminostat,0.001,Epigenetic regulation,0.8375
+A549,Resminostat,0.01,Epigenetic regulation,0.853448275862069
+A549,Resminostat,0.1,Epigenetic regulation,0.8571428571428571
+A549,Resminostat,1.0,Epigenetic regulation,0.016129032258064516
+A549,Resveratrol,0.001,Epigenetic regulation,0.9318181818181818
+A549,Resveratrol,0.1,Epigenetic regulation,0.9439252336448598
+A549,Resveratrol,1.0,Epigenetic regulation,0.9172932330827067
+A549,Rigosertib,0.001,Tyrosine kinase signaling,0.84375
+A549,Rigosertib,0.01,Tyrosine kinase signaling,0.875
+A549,Roscovitine,0.001,Cell cycle regulation,0.891566265060241
+A549,Roscovitine,0.01,Cell cycle regulation,0.8762886597938144
+A549,Roscovitine,0.1,Cell cycle regulation,0.869281045751634
+A549,Roscovitine,1.0,Cell cycle regulation,0.8715083798882681
+A549,Roxadustat,0.1,HIF signaling,0.8723404255319149
+A549,Roxadustat,1.0,HIF signaling,0.8986486486486487
+A549,Rucaparib,0.1,DNA damage & DNA repair,0.8571428571428571
+A549,Ruxolitinib,0.001,JAK/STAT signaling,0.9012345679012346
+A549,Ruxolitinib,0.1,JAK/STAT signaling,0.921875
+A549,Ruxolitinib,1.0,JAK/STAT signaling,0.8552631578947368
+A549,S-Ruxolitinib,0.001,JAK/STAT signaling,0.8823529411764706
+A549,S-Ruxolitinib,0.01,JAK/STAT signaling,0.8823529411764706
+A549,S-Ruxolitinib,0.1,JAK/STAT signaling,0.9127906976744186
+A549,S-Ruxolitinib,1.0,JAK/STAT signaling,0.8743455497382199
+A549,S3I-201,0.001,JAK/STAT signaling,0.9036144578313253
+A549,S3I-201,0.01,JAK/STAT signaling,0.8349514563106796
+A549,S3I-201,0.1,JAK/STAT signaling,0.8843537414965986
+A549,S3I-201,1.0,JAK/STAT signaling,0.8526315789473684
+A549,SB431542,0.1,TGF/BMP signaling,0.8833333333333333
+A549,SB431542,1.0,TGF/BMP signaling,0.9234449760765551
+A549,SGI-1776,0.001,JAK/STAT signaling,0.8936170212765957
+A549,SGI-1776,0.01,JAK/STAT signaling,0.9038461538461539
+A549,SGI-1776,0.1,JAK/STAT signaling,0.8679245283018868
+A549,SGI-1776,1.0,JAK/STAT signaling,0.8601398601398601
+A549,SL-327,0.001,Tyrosine kinase signaling,0.8823529411764706
+A549,SL-327,0.01,Tyrosine kinase signaling,0.9021739130434783
+A549,SL-327,0.1,Tyrosine kinase signaling,0.8031496062992126
+A549,SL-327,1.0,Tyrosine kinase signaling,0.8780487804878049
+A549,SNS-314,1.0,Cell cycle regulation,0.7244094488188977
+A549,SRT1720,0.001,Epigenetic regulation,0.891566265060241
+A549,SRT1720,0.01,Epigenetic regulation,0.9553571428571429
+A549,SRT1720,0.1,Epigenetic regulation,0.9144736842105263
+A549,SRT1720,1.0,Epigenetic regulation,0.9125
+A549,SRT2104,0.01,Epigenetic regulation,0.8823529411764706
+A549,SRT2104,0.1,Epigenetic regulation,0.9193548387096774
+A549,SRT2104,1.0,Epigenetic regulation,0.8980891719745223
+A549,SRT3025,0.1,Epigenetic regulation,0.8426966292134831
+A549,SRT3025,1.0,Epigenetic regulation,0.83
+A549,Selisistat,0.001,Epigenetic regulation,0.8292682926829268
+A549,Selisistat,0.01,Epigenetic regulation,0.8777777777777778
+A549,Selisistat,0.1,Epigenetic regulation,0.875
+A549,Selisistat,1.0,Epigenetic regulation,0.7951807228915663
+A549,Sirtinol,0.001,Epigenetic regulation,0.9090909090909091
+A549,Sirtinol,0.01,Epigenetic regulation,0.9166666666666666
+A549,Sirtinol,0.1,Epigenetic regulation,0.875968992248062
+A549,Sirtinol,1.0,Epigenetic regulation,0.8571428571428571
+A549,Sodium,0.001,Epigenetic regulation,0.8962264150943396
+A549,Sodium,0.01,Epigenetic regulation,0.912621359223301
+A549,Sodium,0.1,Epigenetic regulation,0.8936170212765957
+A549,Sodium,1.0,Epigenetic regulation,0.8862559241706162
+A549,Sorafenib,0.001,Tyrosine kinase signaling,0.898989898989899
+A549,Sorafenib,0.01,Tyrosine kinase signaling,0.9326923076923077
+A549,Sorafenib,0.1,Tyrosine kinase signaling,0.841726618705036
+A549,Sorafenib,1.0,Tyrosine kinase signaling,0.8571428571428571
+A549,Streptozotocin,0.001,DNA damage & DNA repair,0.9439252336448598
+A549,Streptozotocin,0.01,DNA damage & DNA repair,0.9159663865546218
+A549,Streptozotocin,0.1,DNA damage & DNA repair,0.848314606741573
+A549,Streptozotocin,1.0,DNA damage & DNA repair,0.8963414634146342
+A549,TAK-901,0.1,Tyrosine kinase signaling,0.782608695652174
+A549,TG101209,0.001,JAK/STAT signaling,0.8823529411764706
+A549,TG101209,0.01,JAK/STAT signaling,0.89171974522293
+A549,TG101209,0.1,JAK/STAT signaling,0.8429752066115702
+A549,TG101209,1.0,JAK/STAT signaling,0.8602150537634409
+A549,TGX-221,0.001,Tyrosine kinase signaling,0.8823529411764706
+A549,TGX-221,0.01,Tyrosine kinase signaling,0.839622641509434
+A549,TGX-221,0.1,Tyrosine kinase signaling,0.903448275862069
+A549,TGX-221,1.0,Tyrosine kinase signaling,0.8809523809523809
+A549,TMP195,0.1,Epigenetic regulation,0.9222222222222223
+A549,TMP195,1.0,Epigenetic regulation,0.927536231884058
+A549,Tacedinaline,0.001,Epigenetic regulation,0.927710843373494
+A549,Tacedinaline,0.01,Epigenetic regulation,0.9256198347107438
+A549,Tacedinaline,0.1,Epigenetic regulation,0.9136690647482014
+A549,Tacedinaline,1.0,Epigenetic regulation,0.8784530386740331
+A549,Tanespimycin,0.001,Protein folding & Protein degradation,0.8942307692307693
+A549,Tanespimycin,0.01,Protein folding & Protein degradation,0.8817204301075269
+A549,Tanespimycin,0.1,Protein folding & Protein degradation,0.8160919540229885
+A549,Tanespimycin,1.0,Protein folding & Protein degradation,0.8375
+A549,Tazemetostat,0.01,Epigenetic regulation,0.9130434782608695
+A549,Tazemetostat,0.1,Epigenetic regulation,0.9098360655737705
+A549,Tazemetostat,1.0,Epigenetic regulation,0.9263803680981595
+A549,Temsirolimus,0.1,Tyrosine kinase signaling,0.824
+A549,Temsirolimus,1.0,Tyrosine kinase signaling,0.9130434782608695
+A549,Thalidomide,0.001,Protein folding & Protein degradation,0.9021739130434783
+A549,Thalidomide,0.01,Protein folding & Protein degradation,0.8823529411764706
+A549,Thalidomide,0.1,Protein folding & Protein degradation,0.8870967741935484
+A549,Thalidomide,1.0,Protein folding & Protein degradation,0.8764705882352941
+A549,Thiotepa,0.001,DNA damage & DNA repair,0.9425287356321839
+A549,Thiotepa,0.01,DNA damage & DNA repair,0.9152542372881356
+A549,Thiotepa,0.1,DNA damage & DNA repair,0.875
+A549,Thiotepa,1.0,DNA damage & DNA repair,0.7635135135135135
+A549,Tie2,0.001,Tyrosine kinase signaling,0.9213483146067416
+A549,Tie2,0.01,Tyrosine kinase signaling,0.8771929824561403
+A549,Tie2,0.1,Tyrosine kinase signaling,0.8783783783783784
+A549,Tie2,1.0,Tyrosine kinase signaling,0.9017857142857143
+A549,Tofacitinib,0.001,JAK/STAT signaling,0.8271604938271605
+A549,Tofacitinib,0.01,JAK/STAT signaling,0.8773584905660378
+A549,Tofacitinib,0.1,JAK/STAT signaling,0.8920863309352518
+A549,Tofacitinib,1.0,JAK/STAT signaling,0.907103825136612
+A549,Toremifene,0.001,Nuclear receptor signaling,0.8255813953488372
+A549,Toremifene,0.01,Nuclear receptor signaling,0.8636363636363636
+A549,Toremifene,0.1,Nuclear receptor signaling,0.875968992248062
+A549,Tozasertib,0.1,Cell cycle regulation,0.8095238095238095
+A549,Tozasertib,1.0,Cell cycle regulation,0.7029702970297029
+A549,Trametinib,0.01,Tyrosine kinase signaling,0.8191489361702128
+A549,Trametinib,0.1,Tyrosine kinase signaling,0.8972602739726028
+A549,Trametinib,1.0,Tyrosine kinase signaling,0.848
+A549,Tranylcypromine,0.001,Neuronal signaling,0.9180327868852459
+A549,Tranylcypromine,0.01,Neuronal signaling,0.8859649122807017
+A549,Tranylcypromine,0.1,Neuronal signaling,0.859375
+A549,Tranylcypromine,1.0,Neuronal signaling,0.8932038834951457
+A549,Triamcinolone,0.001,Nuclear receptor signaling,0.8941176470588236
+A549,Triamcinolone,0.01,Nuclear receptor signaling,0.9051724137931034
+A549,Triamcinolone,0.1,Nuclear receptor signaling,0.9020979020979021
+A549,Triamcinolone,1.0,Nuclear receptor signaling,0.8313953488372093
+A549,Trichostatin,0.001,Epigenetic regulation,0.9
+A549,Trichostatin,0.01,Epigenetic regulation,0.8952380952380953
+A549,Trichostatin,0.1,Epigenetic regulation,0.9172932330827067
+A549,Trichostatin,1.0,Epigenetic regulation,0.0
+A549,Tubastatin,0.001,Epigenetic regulation,0.9130434782608695
+A549,Tubastatin,0.01,Epigenetic regulation,0.9307692307692308
+A549,Tubastatin,0.1,Epigenetic regulation,0.8875
+A549,Tubastatin,1.0,Epigenetic regulation,0.8910891089108911
+A549,Tucidinostat,0.1,Epigenetic regulation,0.8632478632478633
+A549,Tucidinostat,1.0,Epigenetic regulation,0.8740157480314961
+A549,UNC0379,0.001,Epigenetic regulation,0.8736842105263158
+A549,UNC0379,0.01,Epigenetic regulation,0.8761061946902655
+A549,UNC0379,0.1,Epigenetic regulation,0.8780487804878049
+A549,UNC0379,1.0,Epigenetic regulation,0.559322033898305
+A549,UNC0631,0.001,Epigenetic regulation,0.8089887640449438
+A549,UNC0631,0.01,Epigenetic regulation,0.8839285714285714
+A549,UNC0631,0.1,Epigenetic regulation,0.8827586206896552
+A549,UNC0631,1.0,Epigenetic regulation,0.8688524590163934
+A549,UNC1999,0.001,Epigenetic regulation,0.8809523809523809
+A549,UNC1999,0.1,Epigenetic regulation,0.9022556390977443
+A549,UNC1999,1.0,Epigenetic regulation,0.9452054794520548
+A549,Valproic,0.001,Epigenetic regulation,0.8666666666666667
+A549,Valproic,0.01,Epigenetic regulation,0.9047619047619048
+A549,Valproic,0.1,Epigenetic regulation,0.9266666666666666
+A549,Valproic,1.0,Epigenetic regulation,0.8844444444444445
+A549,Vandetanib,0.01,Tyrosine kinase signaling,0.8288288288288288
+A549,Vandetanib,0.1,Tyrosine kinase signaling,0.8562091503267973
+A549,Vandetanib,1.0,Tyrosine kinase signaling,0.8394160583941606
+A549,Veliparib,0.001,DNA damage & DNA repair,0.8414634146341463
+A549,Veliparib,0.01,DNA damage & DNA repair,0.9090909090909091
+A549,Veliparib,0.1,DNA damage & DNA repair,0.8951048951048951
+A549,Veliparib,1.0,DNA damage & DNA repair,0.8894472361809045
+A549,WHI-P154,0.001,JAK/STAT signaling,0.8645833333333334
+A549,WHI-P154,0.01,JAK/STAT signaling,0.8709677419354839
+A549,WHI-P154,0.1,JAK/STAT signaling,0.867816091954023
+A549,WHI-P154,1.0,JAK/STAT signaling,0.8529411764705882
+A549,WP1066,0.001,JAK/STAT signaling,0.9479166666666666
+A549,WP1066,0.01,JAK/STAT signaling,0.8292682926829268
+A549,WP1066,0.1,JAK/STAT signaling,0.8662790697674418
+A549,WP1066,1.0,JAK/STAT signaling,0.8378378378378378
+A549,XAV-939,0.01,TGF/BMP signaling,0.84375
+A549,XAV-939,0.1,TGF/BMP signaling,0.8622754491017964
+A549,XAV-939,1.0,TGF/BMP signaling,0.8191489361702128
+A549,ZM,0.01,Cell cycle regulation,0.9019607843137255
+A549,ZM,0.1,Cell cycle regulation,0.8350515463917526
+A549,ZM,1.0,Cell cycle regulation,0.8350515463917526
+A549,Zileuton,0.001,Metabolic regulation,0.8526315789473684
+A549,Zileuton,0.01,Metabolic regulation,0.9017857142857143
+A549,Zileuton,0.1,Metabolic regulation,0.9021739130434783
+A549,Zileuton,1.0,Metabolic regulation,0.8674698795180723
+K562,(+)-JQ1,0.001,Epigenetic regulation,0.9294117647058824
+K562,(+)-JQ1,0.01,Epigenetic regulation,0.92
+K562,(+)-JQ1,0.1,Epigenetic regulation,0.896551724137931
+K562,(+)-JQ1,1.0,Epigenetic regulation,0.900990099009901
+K562,2-Methoxyestradiol,0.01,HIF signaling,0.9051724137931034
+K562,2-Methoxyestradiol,0.1,HIF signaling,0.8936170212765957
+K562,A-366,0.001,Epigenetic regulation,0.91
+K562,A-366,0.01,Epigenetic regulation,0.8829787234042553
+K562,A-366,0.1,Epigenetic regulation,0.89375
+K562,A-366,1.0,Epigenetic regulation,0.8604651162790697
+K562,ABT-737,0.001,Apoptotic regulation,0.9021739130434783
+K562,ABT-737,0.01,Apoptotic regulation,0.8596491228070176
+K562,ABT-737,0.1,Apoptotic regulation,0.9196428571428571
+K562,ABT-737,1.0,Apoptotic regulation,0.9379310344827586
+K562,AC480,0.001,Tyrosine kinase signaling,0.8780487804878049
+K562,AC480,0.01,Tyrosine kinase signaling,0.8585858585858586
+K562,AC480,0.1,Tyrosine kinase signaling,0.9028571428571428
+K562,AC480,1.0,Tyrosine kinase signaling,0.9166666666666666
+K562,AG-14361,0.001,DNA damage & DNA repair,0.8690476190476191
+K562,AG-14361,0.01,DNA damage & DNA repair,0.9035087719298246
+K562,AG-14361,0.1,DNA damage & DNA repair,0.8840579710144928
+K562,AG-14361,1.0,DNA damage & DNA repair,0.8926553672316384
+K562,AG-490,0.001,Tyrosine kinase signaling,0.8210526315789474
+K562,AG-490,0.01,Tyrosine kinase signaling,0.8928571428571429
+K562,AG-490,0.1,Tyrosine kinase signaling,0.8846153846153846
+K562,AG-490,1.0,Tyrosine kinase signaling,0.8860103626943006
+K562,AICAR,0.001,PKC signaling,0.85
+K562,AICAR,0.01,PKC signaling,0.88
+K562,AICAR,0.1,PKC signaling,0.8827586206896552
+K562,AICAR,1.0,PKC signaling,0.8970588235294118
+K562,AMG-900,0.01,Cell cycle regulation,0.8068181818181818
+K562,AMG-900,0.1,Cell cycle regulation,0.823076923076923
+K562,AMG-900,1.0,Cell cycle regulation,0.9006622516556292
+K562,AR-42,0.001,Epigenetic regulation,0.9361702127659575
+K562,AT9283,0.01,JAK/STAT signaling,0.8192771084337349
+K562,AZ,0.001,JAK/STAT signaling,0.898876404494382
+K562,AZ,0.01,JAK/STAT signaling,0.923728813559322
+K562,AZ,0.1,JAK/STAT signaling,0.8217821782178217
+K562,AZ,1.0,JAK/STAT signaling,0.7614678899082569
+K562,AZD1480,0.001,JAK/STAT signaling,0.88
+K562,AZD1480,0.01,JAK/STAT signaling,0.9259259259259259
+K562,AZD1480,0.1,JAK/STAT signaling,0.8790322580645161
+K562,Alendronate,0.001,Metabolic regulation,0.9411764705882353
+K562,Alendronate,0.01,Metabolic regulation,0.8727272727272727
+K562,Alendronate,0.1,Metabolic regulation,0.8931297709923665
+K562,Alendronate,1.0,Metabolic regulation,0.8905472636815921
+K562,Alisertib,0.1,Cell cycle regulation,0.8034188034188035
+K562,Alisertib,1.0,Cell cycle regulation,0.717391304347826
+K562,Altretamine,0.001,DNA damage & DNA repair,0.8125
+K562,Altretamine,0.01,DNA damage & DNA repair,0.9603174603174603
+K562,Altretamine,0.1,DNA damage & DNA repair,0.9388888888888889
+K562,Altretamine,1.0,DNA damage & DNA repair,0.9240506329113924
+K562,Alvespimycin,0.001,Protein folding & Protein degradation,0.8409090909090909
+K562,Alvespimycin,1.0,Protein folding & Protein degradation,0.7777777777777778
+K562,Aminoglutethimide,0.001,Metabolic regulation,0.9306930693069307
+K562,Aminoglutethimide,0.01,Metabolic regulation,0.9145299145299145
+K562,Aminoglutethimide,0.1,Metabolic regulation,0.9161676646706587
+K562,Aminoglutethimide,1.0,Metabolic regulation,0.9004739336492891
+K562,Amisulpride,0.001,Neuronal signaling,0.9230769230769231
+K562,Amisulpride,0.01,Neuronal signaling,0.8407079646017699
+K562,Amisulpride,0.1,Neuronal signaling,0.9
+K562,Amisulpride,1.0,Neuronal signaling,0.8928571428571429
+K562,Anacardic,0.001,Epigenetic regulation,0.9456521739130435
+K562,Anacardic,0.01,Epigenetic regulation,0.8928571428571429
+K562,Anacardic,0.1,Epigenetic regulation,0.916030534351145
+K562,Anacardic,1.0,Epigenetic regulation,0.9207317073170732
+K562,Andarine,0.001,Nuclear receptor signaling,0.8765432098765432
+K562,Andarine,0.01,Nuclear receptor signaling,0.8898305084745762
+K562,Andarine,0.1,Nuclear receptor signaling,0.8954248366013072
+K562,Andarine,1.0,Nuclear receptor signaling,0.8605769230769231
+K562,Aurora,0.001,Cell cycle regulation,0.8777777777777778
+K562,Aurora,0.01,Cell cycle regulation,0.9099099099099099
+K562,Aurora,0.1,Cell cycle regulation,0.8780487804878049
+K562,Aurora,1.0,Cell cycle regulation,0.9043478260869565
+K562,Avagacestat,0.001,Protein folding & Protein degradation,0.9239130434782609
+K562,Avagacestat,0.01,Protein folding & Protein degradation,0.926605504587156
+K562,Avagacestat,0.1,Protein folding & Protein degradation,0.9310344827586207
+K562,Avagacestat,1.0,Protein folding & Protein degradation,0.9259259259259259
+K562,Azacitidine,0.001,Epigenetic regulation,0.8636363636363636
+K562,Azacitidine,0.01,Epigenetic regulation,0.9540229885057471
+K562,Azacitidine,0.1,Epigenetic regulation,0.9038461538461539
+K562,Azacitidine,1.0,Epigenetic regulation,0.8627450980392157
+K562,BMS-265246,0.001,Cell cycle regulation,0.93
+K562,BMS-265246,0.01,Cell cycle regulation,0.8521739130434782
+K562,BMS-265246,0.1,Cell cycle regulation,0.8924050632911392
+K562,BMS-265246,1.0,Cell cycle regulation,0.9290322580645162
+K562,BMS-536924,0.001,Tyrosine kinase signaling,0.9444444444444444
+K562,BMS-536924,0.01,Tyrosine kinase signaling,0.9243697478991597
+K562,BMS-536924,0.1,Tyrosine kinase signaling,0.8882978723404256
+K562,BMS-536924,1.0,Tyrosine kinase signaling,0.9090909090909091
+K562,BMS-754807,0.001,Tyrosine kinase signaling,0.8409090909090909
+K562,BMS-754807,0.01,Tyrosine kinase signaling,0.904
+K562,BMS-754807,0.1,Tyrosine kinase signaling,0.84472049689441
+K562,BMS-754807,1.0,Tyrosine kinase signaling,0.8050314465408805
+K562,BMS-911543,0.01,JAK/STAT signaling,0.9148936170212766
+K562,BMS-911543,0.1,JAK/STAT signaling,0.8866666666666667
+K562,BMS-911543,1.0,JAK/STAT signaling,0.9329896907216495
+K562,BRD4770,0.001,Epigenetic regulation,0.8686868686868687
+K562,BRD4770,0.01,Epigenetic regulation,0.8854166666666666
+K562,BRD4770,0.1,Epigenetic regulation,0.8776978417266187
+K562,BRD4770,1.0,Epigenetic regulation,0.9044585987261147
+K562,Barasertib,0.1,Cell cycle regulation,0.7272727272727273
+K562,Barasertib,1.0,Cell cycle regulation,0.8428571428571429
+K562,Baricitinib,0.001,JAK/STAT signaling,0.9213483146067416
+K562,Baricitinib,0.01,JAK/STAT signaling,0.9072164948453608
+K562,Baricitinib,0.1,JAK/STAT signaling,0.8908045977011494
+K562,Baricitinib,1.0,JAK/STAT signaling,0.9064039408866995
+K562,Belinostat,0.001,Epigenetic regulation,0.9294117647058824
+K562,Belinostat,0.01,Epigenetic regulation,0.8425925925925926
+K562,Belinostat,0.1,Epigenetic regulation,0.8661417322834646
+K562,Bisindolylmaleimide,0.001,PKC signaling,0.8645833333333334
+K562,Bisindolylmaleimide,0.01,PKC signaling,0.9072164948453608
+K562,Bisindolylmaleimide,0.1,PKC signaling,0.9565217391304348
+K562,Busulfan,0.001,DNA damage & DNA repair,0.8910891089108911
+K562,Busulfan,0.01,DNA damage & DNA repair,0.888
+K562,Busulfan,0.1,DNA damage & DNA repair,0.8781725888324873
+K562,Busulfan,1.0,DNA damage & DNA repair,0.8926829268292683
+K562,CEP-33779,0.001,JAK/STAT signaling,0.8686868686868687
+K562,CEP-33779,0.01,JAK/STAT signaling,0.9565217391304348
+K562,CEP-33779,0.1,JAK/STAT signaling,0.9194630872483222
+K562,CEP-33779,1.0,JAK/STAT signaling,0.9171597633136095
+K562,CUDC-101,0.001,Epigenetic regulation,0.8857142857142857
+K562,CUDC-101,0.01,Epigenetic regulation,0.9222222222222223
+K562,CUDC-101,0.1,Epigenetic regulation,0.8660714285714286
+K562,CYC116,0.001,Cell cycle regulation,0.8295454545454546
+K562,CYC116,0.01,Cell cycle regulation,0.9411764705882353
+K562,CYC116,0.1,Cell cycle regulation,0.8589743589743589
+K562,CYC116,1.0,Cell cycle regulation,0.8405797101449275
+K562,Capecitabine,0.001,DNA damage & DNA repair,0.8829787234042553
+K562,Capecitabine,0.01,DNA damage & DNA repair,0.9043478260869565
+K562,Capecitabine,0.1,DNA damage & DNA repair,0.9202453987730062
+K562,Capecitabine,1.0,DNA damage & DNA repair,0.8956521739130435
+K562,Carmofur,0.001,DNA damage & DNA repair,0.8773584905660378
+K562,Carmofur,0.01,DNA damage & DNA repair,0.8990825688073395
+K562,Carmofur,0.1,DNA damage & DNA repair,0.9171270718232044
+K562,Carmofur,1.0,DNA damage & DNA repair,0.9061032863849765
+K562,Cediranib,0.001,Tyrosine kinase signaling,0.8585858585858586
+K562,Cediranib,0.01,Tyrosine kinase signaling,0.8854961832061069
+K562,Cediranib,0.1,Tyrosine kinase signaling,0.9171597633136095
+K562,Cediranib,1.0,Tyrosine kinase signaling,0.8941176470588236
+K562,Celecoxib,0.01,Other,0.9065420560747663
+K562,Celecoxib,0.1,Other,0.8313953488372093
+K562,Celecoxib,1.0,Other,0.9223300970873787
+K562,Cerdulatinib,0.001,JAK/STAT signaling,0.9196428571428571
+K562,Cerdulatinib,0.01,JAK/STAT signaling,0.9035087719298246
+K562,Cerdulatinib,0.1,JAK/STAT signaling,0.8918918918918919
+K562,Cerdulatinib,1.0,JAK/STAT signaling,0.8471337579617835
+K562,Cimetidine,0.001,Other,0.9024390243902439
+K562,Cimetidine,0.01,Other,0.8807339449541285
+K562,Cimetidine,0.1,Other,0.8785714285714286
+K562,Cimetidine,1.0,Other,0.8926553672316384
+K562,Clevudine,0.001,DNA damage & DNA repair,0.925531914893617
+K562,Clevudine,0.01,DNA damage & DNA repair,0.9326923076923077
+K562,Clevudine,0.1,DNA damage & DNA repair,0.8986486486486487
+K562,Clevudine,1.0,DNA damage & DNA repair,0.9308510638297872
+K562,Costunolide,0.001,JAK/STAT signaling,0.963963963963964
+K562,Costunolide,0.01,JAK/STAT signaling,0.8913043478260869
+K562,Costunolide,0.1,JAK/STAT signaling,0.9315068493150684
+K562,Costunolide,1.0,JAK/STAT signaling,0.8629441624365483
+K562,Crizotinib,0.001,Tyrosine kinase signaling,0.8876404494382022
+K562,Crizotinib,0.01,Tyrosine kinase signaling,0.8585858585858586
+K562,Crizotinib,0.1,Tyrosine kinase signaling,0.8072289156626506
+K562,Curcumin,0.001,Other,0.8761904761904762
+K562,Curcumin,0.01,Other,0.9120879120879121
+K562,Curcumin,0.1,Other,0.9006211180124224
+K562,Curcumin,1.0,Other,0.844559585492228
+K562,Cyclocytidine,0.001,DNA damage & DNA repair,0.8539325842696629
+K562,Cyclocytidine,0.01,DNA damage & DNA repair,0.7796610169491526
+K562,Cyclocytidine,0.1,DNA damage & DNA repair,0.8805970149253731
+K562,Cyclocytidine,1.0,DNA damage & DNA repair,0.8850574712643678
+K562,Danusertib,1.0,Cell cycle regulation,0.6559139784946236
+K562,Daphnetin,0.001,Antioxidant,0.9607843137254902
+K562,Daphnetin,0.01,Antioxidant,0.9134615384615384
+K562,Daphnetin,0.1,Antioxidant,0.9333333333333333
+K562,Daphnetin,1.0,Antioxidant,0.891156462585034
+K562,Dasatinib,1.0,Tyrosine kinase signaling,0.7530864197530864
+K562,Decitabine,0.001,Epigenetic regulation,0.9090909090909091
+K562,Decitabine,0.01,Epigenetic regulation,0.8910891089108911
+K562,Decitabine,0.1,Epigenetic regulation,0.8849557522123894
+K562,Decitabine,1.0,Epigenetic regulation,0.9155844155844156
+K562,Disulfiram,0.001,Metabolic regulation,0.9130434782608695
+K562,Disulfiram,0.01,Metabolic regulation,0.8813559322033898
+K562,Disulfiram,0.1,Metabolic regulation,0.9028571428571428
+K562,Disulfiram,1.0,Metabolic regulation,0.9106145251396648
+K562,Divalproex,0.001,Epigenetic regulation,0.8478260869565217
+K562,Divalproex,0.01,Epigenetic regulation,0.8947368421052632
+K562,Divalproex,0.1,Epigenetic regulation,0.9298245614035088
+K562,Divalproex,1.0,Epigenetic regulation,0.8961748633879781
+K562,Droxinostat,0.001,Epigenetic regulation,0.9302325581395349
+K562,Droxinostat,0.01,Epigenetic regulation,0.8823529411764706
+K562,Droxinostat,0.1,Epigenetic regulation,0.8954248366013072
+K562,Droxinostat,1.0,Epigenetic regulation,0.8698630136986302
+K562,EED226,0.001,Epigenetic regulation,0.8705882352941177
+K562,EED226,0.01,Epigenetic regulation,0.9047619047619048
+K562,EED226,0.1,Epigenetic regulation,0.9285714285714286
+K562,EED226,1.0,Epigenetic regulation,0.9151515151515152
+K562,ENMD-2076,0.001,Cell cycle regulation,0.8218390804597702
+K562,ENMD-2076,0.01,Cell cycle regulation,0.893048128342246
+K562,ENMD-2076,0.1,Cell cycle regulation,0.7877358490566038
+K562,ENMD-2076,1.0,Cell cycle regulation,0.7887931034482759
+K562,Ellagic,0.01,Antioxidant,0.9238095238095239
+K562,Ellagic,0.1,Antioxidant,0.8608695652173913
+K562,Ellagic,1.0,Antioxidant,0.8829268292682927
+K562,Entacapone,0.001,Neuronal signaling,0.9425287356321839
+K562,Entacapone,0.01,Neuronal signaling,0.925531914893617
+K562,Entacapone,0.1,Neuronal signaling,0.8472222222222222
+K562,Entacapone,1.0,Neuronal signaling,0.893048128342246
+K562,Entinostat,0.01,Epigenetic regulation,0.875
+K562,Entinostat,0.1,Epigenetic regulation,0.8296296296296296
+K562,Entinostat,1.0,Epigenetic regulation,0.37209302325581395
+K562,Enzastaurin,0.01,PKC signaling,0.8415841584158416
+K562,Enzastaurin,0.1,PKC signaling,0.9085365853658537
+K562,Enzastaurin,1.0,PKC signaling,0.8947368421052632
+K562,FLLL32,0.001,JAK/STAT signaling,0.9019607843137255
+K562,FLLL32,0.01,JAK/STAT signaling,0.8811881188118812
+K562,FLLL32,0.1,JAK/STAT signaling,0.8707482993197279
+K562,Fasudil,0.001,Focal adhesion signaling,0.8795180722891566
+K562,Fasudil,0.01,Focal adhesion signaling,0.8686868686868687
+K562,Fasudil,0.1,Focal adhesion signaling,0.8943661971830986
+K562,Fasudil,1.0,Focal adhesion signaling,0.9074074074074074
+K562,Fedratinib,0.1,JAK/STAT signaling,0.9215686274509803
+K562,Filgotinib,0.001,JAK/STAT signaling,0.8777777777777778
+K562,Filgotinib,0.01,JAK/STAT signaling,0.84375
+K562,Filgotinib,0.1,JAK/STAT signaling,0.8943661971830986
+K562,Filgotinib,1.0,JAK/STAT signaling,0.8791208791208791
+K562,Flavopiridol,0.001,Cell cycle regulation,0.9176470588235294
+K562,Fluorouracil,0.001,DNA damage & DNA repair,0.8125
+K562,Fluorouracil,0.01,DNA damage & DNA repair,0.9252336448598131
+K562,Fluorouracil,0.1,DNA damage & DNA repair,0.875
+K562,Fluorouracil,1.0,DNA damage & DNA repair,0.8818181818181818
+K562,Fulvestrant,0.001,Nuclear receptor signaling,0.875
+K562,Fulvestrant,0.01,Nuclear receptor signaling,0.9224137931034483
+K562,Fulvestrant,0.1,Nuclear receptor signaling,0.8661971830985915
+K562,Fulvestrant,1.0,Nuclear receptor signaling,0.9034090909090909
+K562,G007-LK,0.001,TGF/BMP signaling,0.9411764705882353
+K562,G007-LK,0.01,TGF/BMP signaling,0.9285714285714286
+K562,G007-LK,0.1,TGF/BMP signaling,0.8992248062015504
+K562,G007-LK,1.0,TGF/BMP signaling,0.9802631578947368
+K562,GSK,0.001,Epigenetic regulation,0.9195402298850575
+K562,GSK,0.01,Epigenetic regulation,0.9181818181818182
+K562,GSK,0.1,Epigenetic regulation,0.891566265060241
+K562,GSK,1.0,Epigenetic regulation,0.9290322580645162
+K562,GSK-LSD1,0.001,Epigenetic regulation,0.8557692307692307
+K562,GSK-LSD1,0.01,Epigenetic regulation,0.8876404494382022
+K562,GSK-LSD1,0.1,Epigenetic regulation,0.8813559322033898
+K562,GSK-LSD1,1.0,Epigenetic regulation,0.9425287356321839
+K562,GSK1070916,0.01,Cell cycle regulation,0.8148148148148148
+K562,GSK1070916,0.1,Cell cycle regulation,0.8255813953488372
+K562,GSK1070916,1.0,Cell cycle regulation,0.8974358974358975
+K562,Gandotinib,0.01,JAK/STAT signaling,0.8316831683168316
+K562,Gandotinib,0.1,JAK/STAT signaling,0.9148936170212766
+K562,Gandotinib,1.0,JAK/STAT signaling,0.8356164383561644
+K562,Givinostat,0.01,Epigenetic regulation,0.8901098901098901
+K562,Givinostat,0.1,Epigenetic regulation,0.8260869565217391
+K562,Glesatinib?(MGCD265),0.001,Tyrosine kinase signaling,0.8842105263157894
+K562,Glesatinib?(MGCD265),0.01,Tyrosine kinase signaling,0.904
+K562,Glesatinib?(MGCD265),0.1,Tyrosine kinase signaling,0.8867924528301887
+K562,Hesperadin,0.1,Cell cycle regulation,0.8203125
+K562,Hesperadin,1.0,Cell cycle regulation,0.8191489361702128
+K562,INO-1001,0.001,DNA damage & DNA repair,0.891566265060241
+K562,INO-1001,0.01,DNA damage & DNA repair,0.8620689655172413
+K562,INO-1001,0.1,DNA damage & DNA repair,0.8902439024390244
+K562,INO-1001,1.0,DNA damage & DNA repair,0.8918918918918919
+K562,IOX2,0.001,HIF signaling,0.9333333333333333
+K562,IOX2,0.01,HIF signaling,0.9206349206349206
+K562,IOX2,0.1,HIF signaling,0.917910447761194
+K562,IOX2,1.0,HIF signaling,0.8736842105263158
+K562,ITSA-1,0.001,Epigenetic regulation,0.8192771084337349
+K562,ITSA-1,0.01,Epigenetic regulation,0.9428571428571428
+K562,ITSA-1,0.1,Epigenetic regulation,0.8636363636363636
+K562,ITSA-1,1.0,Epigenetic regulation,0.9006622516556292
+K562,Iniparib,0.01,DNA damage & DNA repair,0.9135802469135802
+K562,Iniparib,0.1,DNA damage & DNA repair,0.8895705521472392
+K562,Iniparib,1.0,DNA damage & DNA repair,0.8689655172413793
+K562,Ivosidenib,0.01,Metabolic regulation,0.8487394957983193
+K562,Ivosidenib,0.1,Metabolic regulation,0.8875739644970414
+K562,Ivosidenib,1.0,Metabolic regulation,0.9172413793103448
+K562,JNJ-26854165,0.001,Apoptotic regulation,0.9294117647058824
+K562,JNJ-26854165,0.1,Apoptotic regulation,0.9559748427672956
+K562,JNJ-26854165,1.0,Apoptotic regulation,0.9542857142857143
+K562,JNJ-7706621,0.001,Cell cycle regulation,0.8928571428571429
+K562,JNJ-7706621,0.01,Cell cycle regulation,0.918918918918919
+K562,JNJ-7706621,0.1,Cell cycle regulation,0.8571428571428571
+K562,KW-2449,0.001,Tyrosine kinase signaling,0.8658536585365854
+K562,KW-2449,0.01,Tyrosine kinase signaling,0.8956521739130435
+K562,KW-2449,0.1,Tyrosine kinase signaling,0.8582677165354331
+K562,KW-2449,1.0,Tyrosine kinase signaling,0.8346456692913385
+K562,Ki16425,0.001,Other,0.9285714285714286
+K562,Ki16425,0.01,Other,0.9405940594059405
+K562,Ki16425,0.1,Other,0.8838709677419355
+K562,Ki16425,1.0,Other,0.9230769230769231
+K562,Ki8751,0.01,Tyrosine kinase signaling,0.9019607843137255
+K562,Ki8751,0.1,Tyrosine kinase signaling,0.910828025477707
+K562,Ki8751,1.0,Tyrosine kinase signaling,0.8768115942028986
+K562,Lapatinib,0.001,Tyrosine kinase signaling,0.8409090909090909
+K562,Lapatinib,0.01,Tyrosine kinase signaling,0.9217391304347826
+K562,Lapatinib,0.1,Tyrosine kinase signaling,0.888
+K562,Lapatinib,1.0,Tyrosine kinase signaling,0.9154929577464789
+K562,Lenalidomide,0.001,Protein folding & Protein degradation,0.9523809523809523
+K562,Lenalidomide,0.01,Protein folding & Protein degradation,0.9494949494949495
+K562,Lenalidomide,0.1,Protein folding & Protein degradation,0.8866666666666667
+K562,Lenalidomide,1.0,Protein folding & Protein degradation,0.9037433155080213
+K562,Linifanib,0.001,Tyrosine kinase signaling,0.875
+K562,Linifanib,0.01,Tyrosine kinase signaling,0.8557692307692307
+K562,Linifanib,0.1,Tyrosine kinase signaling,0.9050632911392406
+K562,Linifanib,1.0,Tyrosine kinase signaling,0.9105263157894737
+K562,Lomustine,0.001,DNA damage & DNA repair,0.9101123595505618
+K562,Lomustine,0.01,DNA damage & DNA repair,0.8771929824561403
+K562,Lomustine,0.1,DNA damage & DNA repair,0.9060402684563759
+K562,Lomustine,1.0,DNA damage & DNA repair,0.89937106918239
+K562,M344,0.001,Epigenetic regulation,0.9052631578947369
+K562,M344,0.01,Epigenetic regulation,0.9108910891089109
+K562,M344,0.1,Epigenetic regulation,0.8484848484848485
+K562,MC1568,0.01,Epigenetic regulation,0.9029126213592233
+K562,MC1568,0.1,Epigenetic regulation,0.9261363636363636
+K562,MC1568,1.0,Epigenetic regulation,0.9081081081081082
+K562,MK-0752,0.001,Protein folding & Protein degradation,0.9230769230769231
+K562,MK-0752,0.01,Protein folding & Protein degradation,0.9326923076923077
+K562,MK-0752,0.1,Protein folding & Protein degradation,0.9107142857142857
+K562,MK-0752,1.0,Protein folding & Protein degradation,0.8833333333333333
+K562,MK-5108,0.001,Cell cycle regulation,0.845360824742268
+K562,MK-5108,0.01,Cell cycle regulation,0.8876404494382022
+K562,MK-5108,0.1,Cell cycle regulation,0.9015151515151515
+K562,MLN8054,0.1,Cell cycle regulation,0.8532110091743119
+K562,MLN8054,1.0,Cell cycle regulation,0.8451612903225807
+K562,Maraviroc,0.01,Other,0.8867924528301887
+K562,Maraviroc,0.1,Other,0.8926553672316384
+K562,Maraviroc,1.0,Other,0.9011627906976745
+K562,Meprednisone,0.001,Nuclear receptor signaling,0.8658536585365854
+K562,Meprednisone,0.01,Nuclear receptor signaling,0.9126984126984127
+K562,Meprednisone,0.1,Nuclear receptor signaling,0.9235668789808917
+K562,Meprednisone,1.0,Nuclear receptor signaling,0.8765957446808511
+K562,Mercaptopurine,0.001,DNA damage & DNA repair,0.8705882352941177
+K562,Mercaptopurine,0.01,DNA damage & DNA repair,0.9130434782608695
+K562,Mercaptopurine,0.1,DNA damage & DNA repair,0.911504424778761
+K562,Mercaptopurine,1.0,DNA damage & DNA repair,0.8769230769230769
+K562,Mesna,0.001,Antioxidant,0.8602150537634409
+K562,Mesna,0.01,Antioxidant,0.889763779527559
+K562,Mesna,0.1,Antioxidant,0.9147727272727273
+K562,Mesna,1.0,Antioxidant,0.911504424778761
+K562,Mocetinostat,0.01,Epigenetic regulation,0.9777777777777777
+K562,Mocetinostat,0.1,Epigenetic regulation,0.8137254901960784
+K562,Momelotinib,0.001,JAK/STAT signaling,0.8837209302325582
+K562,Momelotinib,0.01,JAK/STAT signaling,0.9238095238095239
+K562,Momelotinib,0.1,JAK/STAT signaling,0.9022556390977443
+K562,Momelotinib,1.0,JAK/STAT signaling,0.865546218487395
+K562,Motesanib,0.001,Tyrosine kinase signaling,0.8809523809523809
+K562,Motesanib,0.01,Tyrosine kinase signaling,0.8780487804878049
+K562,Motesanib,0.1,Tyrosine kinase signaling,0.9096385542168675
+K562,Motesanib,1.0,Tyrosine kinase signaling,0.8611111111111112
+K562,NVP-BSK805,0.001,JAK/STAT signaling,0.9010989010989011
+K562,NVP-BSK805,0.01,JAK/STAT signaling,0.9439252336448598
+K562,NVP-BSK805,0.1,JAK/STAT signaling,0.9253731343283582
+K562,NVP-BSK805,1.0,JAK/STAT signaling,0.9380530973451328
+K562,Navitoclax,0.01,Apoptotic regulation,0.926605504587156
+K562,Navitoclax,0.1,Apoptotic regulation,0.9219858156028369
+K562,Nilotinib,0.001,Tyrosine kinase signaling,0.8636363636363636
+K562,Nilotinib,1.0,Tyrosine kinase signaling,0.5363636363636364
+K562,Nintedanib,0.001,Tyrosine kinase signaling,0.88
+K562,Nintedanib,0.01,Tyrosine kinase signaling,0.93
+K562,Nintedanib,0.1,Tyrosine kinase signaling,0.9038461538461539
+K562,Obatoclax,0.001,Apoptotic regulation,0.865979381443299
+K562,Obatoclax,0.01,Apoptotic regulation,0.8740157480314961
+K562,Obatoclax,0.1,Apoptotic regulation,0.8766233766233766
+K562,Ofloxacin,0.001,Other,0.8712871287128713
+K562,Ofloxacin,0.01,Other,0.8715596330275229
+K562,Ofloxacin,0.1,Other,0.8777777777777778
+K562,Ofloxacin,1.0,Other,0.9222797927461139
+K562,PCI-34051,0.001,Epigenetic regulation,0.8636363636363636
+K562,PCI-34051,0.01,Epigenetic regulation,0.9122807017543859
+K562,PCI-34051,0.1,Epigenetic regulation,0.9139072847682119
+K562,PCI-34051,1.0,Epigenetic regulation,0.9084967320261438
+K562,PD173074,0.001,Tyrosine kinase signaling,0.9263157894736842
+K562,PD173074,0.01,Tyrosine kinase signaling,0.8951612903225806
+K562,PD173074,0.1,Tyrosine kinase signaling,0.9294117647058824
+K562,PD173074,1.0,Tyrosine kinase signaling,0.9216867469879518
+K562,PD98059,0.001,Tyrosine kinase signaling,0.9139784946236559
+K562,PD98059,0.01,Tyrosine kinase signaling,0.8962264150943396
+K562,PD98059,0.1,Tyrosine kinase signaling,0.9141104294478528
+K562,PD98059,1.0,Tyrosine kinase signaling,0.8953488372093024
+K562,PF-3845,0.001,Metabolic regulation,0.9
+K562,PF-3845,0.01,Metabolic regulation,0.8404255319148937
+K562,PF-3845,0.1,Metabolic regulation,0.9219858156028369
+K562,PF-3845,1.0,Metabolic regulation,0.9101123595505618
+K562,PF-573228,0.01,Focal adhesion signaling,0.8764044943820225
+K562,PF-573228,0.1,Focal adhesion signaling,0.9230769230769231
+K562,PF-573228,1.0,Focal adhesion signaling,0.8851351351351351
+K562,PFI-1,0.001,Epigenetic regulation,0.9279279279279279
+K562,PFI-1,0.01,Epigenetic regulation,0.912
+K562,PFI-1,0.1,Epigenetic regulation,0.924812030075188
+K562,PFI-1,1.0,Epigenetic regulation,0.9101123595505618
+K562,PHA-680632,0.001,Cell cycle regulation,0.927710843373494
+K562,PHA-680632,0.01,Cell cycle regulation,0.9042553191489362
+K562,PHA-680632,0.1,Cell cycle regulation,0.8
+K562,PHA-680632,1.0,Cell cycle regulation,0.6790123456790124
+K562,PJ34,0.001,DNA damage & DNA repair,0.9166666666666666
+K562,PJ34,0.01,DNA damage & DNA repair,0.9107142857142857
+K562,PJ34,0.1,DNA damage & DNA repair,0.8950617283950617
+K562,PJ34,1.0,DNA damage & DNA repair,0.8639455782312925
+K562,Pelitinib,0.001,Tyrosine kinase signaling,0.9021739130434783
+K562,Pelitinib,0.01,Tyrosine kinase signaling,0.8782608695652174
+K562,Pelitinib,0.1,Tyrosine kinase signaling,0.9305555555555556
+K562,Pirarubicin,0.01,DNA damage & DNA repair,0.851063829787234
+K562,Pirarubicin,0.1,DNA damage & DNA repair,0.8617886178861789
+K562,Pirarubicin,1.0,DNA damage & DNA repair,0.9538461538461539
+K562,Pracinostat,0.001,Epigenetic regulation,0.898876404494382
+K562,Pracinostat,0.01,Epigenetic regulation,0.9294117647058824
+K562,Prednisone,0.001,Nuclear receptor signaling,0.7931034482758621
+K562,Prednisone,0.01,Nuclear receptor signaling,0.8725490196078431
+K562,Prednisone,0.1,Nuclear receptor signaling,0.888235294117647
+K562,Prednisone,1.0,Nuclear receptor signaling,0.8823529411764706
+K562,Quercetin,0.01,Antioxidant,0.8613861386138614
+K562,Quercetin,0.1,Antioxidant,0.8648648648648649
+K562,Quercetin,1.0,Antioxidant,0.9044117647058824
+K562,RG108,0.001,Epigenetic regulation,0.9010989010989011
+K562,RG108,0.01,Epigenetic regulation,0.9175257731958762
+K562,RG108,0.1,Epigenetic regulation,0.8741258741258742
+K562,RG108,1.0,Epigenetic regulation,0.8580246913580247
+K562,Raltitrexed,0.01,DNA damage & DNA repair,0.9
+K562,Raltitrexed,0.1,DNA damage & DNA repair,0.9009009009009009
+K562,Raltitrexed,1.0,DNA damage & DNA repair,0.8653846153846154
+K562,Ramelteon,0.001,Neuronal signaling,0.9375
+K562,Ramelteon,0.01,Neuronal signaling,0.8938053097345132
+K562,Ramelteon,0.1,Neuronal signaling,0.9058823529411765
+K562,Ramelteon,1.0,Neuronal signaling,0.8803827751196173
+K562,Regorafenib,0.01,Tyrosine kinase signaling,0.9375
+K562,Regorafenib,0.1,Tyrosine kinase signaling,0.9240506329113924
+K562,Resminostat,0.001,Epigenetic regulation,0.912621359223301
+K562,Resminostat,0.01,Epigenetic regulation,0.9310344827586207
+K562,Resminostat,0.1,Epigenetic regulation,0.896
+K562,Resminostat,1.0,Epigenetic regulation,0.5227272727272727
+K562,Resveratrol,0.001,Epigenetic regulation,0.8888888888888888
+K562,Resveratrol,0.01,Epigenetic regulation,0.8333333333333334
+K562,Resveratrol,0.1,Epigenetic regulation,0.9240506329113924
+K562,Resveratrol,1.0,Epigenetic regulation,0.8743718592964824
+K562,Rigosertib,0.01,Tyrosine kinase signaling,0.7831325301204819
+K562,Roscovitine,0.001,Cell cycle regulation,0.8602150537634409
+K562,Roscovitine,0.01,Cell cycle regulation,0.8348623853211009
+K562,Roscovitine,0.1,Cell cycle regulation,0.9308176100628931
+K562,Roscovitine,1.0,Cell cycle regulation,0.9027777777777778
+K562,Roxadustat,0.1,HIF signaling,0.9130434782608695
+K562,Roxadustat,1.0,HIF signaling,0.868020304568528
+K562,Rucaparib,0.001,DNA damage & DNA repair,0.9130434782608695
+K562,Rucaparib,0.01,DNA damage & DNA repair,0.8620689655172413
+K562,Rucaparib,0.1,DNA damage & DNA repair,0.8738738738738738
+K562,Rucaparib,1.0,DNA damage & DNA repair,0.9156626506024096
+K562,Ruxolitinib,0.001,JAK/STAT signaling,0.8902439024390244
+K562,Ruxolitinib,0.01,JAK/STAT signaling,0.9285714285714286
+K562,Ruxolitinib,0.1,JAK/STAT signaling,0.8728813559322034
+K562,Ruxolitinib,1.0,JAK/STAT signaling,0.9187817258883249
+K562,S-Ruxolitinib,0.001,JAK/STAT signaling,0.8941176470588236
+K562,S-Ruxolitinib,0.01,JAK/STAT signaling,0.9108910891089109
+K562,S-Ruxolitinib,0.1,JAK/STAT signaling,0.9296875
+K562,S-Ruxolitinib,1.0,JAK/STAT signaling,0.9269662921348315
+K562,S3I-201,0.001,JAK/STAT signaling,0.8947368421052632
+K562,S3I-201,0.01,JAK/STAT signaling,0.9304347826086956
+K562,S3I-201,0.1,JAK/STAT signaling,0.9217877094972067
+K562,S3I-201,1.0,JAK/STAT signaling,0.9264069264069265
+K562,SB431542,0.01,TGF/BMP signaling,0.9504950495049505
+K562,SB431542,0.1,TGF/BMP signaling,0.9103448275862069
+K562,SB431542,1.0,TGF/BMP signaling,0.9047619047619048
+K562,SGI-1776,0.01,JAK/STAT signaling,0.925
+K562,SGI-1776,0.1,JAK/STAT signaling,0.8888888888888888
+K562,SL-327,0.01,Tyrosine kinase signaling,0.9222222222222223
+K562,SL-327,0.1,Tyrosine kinase signaling,0.9090909090909091
+K562,SL-327,1.0,Tyrosine kinase signaling,0.888268156424581
+K562,SNS-314,0.1,Cell cycle regulation,0.7720588235294118
+K562,SNS-314,1.0,Cell cycle regulation,0.9236641221374046
+K562,SRT1720,0.001,Epigenetic regulation,0.8979591836734694
+K562,SRT1720,0.01,Epigenetic regulation,0.8211382113821138
+K562,SRT1720,0.1,Epigenetic regulation,0.9180327868852459
+K562,SRT2104,0.001,Epigenetic regulation,0.9191919191919192
+K562,SRT2104,0.01,Epigenetic regulation,0.9291338582677166
+K562,SRT2104,0.1,Epigenetic regulation,0.9230769230769231
+K562,SRT2104,1.0,Epigenetic regulation,0.8465346534653465
+K562,SRT3025,0.01,Epigenetic regulation,0.8979591836734694
+K562,SRT3025,0.1,Epigenetic regulation,0.8934426229508197
+K562,SRT3025,1.0,Epigenetic regulation,0.8758620689655172
+K562,Selisistat,0.001,Epigenetic regulation,0.9024390243902439
+K562,Selisistat,0.01,Epigenetic regulation,0.8952380952380953
+K562,Selisistat,0.1,Epigenetic regulation,0.8507462686567164
+K562,Selisistat,1.0,Epigenetic regulation,0.8947368421052632
+K562,Sirtinol,0.001,Epigenetic regulation,0.8554216867469879
+K562,Sirtinol,0.01,Epigenetic regulation,0.900990099009901
+K562,Sirtinol,0.1,Epigenetic regulation,0.9315068493150684
+K562,Sirtinol,1.0,Epigenetic regulation,0.885
+K562,Sodium,0.01,Epigenetic regulation,0.8762886597938144
+K562,Sodium,0.1,Epigenetic regulation,0.8466666666666667
+K562,Sodium,1.0,Epigenetic regulation,0.896774193548387
+K562,Sorafenib,0.001,Tyrosine kinase signaling,0.9294117647058824
+K562,Sorafenib,0.01,Tyrosine kinase signaling,0.8849557522123894
+K562,Sorafenib,0.1,Tyrosine kinase signaling,0.9019607843137255
+K562,Sorafenib,1.0,Tyrosine kinase signaling,0.9294117647058824
+K562,Streptozotocin,0.001,DNA damage & DNA repair,0.8674698795180723
+K562,Streptozotocin,0.01,DNA damage & DNA repair,0.9274193548387096
+K562,Streptozotocin,0.1,DNA damage & DNA repair,0.9014084507042254
+K562,Streptozotocin,1.0,DNA damage & DNA repair,0.9303482587064676
+K562,TAK-901,0.001,Tyrosine kinase signaling,0.9024390243902439
+K562,TAK-901,0.01,Tyrosine kinase signaling,0.7857142857142857
+K562,TG101209,0.001,JAK/STAT signaling,0.875
+K562,TG101209,0.01,JAK/STAT signaling,0.8679245283018868
+K562,TG101209,0.1,JAK/STAT signaling,0.9056603773584906
+K562,TGX-221,0.001,Tyrosine kinase signaling,0.8072289156626506
+K562,TGX-221,0.01,Tyrosine kinase signaling,0.8952380952380953
+K562,TGX-221,0.1,Tyrosine kinase signaling,0.910828025477707
+K562,TGX-221,1.0,Tyrosine kinase signaling,0.9157303370786517
+K562,TMP195,0.1,Epigenetic regulation,0.9126984126984127
+K562,TMP195,1.0,Epigenetic regulation,0.8837209302325582
+K562,Tacedinaline,0.001,Epigenetic regulation,0.9270833333333334
+K562,Tacedinaline,0.01,Epigenetic regulation,0.900990099009901
+K562,Tacedinaline,0.1,Epigenetic regulation,0.9319727891156463
+K562,Tacedinaline,1.0,Epigenetic regulation,0.7747747747747747
+K562,Tanespimycin,0.01,Protein folding & Protein degradation,0.9302325581395349
+K562,Tanespimycin,0.1,Protein folding & Protein degradation,0.8823529411764706
+K562,Tazemetostat,0.001,Epigenetic regulation,0.989247311827957
+K562,Tazemetostat,0.01,Epigenetic regulation,0.9206349206349206
+K562,Tazemetostat,0.1,Epigenetic regulation,0.94375
+K562,Tazemetostat,1.0,Epigenetic regulation,0.8833333333333333
+K562,Temsirolimus,0.01,Tyrosine kinase signaling,0.8488372093023255
+K562,Temsirolimus,0.1,Tyrosine kinase signaling,0.9029850746268657
+K562,Temsirolimus,1.0,Tyrosine kinase signaling,0.9191919191919192
+K562,Thalidomide,0.01,Protein folding & Protein degradation,0.9320388349514563
+K562,Thalidomide,0.1,Protein folding & Protein degradation,0.9056603773584906
+K562,Thalidomide,1.0,Protein folding & Protein degradation,0.8813559322033898
+K562,Thiotepa,0.001,DNA damage & DNA repair,0.9191919191919192
+K562,Thiotepa,0.01,DNA damage & DNA repair,0.8549618320610687
+K562,Thiotepa,0.1,DNA damage & DNA repair,0.9388888888888889
+K562,Thiotepa,1.0,DNA damage & DNA repair,0.9203539823008849
+K562,Tie2,0.001,Tyrosine kinase signaling,0.9166666666666666
+K562,Tie2,0.01,Tyrosine kinase signaling,0.8301886792452831
+K562,Tie2,0.1,Tyrosine kinase signaling,0.9175824175824175
+K562,Tie2,1.0,Tyrosine kinase signaling,0.958139534883721
+K562,Tofacitinib,0.001,JAK/STAT signaling,0.8932038834951457
+K562,Tofacitinib,0.01,JAK/STAT signaling,0.9134615384615384
+K562,Tofacitinib,0.1,JAK/STAT signaling,0.918918918918919
+K562,Tofacitinib,1.0,JAK/STAT signaling,0.8876404494382022
+K562,Toremifene,0.001,Nuclear receptor signaling,0.8901098901098901
+K562,Toremifene,0.01,Nuclear receptor signaling,0.8916666666666667
+K562,Toremifene,0.1,Nuclear receptor signaling,0.8865979381443299
+K562,Toremifene,1.0,Nuclear receptor signaling,0.8878504672897196
+K562,Tozasertib,1.0,Cell cycle regulation,0.6
+K562,Trametinib,0.1,Tyrosine kinase signaling,0.7033898305084746
+K562,Trametinib,1.0,Tyrosine kinase signaling,0.6587301587301587
+K562,Tranylcypromine,0.001,Neuronal signaling,0.891566265060241
+K562,Tranylcypromine,0.01,Neuronal signaling,0.91
+K562,Tranylcypromine,0.1,Neuronal signaling,0.901840490797546
+K562,Tranylcypromine,1.0,Neuronal signaling,0.8860103626943006
+K562,Triamcinolone,0.001,Nuclear receptor signaling,0.9320388349514563
+K562,Triamcinolone,0.01,Nuclear receptor signaling,0.8811881188118812
+K562,Triamcinolone,0.1,Nuclear receptor signaling,0.9144385026737968
+K562,Triamcinolone,1.0,Nuclear receptor signaling,0.9210526315789473
+K562,Trichostatin,0.001,Epigenetic regulation,0.91
+K562,Trichostatin,0.01,Epigenetic regulation,0.8857142857142857
+K562,Trichostatin,0.1,Epigenetic regulation,0.8863636363636364
+K562,Tubastatin,0.001,Epigenetic regulation,0.8829787234042553
+K562,Tubastatin,0.01,Epigenetic regulation,0.8117647058823529
+K562,Tubastatin,0.1,Epigenetic regulation,0.9183673469387755
+K562,Tubastatin,1.0,Epigenetic regulation,0.9106145251396648
+K562,Tucidinostat,0.001,Epigenetic regulation,0.8461538461538461
+K562,Tucidinostat,0.1,Epigenetic regulation,0.8446601941747572
+K562,Tucidinostat,1.0,Epigenetic regulation,0.6571428571428571
+K562,UNC0379,0.01,Epigenetic regulation,0.8918918918918919
+K562,UNC0379,0.1,Epigenetic regulation,0.8940397350993378
+K562,UNC0379,1.0,Epigenetic regulation,0.917910447761194
+K562,UNC0631,0.001,Epigenetic regulation,0.8217821782178217
+K562,UNC0631,0.01,Epigenetic regulation,0.8888888888888888
+K562,UNC0631,0.1,Epigenetic regulation,0.9307692307692308
+K562,UNC0631,1.0,Epigenetic regulation,0.91875
+K562,UNC1999,0.001,Epigenetic regulation,0.900990099009901
+K562,UNC1999,0.01,Epigenetic regulation,0.8952380952380953
+K562,UNC1999,0.1,Epigenetic regulation,0.9090909090909091
+K562,UNC1999,1.0,Epigenetic regulation,0.9171974522292994
+K562,Valproic,0.001,Epigenetic regulation,0.8902439024390244
+K562,Valproic,0.01,Epigenetic regulation,0.8470588235294118
+K562,Valproic,0.1,Epigenetic regulation,0.9183673469387755
+K562,Valproic,1.0,Epigenetic regulation,0.9104477611940298
+K562,Vandetanib,0.001,Tyrosine kinase signaling,0.85
+K562,Vandetanib,0.01,Tyrosine kinase signaling,0.8316831683168316
+K562,Vandetanib,0.1,Tyrosine kinase signaling,0.9020979020979021
+K562,Veliparib,0.001,DNA damage & DNA repair,0.9191919191919192
+K562,Veliparib,0.01,DNA damage & DNA repair,0.9090909090909091
+K562,Veliparib,0.1,DNA damage & DNA repair,0.918918918918919
+K562,Veliparib,1.0,DNA damage & DNA repair,0.8606965174129353
+K562,WHI-P154,0.001,JAK/STAT signaling,0.8617021276595744
+K562,WHI-P154,0.01,JAK/STAT signaling,0.9454545454545454
+K562,WHI-P154,0.1,JAK/STAT signaling,0.90625
+K562,WHI-P154,1.0,JAK/STAT signaling,0.8843537414965986
+K562,WP1066,0.001,JAK/STAT signaling,0.9146341463414634
+K562,WP1066,0.01,JAK/STAT signaling,0.8859649122807017
+K562,WP1066,0.1,JAK/STAT signaling,0.927007299270073
+K562,WP1066,1.0,JAK/STAT signaling,0.8895348837209303
+K562,XAV-939,0.01,TGF/BMP signaling,0.8921568627450981
+K562,XAV-939,0.1,TGF/BMP signaling,0.88268156424581
+K562,XAV-939,1.0,TGF/BMP signaling,0.8888888888888888
+K562,ZM,0.001,Cell cycle regulation,0.875
+K562,ZM,0.01,Cell cycle regulation,0.9504950495049505
+K562,ZM,0.1,Cell cycle regulation,0.8384615384615385
+K562,ZM,1.0,Cell cycle regulation,0.7869822485207101
+K562,Zileuton,0.01,Metabolic regulation,0.8348623853211009
+K562,Zileuton,0.1,Metabolic regulation,0.90625
+K562,Zileuton,1.0,Metabolic regulation,0.8980582524271845
+MCF7,(+)-JQ1,0.001,Epigenetic regulation,0.9320987654320988
+MCF7,(+)-JQ1,0.01,Epigenetic regulation,0.8362573099415205
+MCF7,(+)-JQ1,0.1,Epigenetic regulation,0.8257142857142857
+MCF7,(+)-JQ1,1.0,Epigenetic regulation,0.7323232323232324
+MCF7,2-Methoxyestradiol,0.001,HIF signaling,0.9044943820224719
+MCF7,2-Methoxyestradiol,0.01,HIF signaling,0.9225806451612903
+MCF7,2-Methoxyestradiol,0.1,HIF signaling,0.8967391304347826
+MCF7,2-Methoxyestradiol,1.0,HIF signaling,0.8601694915254238
+MCF7,A-366,0.001,Epigenetic regulation,0.9015544041450777
+MCF7,A-366,0.01,Epigenetic regulation,0.9405405405405406
+MCF7,A-366,0.1,Epigenetic regulation,0.9126984126984127
+MCF7,A-366,1.0,Epigenetic regulation,0.9109792284866469
+MCF7,ABT-737,0.001,Apoptotic regulation,0.8933333333333333
+MCF7,ABT-737,0.01,Apoptotic regulation,0.9366197183098591
+MCF7,ABT-737,0.1,Apoptotic regulation,0.9016393442622951
+MCF7,ABT-737,1.0,Apoptotic regulation,0.8992805755395683
+MCF7,AC480,0.001,Tyrosine kinase signaling,0.869281045751634
+MCF7,AC480,0.01,Tyrosine kinase signaling,0.8871595330739299
+MCF7,AC480,0.1,Tyrosine kinase signaling,0.8758389261744967
+MCF7,AC480,1.0,Tyrosine kinase signaling,0.9149797570850202
+MCF7,AG-14361,0.001,DNA damage & DNA repair,0.8947368421052632
+MCF7,AG-14361,0.01,DNA damage & DNA repair,0.8674242424242424
+MCF7,AG-14361,0.1,DNA damage & DNA repair,0.889273356401384
+MCF7,AG-14361,1.0,DNA damage & DNA repair,0.8942307692307693
+MCF7,AG-490,0.001,Tyrosine kinase signaling,0.8614457831325302
+MCF7,AG-490,0.01,Tyrosine kinase signaling,0.8991935483870968
+MCF7,AG-490,0.1,Tyrosine kinase signaling,0.9225352112676056
+MCF7,AG-490,1.0,Tyrosine kinase signaling,0.8833746898263027
+MCF7,AICAR,0.001,PKC signaling,0.9166666666666666
+MCF7,AICAR,0.01,PKC signaling,0.8445378151260504
+MCF7,AICAR,0.1,PKC signaling,0.8843283582089553
+MCF7,AICAR,1.0,PKC signaling,0.8970099667774086
+MCF7,AMG-900,0.001,Cell cycle regulation,0.8802816901408451
+MCF7,AMG-900,0.01,Cell cycle regulation,0.8324022346368715
+MCF7,AMG-900,0.1,Cell cycle regulation,0.7713004484304933
+MCF7,AMG-900,1.0,Cell cycle regulation,0.83
+MCF7,AR-42,0.001,Epigenetic regulation,0.8685714285714285
+MCF7,AR-42,0.01,Epigenetic regulation,0.7990867579908676
+MCF7,AR-42,0.1,Epigenetic regulation,0.36363636363636365
+MCF7,AR-42,1.0,Epigenetic regulation,0.0028328611898017
+MCF7,AT9283,0.001,JAK/STAT signaling,0.8548387096774194
+MCF7,AT9283,0.01,JAK/STAT signaling,0.85
+MCF7,AT9283,0.1,JAK/STAT signaling,0.8055555555555556
+MCF7,AT9283,1.0,JAK/STAT signaling,0.8974358974358975
+MCF7,AZ,0.001,JAK/STAT signaling,0.9004329004329005
+MCF7,AZ,0.01,JAK/STAT signaling,0.9020408163265307
+MCF7,AZ,0.1,JAK/STAT signaling,0.8755020080321285
+MCF7,AZ,1.0,JAK/STAT signaling,0.8497409326424871
+MCF7,AZD1480,0.001,JAK/STAT signaling,0.8928571428571429
+MCF7,AZD1480,0.01,JAK/STAT signaling,0.8760330578512396
+MCF7,AZD1480,0.1,JAK/STAT signaling,0.8190954773869347
+MCF7,AZD1480,1.0,JAK/STAT signaling,0.7741935483870968
+MCF7,Abexinostat,0.001,Epigenetic regulation,0.7840909090909091
+MCF7,Abexinostat,0.01,Epigenetic regulation,0.7708333333333334
+MCF7,Abexinostat,0.1,Epigenetic regulation,0.24187725631768953
+MCF7,Abexinostat,1.0,Epigenetic regulation,0.009852216748768473
+MCF7,Alendronate,0.001,Metabolic regulation,0.8707482993197279
+MCF7,Alendronate,0.01,Metabolic regulation,0.8977272727272727
+MCF7,Alendronate,0.1,Metabolic regulation,0.8454545454545455
+MCF7,Alendronate,1.0,Metabolic regulation,0.9188034188034188
+MCF7,Alisertib,0.001,Cell cycle regulation,0.802547770700637
+MCF7,Alisertib,0.01,Cell cycle regulation,0.8125
+MCF7,Alisertib,0.1,Cell cycle regulation,0.8088235294117647
+MCF7,Alisertib,1.0,Cell cycle regulation,0.8316326530612245
+MCF7,Altretamine,0.001,DNA damage & DNA repair,0.9024390243902439
+MCF7,Altretamine,0.01,DNA damage & DNA repair,0.8947368421052632
+MCF7,Altretamine,0.1,DNA damage & DNA repair,0.898876404494382
+MCF7,Altretamine,1.0,DNA damage & DNA repair,0.9090909090909091
+MCF7,Alvespimycin,0.001,Protein folding & Protein degradation,0.8818897637795275
+MCF7,Alvespimycin,0.01,Protein folding & Protein degradation,0.6666666666666666
+MCF7,Alvespimycin,0.1,Protein folding & Protein degradation,0.7222222222222222
+MCF7,Aminoglutethimide,0.001,Metabolic regulation,0.884393063583815
+MCF7,Aminoglutethimide,0.01,Metabolic regulation,0.9090909090909091
+MCF7,Aminoglutethimide,0.1,Metabolic regulation,0.8862559241706162
+MCF7,Aminoglutethimide,1.0,Metabolic regulation,0.9046454767726161
+MCF7,Amisulpride,0.001,Neuronal signaling,0.8846153846153846
+MCF7,Amisulpride,0.01,Neuronal signaling,0.9019607843137255
+MCF7,Amisulpride,0.1,Neuronal signaling,0.8563829787234043
+MCF7,Amisulpride,1.0,Neuronal signaling,0.8872832369942196
+MCF7,Anacardic,0.001,Epigenetic regulation,0.8952380952380953
+MCF7,Anacardic,0.01,Epigenetic regulation,0.9023255813953488
+MCF7,Anacardic,0.1,Epigenetic regulation,0.9331103678929766
+MCF7,Anacardic,1.0,Epigenetic regulation,0.8870523415977961
+MCF7,Andarine,0.001,Nuclear receptor signaling,0.8579545454545454
+MCF7,Andarine,0.01,Nuclear receptor signaling,0.9135802469135802
+MCF7,Andarine,0.1,Nuclear receptor signaling,0.9106382978723404
+MCF7,Andarine,1.0,Nuclear receptor signaling,0.8883374689826302
+MCF7,Aurora,0.001,Cell cycle regulation,0.9204545454545454
+MCF7,Aurora,0.01,Cell cycle regulation,0.9190751445086706
+MCF7,Aurora,0.1,Cell cycle regulation,0.898876404494382
+MCF7,Aurora,1.0,Cell cycle regulation,0.8670520231213873
+MCF7,Avagacestat,0.001,Protein folding & Protein degradation,0.8666666666666667
+MCF7,Avagacestat,0.01,Protein folding & Protein degradation,0.9064039408866995
+MCF7,Avagacestat,0.1,Protein folding & Protein degradation,0.9055793991416309
+MCF7,Avagacestat,1.0,Protein folding & Protein degradation,0.8878048780487805
+MCF7,Azacitidine,0.001,Epigenetic regulation,0.9161676646706587
+MCF7,Azacitidine,0.01,Epigenetic regulation,0.8554913294797688
+MCF7,Azacitidine,0.1,Epigenetic regulation,0.9028213166144201
+MCF7,Azacitidine,1.0,Epigenetic regulation,0.892128279883382
+MCF7,BMS-265246,0.001,Cell cycle regulation,0.9036144578313253
+MCF7,BMS-265246,0.01,Cell cycle regulation,0.9042145593869731
+MCF7,BMS-265246,0.1,Cell cycle regulation,0.8951612903225806
+MCF7,BMS-265246,1.0,Cell cycle regulation,0.907258064516129
+MCF7,BMS-536924,0.001,Tyrosine kinase signaling,0.9090909090909091
+MCF7,BMS-536924,0.01,Tyrosine kinase signaling,0.9113924050632911
+MCF7,BMS-536924,0.1,Tyrosine kinase signaling,0.9132653061224489
+MCF7,BMS-536924,1.0,Tyrosine kinase signaling,0.8615384615384616
+MCF7,BMS-754807,0.001,Tyrosine kinase signaling,0.9090909090909091
+MCF7,BMS-754807,0.01,Tyrosine kinase signaling,0.89171974522293
+MCF7,BMS-754807,0.1,Tyrosine kinase signaling,0.9205607476635514
+MCF7,BMS-754807,1.0,Tyrosine kinase signaling,0.8495575221238938
+MCF7,BMS-911543,0.01,JAK/STAT signaling,0.9473684210526315
+MCF7,BMS-911543,0.1,JAK/STAT signaling,0.9255663430420712
+MCF7,BMS-911543,1.0,JAK/STAT signaling,0.9192200557103064
+MCF7,BRD4770,0.001,Epigenetic regulation,0.902542372881356
+MCF7,BRD4770,0.01,Epigenetic regulation,0.9224489795918367
+MCF7,BRD4770,0.1,Epigenetic regulation,0.9096989966555183
+MCF7,BRD4770,1.0,Epigenetic regulation,0.8713910761154856
+MCF7,Barasertib,0.001,Cell cycle regulation,0.8529411764705882
+MCF7,Barasertib,0.01,Cell cycle regulation,0.8611111111111112
+MCF7,Barasertib,0.1,Cell cycle regulation,0.8467741935483871
+MCF7,Barasertib,1.0,Cell cycle regulation,0.8713235294117647
+MCF7,Baricitinib,0.001,JAK/STAT signaling,0.845771144278607
+MCF7,Baricitinib,0.01,JAK/STAT signaling,0.9024390243902439
+MCF7,Baricitinib,0.1,JAK/STAT signaling,0.8943894389438944
+MCF7,Baricitinib,1.0,JAK/STAT signaling,0.9056603773584906
+MCF7,Belinostat,0.001,Epigenetic regulation,0.8486486486486486
+MCF7,Belinostat,0.01,Epigenetic regulation,0.8429319371727748
+MCF7,Belinostat,0.1,Epigenetic regulation,0.7254901960784313
+MCF7,Belinostat,1.0,Epigenetic regulation,0.014705882352941176
+MCF7,Bisindolylmaleimide,0.001,PKC signaling,0.8648648648648649
+MCF7,Bisindolylmaleimide,0.01,PKC signaling,0.9010416666666666
+MCF7,Bisindolylmaleimide,0.1,PKC signaling,0.9
+MCF7,Bosutinib,0.001,Tyrosine kinase signaling,0.8897058823529411
+MCF7,Bosutinib,0.01,Tyrosine kinase signaling,0.8910256410256411
+MCF7,Bosutinib,0.1,Tyrosine kinase signaling,0.8404255319148937
+MCF7,Bosutinib,1.0,Tyrosine kinase signaling,0.8466666666666667
+MCF7,Busulfan,0.001,DNA damage & DNA repair,0.9147727272727273
+MCF7,Busulfan,0.01,DNA damage & DNA repair,0.8842592592592593
+MCF7,Busulfan,0.1,DNA damage & DNA repair,0.9135802469135802
+MCF7,Busulfan,1.0,DNA damage & DNA repair,0.8835443037974684
+MCF7,CEP-33779,0.001,JAK/STAT signaling,0.9047619047619048
+MCF7,CEP-33779,0.01,JAK/STAT signaling,0.9125
+MCF7,CEP-33779,0.1,JAK/STAT signaling,0.8785046728971962
+MCF7,CEP-33779,1.0,JAK/STAT signaling,0.8986175115207373
+MCF7,CUDC-101,0.001,Epigenetic regulation,0.8792270531400966
+MCF7,CUDC-101,0.01,Epigenetic regulation,0.918552036199095
+MCF7,CUDC-101,0.1,Epigenetic regulation,0.8793103448275862
+MCF7,CUDC-101,1.0,Epigenetic regulation,0.5303030303030303
+MCF7,CUDC-907,0.001,Epigenetic regulation,0.7666666666666667
+MCF7,CUDC-907,0.01,Epigenetic regulation,0.7464114832535885
+MCF7,CUDC-907,0.1,Epigenetic regulation,0.5158730158730159
+MCF7,CUDC-907,1.0,Epigenetic regulation,0.008333333333333333
+MCF7,CYC116,0.001,Cell cycle regulation,0.8732394366197183
+MCF7,CYC116,0.01,Cell cycle regulation,0.8807692307692307
+MCF7,CYC116,0.1,Cell cycle regulation,0.8916083916083916
+MCF7,CYC116,1.0,Cell cycle regulation,0.8088235294117647
+MCF7,Capecitabine,0.001,DNA damage & DNA repair,0.8914285714285715
+MCF7,Capecitabine,0.01,DNA damage & DNA repair,0.8737373737373737
+MCF7,Capecitabine,0.1,DNA damage & DNA repair,0.9158249158249159
+MCF7,Capecitabine,1.0,DNA damage & DNA repair,0.9093078758949881
+MCF7,Carmofur,0.001,DNA damage & DNA repair,0.875
+MCF7,Carmofur,0.01,DNA damage & DNA repair,0.89375
+MCF7,Carmofur,0.1,DNA damage & DNA repair,0.8812260536398467
+MCF7,Carmofur,1.0,DNA damage & DNA repair,0.8571428571428571
+MCF7,Cediranib,0.001,Tyrosine kinase signaling,0.8650306748466258
+MCF7,Cediranib,0.01,Tyrosine kinase signaling,0.9107981220657277
+MCF7,Cediranib,0.1,Tyrosine kinase signaling,0.915929203539823
+MCF7,Cediranib,1.0,Tyrosine kinase signaling,0.8278688524590164
+MCF7,Celecoxib,0.001,Other,0.9086021505376344
+MCF7,Celecoxib,0.01,Other,0.8816568047337278
+MCF7,Celecoxib,0.1,Other,0.8758620689655172
+MCF7,Celecoxib,1.0,Other,0.8481375358166189
+MCF7,Cerdulatinib,0.001,JAK/STAT signaling,0.8959276018099548
+MCF7,Cerdulatinib,0.01,JAK/STAT signaling,0.8862745098039215
+MCF7,Cerdulatinib,0.1,JAK/STAT signaling,0.8848484848484849
+MCF7,Cerdulatinib,1.0,JAK/STAT signaling,0.8474025974025974
+MCF7,Cimetidine,0.001,Other,0.8702290076335878
+MCF7,Cimetidine,0.01,Other,0.8583333333333333
+MCF7,Cimetidine,0.1,Other,0.8878787878787879
+MCF7,Cimetidine,1.0,Other,0.8704663212435233
+MCF7,Clevudine,0.001,DNA damage & DNA repair,0.9154228855721394
+MCF7,Clevudine,0.01,DNA damage & DNA repair,0.8846153846153846
+MCF7,Clevudine,0.1,DNA damage & DNA repair,0.8708487084870848
+MCF7,Clevudine,1.0,DNA damage & DNA repair,0.8895522388059701
+MCF7,Costunolide,0.001,JAK/STAT signaling,0.9011627906976745
+MCF7,Costunolide,0.01,JAK/STAT signaling,0.9142857142857143
+MCF7,Costunolide,0.1,JAK/STAT signaling,0.864406779661017
+MCF7,Costunolide,1.0,JAK/STAT signaling,0.8922651933701657
+MCF7,Crizotinib,0.001,Tyrosine kinase signaling,0.9171597633136095
+MCF7,Crizotinib,0.01,Tyrosine kinase signaling,0.9175257731958762
+MCF7,Crizotinib,0.1,Tyrosine kinase signaling,0.8516949152542372
+MCF7,Crizotinib,1.0,Tyrosine kinase signaling,0.8595744680851064
+MCF7,Curcumin,0.001,Other,0.864321608040201
+MCF7,Curcumin,0.01,Other,0.9132075471698113
+MCF7,Curcumin,0.1,Other,0.864951768488746
+MCF7,Curcumin,1.0,Other,0.8937329700272479
+MCF7,Cyclocytidine,0.001,DNA damage & DNA repair,0.9171270718232044
+MCF7,Cyclocytidine,0.01,DNA damage & DNA repair,0.8957528957528957
+MCF7,Cyclocytidine,0.1,DNA damage & DNA repair,0.8543307086614174
+MCF7,Cyclocytidine,1.0,DNA damage & DNA repair,0.8628571428571429
+MCF7,Dacinostat,0.001,Epigenetic regulation,0.6195652173913043
+MCF7,Dacinostat,0.01,Epigenetic regulation,0.35625
+MCF7,Dacinostat,0.1,Epigenetic regulation,0.02459016393442623
+MCF7,Dacinostat,1.0,Epigenetic regulation,0.0
+MCF7,Danusertib,0.001,Cell cycle regulation,0.8609271523178808
+MCF7,Danusertib,0.01,Cell cycle regulation,0.8787878787878788
+MCF7,Danusertib,0.1,Cell cycle regulation,0.8518518518518519
+MCF7,Danusertib,1.0,Cell cycle regulation,0.8904109589041096
+MCF7,Daphnetin,0.001,Antioxidant,0.8888888888888888
+MCF7,Daphnetin,0.01,Antioxidant,0.9176954732510288
+MCF7,Daphnetin,0.1,Antioxidant,0.878125
+MCF7,Daphnetin,1.0,Antioxidant,0.9051724137931034
+MCF7,Dasatinib,0.001,Tyrosine kinase signaling,0.8675496688741722
+MCF7,Dasatinib,0.01,Tyrosine kinase signaling,0.9039301310043668
+MCF7,Dasatinib,0.1,Tyrosine kinase signaling,0.8809523809523809
+MCF7,Dasatinib,1.0,Tyrosine kinase signaling,0.7653061224489796
+MCF7,Decitabine,0.001,Epigenetic regulation,0.920863309352518
+MCF7,Decitabine,0.01,Epigenetic regulation,0.9056603773584906
+MCF7,Decitabine,0.1,Epigenetic regulation,0.9051724137931034
+MCF7,Decitabine,1.0,Epigenetic regulation,0.9501779359430605
+MCF7,Disulfiram,0.001,Metabolic regulation,0.8814814814814815
+MCF7,Disulfiram,0.01,Metabolic regulation,0.9153846153846154
+MCF7,Disulfiram,0.1,Metabolic regulation,0.84
+MCF7,Disulfiram,1.0,Metabolic regulation,0.8816568047337278
+MCF7,Divalproex,0.001,Epigenetic regulation,0.9324324324324325
+MCF7,Divalproex,0.01,Epigenetic regulation,0.8877005347593583
+MCF7,Divalproex,0.1,Epigenetic regulation,0.8937823834196891
+MCF7,Divalproex,1.0,Epigenetic regulation,0.930952380952381
+MCF7,Droxinostat,0.001,Epigenetic regulation,0.9019607843137255
+MCF7,Droxinostat,0.01,Epigenetic regulation,0.8888888888888888
+MCF7,Droxinostat,0.1,Epigenetic regulation,0.898360655737705
+MCF7,Droxinostat,1.0,Epigenetic regulation,0.8941504178272981
+MCF7,EED226,0.001,Epigenetic regulation,0.9464285714285714
+MCF7,EED226,0.01,Epigenetic regulation,0.9230769230769231
+MCF7,EED226,0.1,Epigenetic regulation,0.904320987654321
+MCF7,EED226,1.0,Epigenetic regulation,0.9086859688195991
+MCF7,ENMD-2076,0.001,Cell cycle regulation,0.8905325443786982
+MCF7,ENMD-2076,0.01,Cell cycle regulation,0.9051546391752577
+MCF7,ENMD-2076,0.1,Cell cycle regulation,0.8462962962962963
+MCF7,ENMD-2076,1.0,Cell cycle regulation,0.7968253968253968
+MCF7,Ellagic,0.001,Antioxidant,0.8888888888888888
+MCF7,Ellagic,0.01,Antioxidant,0.8939393939393939
+MCF7,Ellagic,0.1,Antioxidant,0.9047619047619048
+MCF7,Ellagic,1.0,Antioxidant,0.9144254278728606
+MCF7,Entacapone,0.001,Neuronal signaling,0.9033816425120773
+MCF7,Entacapone,0.01,Neuronal signaling,0.9123505976095617
+MCF7,Entacapone,0.1,Neuronal signaling,0.8956521739130435
+MCF7,Entacapone,1.0,Neuronal signaling,0.8994565217391305
+MCF7,Entinostat,0.001,Epigenetic regulation,0.8950276243093923
+MCF7,Entinostat,0.01,Epigenetic regulation,0.9285714285714286
+MCF7,Entinostat,0.1,Epigenetic regulation,0.8098591549295775
+MCF7,Entinostat,1.0,Epigenetic regulation,0.25925925925925924
+MCF7,Enzastaurin,0.01,PKC signaling,0.8854166666666666
+MCF7,Enzastaurin,0.1,PKC signaling,0.8943894389438944
+MCF7,Enzastaurin,1.0,PKC signaling,0.9087837837837838
+MCF7,Epothilone,0.1,Cell cycle regulation,0.7272727272727273
+MCF7,Epothilone,1.0,Cell cycle regulation,0.7547169811320755
+MCF7,FLLL32,0.001,JAK/STAT signaling,0.8917525773195877
+MCF7,FLLL32,0.01,JAK/STAT signaling,0.9326424870466321
+MCF7,FLLL32,0.1,JAK/STAT signaling,0.9059233449477352
+MCF7,FLLL32,1.0,JAK/STAT signaling,0.6064516129032258
+MCF7,Fasudil,0.001,Focal adhesion signaling,0.8823529411764706
+MCF7,Fasudil,0.01,Focal adhesion signaling,0.9405940594059405
+MCF7,Fasudil,0.1,Focal adhesion signaling,0.9083333333333333
+MCF7,Fasudil,1.0,Focal adhesion signaling,0.9078156312625251
+MCF7,Fedratinib,0.001,JAK/STAT signaling,0.9210526315789473
+MCF7,Fedratinib,0.01,JAK/STAT signaling,0.9060150375939849
+MCF7,Fedratinib,0.1,JAK/STAT signaling,0.9245901639344263
+MCF7,Fedratinib,1.0,JAK/STAT signaling,0.6756756756756757
+MCF7,Filgotinib,0.001,JAK/STAT signaling,0.9103139013452914
+MCF7,Filgotinib,0.01,JAK/STAT signaling,0.9230769230769231
+MCF7,Filgotinib,0.1,JAK/STAT signaling,0.9236111111111112
+MCF7,Filgotinib,1.0,JAK/STAT signaling,0.937888198757764
+MCF7,Flavopiridol,0.001,Cell cycle regulation,0.9292929292929293
+MCF7,Flavopiridol,0.01,Cell cycle regulation,0.7802197802197802
+MCF7,Fluorouracil,0.001,DNA damage & DNA repair,0.8693467336683417
+MCF7,Fluorouracil,0.01,DNA damage & DNA repair,0.8803088803088803
+MCF7,Fluorouracil,0.1,DNA damage & DNA repair,0.8961538461538462
+MCF7,Fluorouracil,1.0,DNA damage & DNA repair,0.8540145985401459
+MCF7,Fulvestrant,0.001,Nuclear receptor signaling,0.8802083333333334
+MCF7,Fulvestrant,0.01,Nuclear receptor signaling,0.8165938864628821
+MCF7,Fulvestrant,0.1,Nuclear receptor signaling,0.8216783216783217
+MCF7,Fulvestrant,1.0,Nuclear receptor signaling,0.7981072555205048
+MCF7,G007-LK,0.001,TGF/BMP signaling,0.9214659685863874
+MCF7,G007-LK,0.01,TGF/BMP signaling,0.8839285714285714
+MCF7,G007-LK,0.1,TGF/BMP signaling,0.9190283400809717
+MCF7,G007-LK,1.0,TGF/BMP signaling,0.8959731543624161
+MCF7,GSK,0.001,Epigenetic regulation,0.8916256157635468
+MCF7,GSK,0.01,Epigenetic regulation,0.889344262295082
+MCF7,GSK,0.1,Epigenetic regulation,0.8720538720538721
+MCF7,GSK,1.0,Epigenetic regulation,0.903954802259887
+MCF7,GSK-LSD1,0.001,Epigenetic regulation,0.8977777777777778
+MCF7,GSK-LSD1,0.01,Epigenetic regulation,0.8884120171673819
+MCF7,GSK-LSD1,0.1,Epigenetic regulation,0.8847262247838616
+MCF7,GSK-LSD1,1.0,Epigenetic regulation,0.9037037037037037
+MCF7,GSK1070916,0.001,Cell cycle regulation,0.8579545454545454
+MCF7,GSK1070916,0.01,Cell cycle regulation,0.8359788359788359
+MCF7,GSK1070916,0.1,Cell cycle regulation,0.8373015873015873
+MCF7,GSK1070916,1.0,Cell cycle regulation,0.7718446601941747
+MCF7,Gandotinib,0.001,JAK/STAT signaling,0.8991228070175439
+MCF7,Gandotinib,0.01,JAK/STAT signaling,0.90625
+MCF7,Gandotinib,0.1,JAK/STAT signaling,0.8981132075471698
+MCF7,Gandotinib,1.0,JAK/STAT signaling,0.7674418604651163
+MCF7,Givinostat,0.001,Epigenetic regulation,0.9116279069767442
+MCF7,Givinostat,0.01,Epigenetic regulation,0.8368200836820083
+MCF7,Givinostat,0.1,Epigenetic regulation,0.6579925650557621
+MCF7,Givinostat,1.0,Epigenetic regulation,0.013966480446927373
+MCF7,Glesatinib?(MGCD265),0.001,Tyrosine kinase signaling,0.9142857142857143
+MCF7,Glesatinib?(MGCD265),0.01,Tyrosine kinase signaling,0.8861788617886179
+MCF7,Glesatinib?(MGCD265),0.1,Tyrosine kinase signaling,0.8925925925925926
+MCF7,Glesatinib?(MGCD265),1.0,Tyrosine kinase signaling,0.8584070796460177
+MCF7,Hesperadin,0.001,Cell cycle regulation,0.8785046728971962
+MCF7,Hesperadin,0.01,Cell cycle regulation,0.8571428571428571
+MCF7,Hesperadin,0.1,Cell cycle regulation,0.8758620689655172
+MCF7,Hesperadin,1.0,Cell cycle regulation,0.8704663212435233
+MCF7,INO-1001,0.001,DNA damage & DNA repair,0.8777777777777778
+MCF7,INO-1001,0.01,DNA damage & DNA repair,0.8982300884955752
+MCF7,INO-1001,0.1,DNA damage & DNA repair,0.9133574007220217
+MCF7,INO-1001,1.0,DNA damage & DNA repair,0.9002557544757033
+MCF7,IOX2,0.001,HIF signaling,0.925531914893617
+MCF7,IOX2,0.01,HIF signaling,0.9032258064516129
+MCF7,IOX2,0.1,HIF signaling,0.8857142857142857
+MCF7,IOX2,1.0,HIF signaling,0.8528610354223434
+MCF7,ITSA-1,0.001,Epigenetic regulation,0.8876404494382022
+MCF7,ITSA-1,0.01,Epigenetic regulation,0.9030303030303031
+MCF7,ITSA-1,0.1,Epigenetic regulation,0.9141274238227147
+MCF7,ITSA-1,1.0,Epigenetic regulation,0.9130434782608695
+MCF7,Iniparib,0.01,DNA damage & DNA repair,0.889763779527559
+MCF7,Iniparib,0.1,DNA damage & DNA repair,0.9322033898305084
+MCF7,Iniparib,1.0,DNA damage & DNA repair,0.9008264462809917
+MCF7,Ivosidenib,0.01,Metabolic regulation,0.9047619047619048
+MCF7,Ivosidenib,0.1,Metabolic regulation,0.8813559322033898
+MCF7,Ivosidenib,1.0,Metabolic regulation,0.935251798561151
+MCF7,JNJ-26854165,0.001,Apoptotic regulation,0.8851674641148325
+MCF7,JNJ-26854165,0.01,Apoptotic regulation,0.8875
+MCF7,JNJ-26854165,0.1,Apoptotic regulation,0.8888888888888888
+MCF7,JNJ-26854165,1.0,Apoptotic regulation,0.8666666666666667
+MCF7,JNJ-7706621,0.001,Cell cycle regulation,0.9081081081081082
+MCF7,JNJ-7706621,0.01,Cell cycle regulation,0.9239130434782609
+MCF7,JNJ-7706621,0.1,Cell cycle regulation,0.8806451612903226
+MCF7,JNJ-7706621,1.0,Cell cycle regulation,0.8378378378378378
+MCF7,KW-2449,0.001,Tyrosine kinase signaling,0.8913043478260869
+MCF7,KW-2449,0.01,Tyrosine kinase signaling,0.8630705394190872
+MCF7,KW-2449,0.1,Tyrosine kinase signaling,0.8487394957983193
+MCF7,KW-2449,1.0,Tyrosine kinase signaling,0.8672985781990521
+MCF7,Ki16425,0.001,Other,0.879746835443038
+MCF7,Ki16425,0.01,Other,0.9081081081081082
+MCF7,Ki16425,0.1,Other,0.8656126482213439
+MCF7,Ki16425,1.0,Other,0.9076923076923077
+MCF7,Ki8751,0.001,Tyrosine kinase signaling,0.8932584269662921
+MCF7,Ki8751,0.01,Tyrosine kinase signaling,0.8744769874476988
+MCF7,Ki8751,0.1,Tyrosine kinase signaling,0.9157894736842105
+MCF7,Ki8751,1.0,Tyrosine kinase signaling,0.8583333333333333
+MCF7,Lapatinib,0.001,Tyrosine kinase signaling,0.8804347826086957
+MCF7,Lapatinib,0.01,Tyrosine kinase signaling,0.8737373737373737
+MCF7,Lapatinib,0.1,Tyrosine kinase signaling,0.8969957081545065
+MCF7,Lapatinib,1.0,Tyrosine kinase signaling,0.9161290322580645
+MCF7,Lenalidomide,0.001,Protein folding & Protein degradation,0.9069767441860465
+MCF7,Lenalidomide,0.01,Protein folding & Protein degradation,0.88
+MCF7,Lenalidomide,0.1,Protein folding & Protein degradation,0.8926829268292683
+MCF7,Lenalidomide,1.0,Protein folding & Protein degradation,0.9243697478991597
+MCF7,Linifanib,0.001,Tyrosine kinase signaling,0.910958904109589
+MCF7,Linifanib,0.01,Tyrosine kinase signaling,0.8928571428571429
+MCF7,Linifanib,0.1,Tyrosine kinase signaling,0.9051383399209486
+MCF7,Linifanib,1.0,Tyrosine kinase signaling,0.8471615720524017
+MCF7,Lomustine,0.001,DNA damage & DNA repair,0.9322033898305084
+MCF7,Lomustine,0.01,DNA damage & DNA repair,0.9273504273504274
+MCF7,Lomustine,0.1,DNA damage & DNA repair,0.89937106918239
+MCF7,Lomustine,1.0,DNA damage & DNA repair,0.85
+MCF7,Luminespib,0.001,Protein folding & Protein degradation,0.8717948717948718
+MCF7,Luminespib,0.01,Protein folding & Protein degradation,0.6212121212121212
+MCF7,Luminespib,0.1,Protein folding & Protein degradation,0.53125
+MCF7,Luminespib,1.0,Protein folding & Protein degradation,0.6
+MCF7,M344,0.001,Epigenetic regulation,0.9044943820224719
+MCF7,M344,0.01,Epigenetic regulation,0.90234375
+MCF7,M344,0.1,Epigenetic regulation,0.8534798534798534
+MCF7,M344,1.0,Epigenetic regulation,0.21739130434782608
+MCF7,MC1568,0.001,Epigenetic regulation,0.9135802469135802
+MCF7,MC1568,0.01,Epigenetic regulation,0.9336734693877551
+MCF7,MC1568,0.1,Epigenetic regulation,0.9025069637883009
+MCF7,MC1568,1.0,Epigenetic regulation,0.906392694063927
+MCF7,MK-0752,0.001,Protein folding & Protein degradation,0.88268156424581
+MCF7,MK-0752,0.01,Protein folding & Protein degradation,0.9073359073359073
+MCF7,MK-0752,0.1,Protein folding & Protein degradation,0.8932038834951457
+MCF7,MK-0752,1.0,Protein folding & Protein degradation,0.9113924050632911
+MCF7,MK-5108,0.001,Cell cycle regulation,0.8776595744680851
+MCF7,MK-5108,0.01,Cell cycle regulation,0.9170305676855895
+MCF7,MK-5108,0.1,Cell cycle regulation,0.8623481781376519
+MCF7,MK-5108,1.0,Cell cycle regulation,0.7615384615384615
+MCF7,MLN8054,0.001,Cell cycle regulation,0.8898305084745762
+MCF7,MLN8054,0.01,Cell cycle regulation,0.8695652173913043
+MCF7,MLN8054,0.1,Cell cycle regulation,0.8482490272373541
+MCF7,MLN8054,1.0,Cell cycle regulation,0.8484848484848485
+MCF7,Maraviroc,0.001,Other,0.9006622516556292
+MCF7,Maraviroc,0.01,Other,0.8640350877192983
+MCF7,Maraviroc,0.1,Other,0.8776223776223776
+MCF7,Maraviroc,1.0,Other,0.890625
+MCF7,Meprednisone,0.001,Nuclear receptor signaling,0.9056603773584906
+MCF7,Meprednisone,0.01,Nuclear receptor signaling,0.9205607476635514
+MCF7,Meprednisone,0.1,Nuclear receptor signaling,0.9315068493150684
+MCF7,Meprednisone,1.0,Nuclear receptor signaling,0.9053708439897699
+MCF7,Mercaptopurine,0.001,DNA damage & DNA repair,0.9459459459459459
+MCF7,Mercaptopurine,0.01,DNA damage & DNA repair,0.9306569343065694
+MCF7,Mercaptopurine,0.1,DNA damage & DNA repair,0.9230769230769231
+MCF7,Mercaptopurine,1.0,DNA damage & DNA repair,0.9
+MCF7,Mesna,0.001,Antioxidant,0.8545454545454545
+MCF7,Mesna,0.01,Antioxidant,0.8980716253443526
+MCF7,Mesna,0.1,Antioxidant,0.9095477386934674
+MCF7,Mesna,1.0,Antioxidant,0.8818181818181818
+MCF7,Mocetinostat,0.01,Epigenetic regulation,0.9139784946236559
+MCF7,Mocetinostat,0.1,Epigenetic regulation,0.7137254901960784
+MCF7,Mocetinostat,1.0,Epigenetic regulation,0.10891089108910891
+MCF7,Momelotinib,0.001,JAK/STAT signaling,0.8823529411764706
+MCF7,Momelotinib,0.01,JAK/STAT signaling,0.9058823529411765
+MCF7,Momelotinib,0.1,JAK/STAT signaling,0.9262820512820513
+MCF7,Momelotinib,1.0,JAK/STAT signaling,0.8315217391304348
+MCF7,Motesanib,0.001,Tyrosine kinase signaling,0.9096774193548387
+MCF7,Motesanib,0.01,Tyrosine kinase signaling,0.8852459016393442
+MCF7,Motesanib,0.1,Tyrosine kinase signaling,0.8939929328621908
+MCF7,Motesanib,1.0,Tyrosine kinase signaling,0.886435331230284
+MCF7,NVP-BSK805,0.001,JAK/STAT signaling,0.8743961352657005
+MCF7,NVP-BSK805,0.01,JAK/STAT signaling,0.875
+MCF7,NVP-BSK805,0.1,JAK/STAT signaling,0.8595317725752508
+MCF7,NVP-BSK805,1.0,JAK/STAT signaling,0.8983516483516484
+MCF7,Navitoclax,0.001,Apoptotic regulation,0.8841463414634146
+MCF7,Navitoclax,0.01,Apoptotic regulation,0.8988326848249028
+MCF7,Navitoclax,0.1,Apoptotic regulation,0.9173228346456693
+MCF7,Navitoclax,1.0,Apoptotic regulation,0.8518518518518519
+MCF7,Nilotinib,0.001,Tyrosine kinase signaling,0.9106145251396648
+MCF7,Nilotinib,0.01,Tyrosine kinase signaling,0.8558139534883721
+MCF7,Nilotinib,0.1,Tyrosine kinase signaling,0.8798586572438163
+MCF7,Nilotinib,1.0,Tyrosine kinase signaling,0.9129129129129129
+MCF7,Nintedanib,0.001,Tyrosine kinase signaling,0.9319727891156463
+MCF7,Nintedanib,0.01,Tyrosine kinase signaling,0.936046511627907
+MCF7,Nintedanib,0.1,Tyrosine kinase signaling,0.9084967320261438
+MCF7,Nintedanib,1.0,Tyrosine kinase signaling,0.8343558282208589
+MCF7,Obatoclax,0.001,Apoptotic regulation,0.8782051282051282
+MCF7,Obatoclax,0.01,Apoptotic regulation,0.8765432098765432
+MCF7,Obatoclax,0.1,Apoptotic regulation,0.8767605633802817
+MCF7,Obatoclax,1.0,Apoptotic regulation,0.7016129032258065
+MCF7,Ofloxacin,0.001,Other,0.8802395209580839
+MCF7,Ofloxacin,0.01,Other,0.8922413793103449
+MCF7,Ofloxacin,0.1,Other,0.9129129129129129
+MCF7,Ofloxacin,1.0,Other,0.9241379310344827
+MCF7,PCI-34051,0.001,Epigenetic regulation,0.8717948717948718
+MCF7,PCI-34051,0.01,Epigenetic regulation,0.9319371727748691
+MCF7,PCI-34051,0.1,Epigenetic regulation,0.9051383399209486
+MCF7,PCI-34051,1.0,Epigenetic regulation,0.9485294117647058
+MCF7,PD173074,0.001,Tyrosine kinase signaling,0.8994413407821229
+MCF7,PD173074,0.01,Tyrosine kinase signaling,0.9526315789473684
+MCF7,PD173074,0.1,Tyrosine kinase signaling,0.9041095890410958
+MCF7,PD173074,1.0,Tyrosine kinase signaling,0.8791208791208791
+MCF7,PD98059,0.001,Tyrosine kinase signaling,0.9116022099447514
+MCF7,PD98059,0.01,Tyrosine kinase signaling,0.8945454545454545
+MCF7,PD98059,0.1,Tyrosine kinase signaling,0.8902439024390244
+MCF7,PD98059,1.0,Tyrosine kinase signaling,0.9123222748815166
+MCF7,PF-3845,0.001,Metabolic regulation,0.8738738738738738
+MCF7,PF-3845,0.01,Metabolic regulation,0.9029126213592233
+MCF7,PF-3845,0.1,Metabolic regulation,0.8884462151394422
+MCF7,PF-3845,1.0,Metabolic regulation,0.9063829787234042
+MCF7,PF-573228,0.01,Focal adhesion signaling,0.8959537572254336
+MCF7,PF-573228,0.1,Focal adhesion signaling,0.9087719298245615
+MCF7,PF-573228,1.0,Focal adhesion signaling,0.8445945945945946
+MCF7,PFI-1,0.001,Epigenetic regulation,0.9166666666666666
+MCF7,PFI-1,0.01,Epigenetic regulation,0.9166666666666666
+MCF7,PFI-1,0.1,Epigenetic regulation,0.9105960264900662
+MCF7,PFI-1,1.0,Epigenetic regulation,0.7104622871046229
+MCF7,PHA-680632,0.001,Cell cycle regulation,0.9090909090909091
+MCF7,PHA-680632,0.01,Cell cycle regulation,0.851063829787234
+MCF7,PHA-680632,0.1,Cell cycle regulation,0.8823529411764706
+MCF7,PHA-680632,1.0,Cell cycle regulation,0.7945205479452054
+MCF7,PJ34,0.001,DNA damage & DNA repair,0.9170305676855895
+MCF7,PJ34,0.01,DNA damage & DNA repair,0.92
+MCF7,PJ34,0.1,DNA damage & DNA repair,0.8728813559322034
+MCF7,PJ34,1.0,DNA damage & DNA repair,0.8703703703703703
+MCF7,Panobinostat,0.001,Epigenetic regulation,0.5413533834586466
+MCF7,Panobinostat,0.01,Epigenetic regulation,0.03409090909090909
+MCF7,Panobinostat,0.1,Epigenetic regulation,0.003125
+MCF7,Panobinostat,1.0,Epigenetic regulation,0.0069124423963133645
+MCF7,Patupilone,0.01,Cell cycle regulation,0.7830188679245284
+MCF7,Patupilone,0.1,Cell cycle regulation,0.7642857142857142
+MCF7,Patupilone,1.0,Cell cycle regulation,0.7692307692307693
+MCF7,Pelitinib,0.001,Tyrosine kinase signaling,0.9148936170212766
+MCF7,Pelitinib,0.01,Tyrosine kinase signaling,0.9213973799126638
+MCF7,Pelitinib,0.1,Tyrosine kinase signaling,0.9148936170212766
+MCF7,Pelitinib,1.0,Tyrosine kinase signaling,0.8982035928143712
+MCF7,Pirarubicin,0.001,DNA damage & DNA repair,0.8583333333333333
+MCF7,Pirarubicin,0.01,DNA damage & DNA repair,0.9019607843137255
+MCF7,Pirarubicin,0.1,DNA damage & DNA repair,0.8439716312056738
+MCF7,Pracinostat,0.001,Epigenetic regulation,0.8820224719101124
+MCF7,Pracinostat,0.01,Epigenetic regulation,0.8659217877094972
+MCF7,Pracinostat,0.1,Epigenetic regulation,0.3771626297577855
+MCF7,Pracinostat,1.0,Epigenetic regulation,0.002570694087403599
+MCF7,Prednisone,0.001,Nuclear receptor signaling,0.8732394366197183
+MCF7,Prednisone,0.01,Nuclear receptor signaling,0.9065934065934066
+MCF7,Prednisone,0.1,Nuclear receptor signaling,0.926829268292683
+MCF7,Prednisone,1.0,Nuclear receptor signaling,0.893491124260355
+MCF7,Quercetin,0.001,Antioxidant,0.9041095890410958
+MCF7,Quercetin,0.01,Antioxidant,0.8956521739130435
+MCF7,Quercetin,0.1,Antioxidant,0.8895705521472392
+MCF7,Quercetin,1.0,Antioxidant,0.8613861386138614
+MCF7,Quisinostat,0.001,Epigenetic regulation,0.1223021582733813
+MCF7,Quisinostat,0.01,Epigenetic regulation,0.017543859649122806
+MCF7,Quisinostat,0.1,Epigenetic regulation,0.006920415224913495
+MCF7,Quisinostat,1.0,Epigenetic regulation,0.005154639175257732
+MCF7,RG108,0.001,Epigenetic regulation,0.8691588785046729
+MCF7,RG108,0.01,Epigenetic regulation,0.9034749034749034
+MCF7,RG108,0.1,Epigenetic regulation,0.9023569023569024
+MCF7,RG108,1.0,Epigenetic regulation,0.8861985472154964
+MCF7,Raltitrexed,0.001,DNA damage & DNA repair,0.8141592920353983
+MCF7,Raltitrexed,0.01,DNA damage & DNA repair,0.7985611510791367
+MCF7,Raltitrexed,0.1,DNA damage & DNA repair,0.7526315789473684
+MCF7,Raltitrexed,1.0,DNA damage & DNA repair,0.797752808988764
+MCF7,Ramelteon,0.001,Neuronal signaling,0.9013157894736842
+MCF7,Ramelteon,0.01,Neuronal signaling,0.9065420560747663
+MCF7,Ramelteon,0.1,Neuronal signaling,0.924
+MCF7,Ramelteon,1.0,Neuronal signaling,0.8694267515923567
+MCF7,Regorafenib,0.001,Tyrosine kinase signaling,0.9009009009009009
+MCF7,Regorafenib,0.01,Tyrosine kinase signaling,0.9191489361702128
+MCF7,Regorafenib,0.1,Tyrosine kinase signaling,0.9
+MCF7,Regorafenib,1.0,Tyrosine kinase signaling,0.9574468085106383
+MCF7,Resminostat,0.001,Epigenetic regulation,0.8691588785046729
+MCF7,Resminostat,0.01,Epigenetic regulation,0.9132231404958677
+MCF7,Resminostat,0.1,Epigenetic regulation,0.851063829787234
+MCF7,Resminostat,1.0,Epigenetic regulation,0.22093023255813954
+MCF7,Resveratrol,0.001,Epigenetic regulation,0.95
+MCF7,Resveratrol,0.01,Epigenetic regulation,0.9366197183098591
+MCF7,Resveratrol,0.1,Epigenetic regulation,0.87109375
+MCF7,Resveratrol,1.0,Epigenetic regulation,0.8898071625344353
+MCF7,Rigosertib,0.001,Tyrosine kinase signaling,0.8650793650793651
+MCF7,Rigosertib,0.01,Tyrosine kinase signaling,0.7828571428571428
+MCF7,Rigosertib,0.1,Tyrosine kinase signaling,0.8068965517241379
+MCF7,Roscovitine,0.001,Cell cycle regulation,0.8967391304347826
+MCF7,Roscovitine,0.01,Cell cycle regulation,0.8900523560209425
+MCF7,Roscovitine,0.1,Cell cycle regulation,0.8691588785046729
+MCF7,Roscovitine,1.0,Cell cycle regulation,0.89419795221843
+MCF7,Roxadustat,0.001,HIF signaling,0.9024390243902439
+MCF7,Roxadustat,0.01,HIF signaling,0.9012345679012346
+MCF7,Roxadustat,0.1,HIF signaling,0.9285714285714286
+MCF7,Roxadustat,1.0,HIF signaling,0.9088729016786571
+MCF7,Rucaparib,0.001,DNA damage & DNA repair,0.9
+MCF7,Rucaparib,0.01,DNA damage & DNA repair,0.9363636363636364
+MCF7,Rucaparib,0.1,DNA damage & DNA repair,0.8861788617886179
+MCF7,Rucaparib,1.0,DNA damage & DNA repair,0.8561872909698997
+MCF7,Ruxolitinib,0.001,JAK/STAT signaling,0.908256880733945
+MCF7,Ruxolitinib,0.01,JAK/STAT signaling,0.9470198675496688
+MCF7,Ruxolitinib,0.1,JAK/STAT signaling,0.8906882591093117
+MCF7,Ruxolitinib,1.0,JAK/STAT signaling,0.9104477611940298
+MCF7,S-Ruxolitinib,0.001,JAK/STAT signaling,0.8918918918918919
+MCF7,S-Ruxolitinib,0.01,JAK/STAT signaling,0.9254385964912281
+MCF7,S-Ruxolitinib,0.1,JAK/STAT signaling,0.9098591549295775
+MCF7,S-Ruxolitinib,1.0,JAK/STAT signaling,0.9063444108761329
+MCF7,S3I-201,0.001,JAK/STAT signaling,0.8977272727272727
+MCF7,S3I-201,0.01,JAK/STAT signaling,0.8578680203045685
+MCF7,S3I-201,0.1,JAK/STAT signaling,0.8860759493670886
+MCF7,S3I-201,1.0,JAK/STAT signaling,0.9008498583569405
+MCF7,SB431542,0.001,TGF/BMP signaling,0.9008264462809917
+MCF7,SB431542,0.01,TGF/BMP signaling,0.8881578947368421
+MCF7,SB431542,0.1,TGF/BMP signaling,0.8518518518518519
+MCF7,SB431542,1.0,TGF/BMP signaling,0.8905325443786982
+MCF7,SGI-1776,0.001,JAK/STAT signaling,0.9476439790575916
+MCF7,SGI-1776,0.01,JAK/STAT signaling,0.922077922077922
+MCF7,SGI-1776,0.1,JAK/STAT signaling,0.8782894736842105
+MCF7,SGI-1776,1.0,JAK/STAT signaling,0.8530805687203792
+MCF7,SL-327,0.001,Tyrosine kinase signaling,0.927710843373494
+MCF7,SL-327,0.01,Tyrosine kinase signaling,0.9090909090909091
+MCF7,SL-327,0.1,Tyrosine kinase signaling,0.8860294117647058
+MCF7,SL-327,1.0,Tyrosine kinase signaling,0.9104477611940298
+MCF7,SNS-314,0.001,Cell cycle regulation,0.7969924812030075
+MCF7,SNS-314,0.01,Cell cycle regulation,0.8181818181818182
+MCF7,SNS-314,0.1,Cell cycle regulation,0.7724550898203593
+MCF7,SNS-314,1.0,Cell cycle regulation,0.8019323671497585
+MCF7,SRT1720,0.001,Epigenetic regulation,0.8943089430894309
+MCF7,SRT1720,0.01,Epigenetic regulation,0.8827160493827161
+MCF7,SRT1720,0.1,Epigenetic regulation,0.8773946360153256
+MCF7,SRT1720,1.0,Epigenetic regulation,0.8820224719101124
+MCF7,SRT2104,0.001,Epigenetic regulation,0.9378531073446328
+MCF7,SRT2104,0.01,Epigenetic regulation,0.8968609865470852
+MCF7,SRT2104,0.1,Epigenetic regulation,0.8900255754475703
+MCF7,SRT2104,1.0,Epigenetic regulation,0.9138321995464853
+MCF7,SRT3025,0.001,Epigenetic regulation,0.89375
+MCF7,SRT3025,0.01,Epigenetic regulation,0.915
+MCF7,SRT3025,0.1,Epigenetic regulation,0.8935483870967742
+MCF7,SRT3025,1.0,Epigenetic regulation,0.9020100502512562
+MCF7,Selisistat,0.001,Epigenetic regulation,0.9171597633136095
+MCF7,Selisistat,0.01,Epigenetic regulation,0.9193548387096774
+MCF7,Selisistat,0.1,Epigenetic regulation,0.8940809968847352
+MCF7,Selisistat,1.0,Epigenetic regulation,0.8975609756097561
+MCF7,Sirtinol,0.001,Epigenetic regulation,0.8787878787878788
+MCF7,Sirtinol,0.01,Epigenetic regulation,0.8973214285714286
+MCF7,Sirtinol,0.1,Epigenetic regulation,0.903114186851211
+MCF7,Sirtinol,1.0,Epigenetic regulation,0.9131652661064426
+MCF7,Sodium,0.001,Epigenetic regulation,0.9175257731958762
+MCF7,Sodium,0.01,Epigenetic regulation,0.8577777777777778
+MCF7,Sodium,0.1,Epigenetic regulation,0.8993288590604027
+MCF7,Sodium,1.0,Epigenetic regulation,0.9221556886227545
+MCF7,Sorafenib,0.001,Tyrosine kinase signaling,0.8764044943820225
+MCF7,Sorafenib,0.01,Tyrosine kinase signaling,0.9112903225806451
+MCF7,Sorafenib,0.1,Tyrosine kinase signaling,0.8862745098039215
+MCF7,Sorafenib,1.0,Tyrosine kinase signaling,0.8382352941176471
+MCF7,Streptozotocin,0.001,DNA damage & DNA repair,0.8641975308641975
+MCF7,Streptozotocin,0.01,DNA damage & DNA repair,0.9109947643979057
+MCF7,Streptozotocin,0.1,DNA damage & DNA repair,0.914572864321608
+MCF7,Streptozotocin,1.0,DNA damage & DNA repair,0.889168765743073
+MCF7,TAK-901,0.001,Tyrosine kinase signaling,0.8064516129032258
+MCF7,TAK-901,0.01,Tyrosine kinase signaling,0.8655913978494624
+MCF7,TAK-901,0.1,Tyrosine kinase signaling,0.8538011695906432
+MCF7,TG101209,0.001,JAK/STAT signaling,0.905
+MCF7,TG101209,0.01,JAK/STAT signaling,0.8893805309734514
+MCF7,TG101209,0.1,JAK/STAT signaling,0.8905109489051095
+MCF7,TG101209,1.0,JAK/STAT signaling,0.7738095238095238
+MCF7,TGX-221,0.001,Tyrosine kinase signaling,0.9308176100628931
+MCF7,TGX-221,0.01,Tyrosine kinase signaling,0.8914728682170543
+MCF7,TGX-221,0.1,Tyrosine kinase signaling,0.9072164948453608
+MCF7,TGX-221,1.0,Tyrosine kinase signaling,0.8851351351351351
+MCF7,TMP195,0.001,Epigenetic regulation,0.8971428571428571
+MCF7,TMP195,0.01,Epigenetic regulation,0.8991596638655462
+MCF7,TMP195,0.1,Epigenetic regulation,0.8647058823529412
+MCF7,TMP195,1.0,Epigenetic regulation,0.8947368421052632
+MCF7,Tacedinaline,0.001,Epigenetic regulation,0.9446808510638298
+MCF7,Tacedinaline,0.01,Epigenetic regulation,0.8870292887029289
+MCF7,Tacedinaline,0.1,Epigenetic regulation,0.8816568047337278
+MCF7,Tacedinaline,1.0,Epigenetic regulation,0.6592039800995025
+MCF7,Tanespimycin,0.001,Protein folding & Protein degradation,0.8933333333333333
+MCF7,Tanespimycin,0.01,Protein folding & Protein degradation,0.7166666666666667
+MCF7,Tanespimycin,0.1,Protein folding & Protein degradation,0.6991869918699187
+MCF7,Tanespimycin,1.0,Protein folding & Protein degradation,0.5153374233128835
+MCF7,Tazemetostat,0.001,Epigenetic regulation,0.9123711340206185
+MCF7,Tazemetostat,0.01,Epigenetic regulation,0.9271844660194175
+MCF7,Tazemetostat,0.1,Epigenetic regulation,0.8888888888888888
+MCF7,Tazemetostat,1.0,Epigenetic regulation,0.9298245614035088
+MCF7,Temsirolimus,0.01,Tyrosine kinase signaling,0.9162011173184358
+MCF7,Temsirolimus,0.1,Tyrosine kinase signaling,0.8333333333333334
+MCF7,Temsirolimus,1.0,Tyrosine kinase signaling,0.943502824858757
+MCF7,Thalidomide,0.001,Protein folding & Protein degradation,0.9153846153846154
+MCF7,Thalidomide,0.01,Protein folding & Protein degradation,0.915
+MCF7,Thalidomide,0.1,Protein folding & Protein degradation,0.884375
+MCF7,Thalidomide,1.0,Protein folding & Protein degradation,0.867816091954023
+MCF7,Thiotepa,0.001,DNA damage & DNA repair,0.8734939759036144
+MCF7,Thiotepa,0.01,DNA damage & DNA repair,0.9151515151515152
+MCF7,Thiotepa,0.1,DNA damage & DNA repair,0.861244019138756
+MCF7,Thiotepa,1.0,DNA damage & DNA repair,0.8987341772151899
+MCF7,Tie2,0.001,Tyrosine kinase signaling,0.9281437125748503
+MCF7,Tie2,0.01,Tyrosine kinase signaling,0.9152542372881356
+MCF7,Tie2,0.1,Tyrosine kinase signaling,0.8540540540540541
+MCF7,Tie2,1.0,Tyrosine kinase signaling,0.9027777777777778
+MCF7,Tofacitinib,0.001,JAK/STAT signaling,0.9098712446351931
+MCF7,Tofacitinib,0.01,JAK/STAT signaling,0.8985507246376812
+MCF7,Tofacitinib,0.1,JAK/STAT signaling,0.9216867469879518
+MCF7,Tofacitinib,1.0,JAK/STAT signaling,0.8920308483290489
+MCF7,Toremifene,0.001,Nuclear receptor signaling,0.8924731182795699
+MCF7,Toremifene,0.01,Nuclear receptor signaling,0.8857142857142857
+MCF7,Toremifene,0.1,Nuclear receptor signaling,0.9060150375939849
+MCF7,Toremifene,1.0,Nuclear receptor signaling,0.9107981220657277
+MCF7,Tozasertib,0.001,Cell cycle regulation,0.91875
+MCF7,Tozasertib,0.01,Cell cycle regulation,0.8117647058823529
+MCF7,Tozasertib,0.1,Cell cycle regulation,0.8373983739837398
+MCF7,Tozasertib,1.0,Cell cycle regulation,0.8365019011406845
+MCF7,Trametinib,0.001,Tyrosine kinase signaling,0.8181818181818182
+MCF7,Trametinib,0.01,Tyrosine kinase signaling,0.903954802259887
+MCF7,Trametinib,0.1,Tyrosine kinase signaling,0.9201388888888888
+MCF7,Trametinib,1.0,Tyrosine kinase signaling,0.8703703703703703
+MCF7,Tranylcypromine,0.001,Neuronal signaling,0.9289099526066351
+MCF7,Tranylcypromine,0.01,Neuronal signaling,0.8823529411764706
+MCF7,Tranylcypromine,0.1,Neuronal signaling,0.8888888888888888
+MCF7,Tranylcypromine,1.0,Neuronal signaling,0.8721804511278195
+MCF7,Triamcinolone,0.001,Nuclear receptor signaling,0.8765432098765432
+MCF7,Triamcinolone,0.01,Nuclear receptor signaling,0.875
+MCF7,Triamcinolone,0.1,Nuclear receptor signaling,0.8921933085501859
+MCF7,Triamcinolone,1.0,Nuclear receptor signaling,0.9207920792079208
+MCF7,Trichostatin,0.001,Epigenetic regulation,0.8767123287671232
+MCF7,Trichostatin,0.01,Epigenetic regulation,0.9053497942386831
+MCF7,Trichostatin,0.1,Epigenetic regulation,0.6766917293233082
+MCF7,Trichostatin,1.0,Epigenetic regulation,0.006688963210702341
+MCF7,Tubastatin,0.001,Epigenetic regulation,0.8823529411764706
+MCF7,Tubastatin,0.01,Epigenetic regulation,0.8861788617886179
+MCF7,Tubastatin,0.1,Epigenetic regulation,0.9019607843137255
+MCF7,Tubastatin,1.0,Epigenetic regulation,0.8812664907651715
+MCF7,Tucidinostat,0.001,Epigenetic regulation,0.8851351351351351
+MCF7,Tucidinostat,0.01,Epigenetic regulation,0.9411764705882353
+MCF7,Tucidinostat,0.1,Epigenetic regulation,0.875
+MCF7,Tucidinostat,1.0,Epigenetic regulation,0.7581227436823105
+MCF7,UNC0379,0.001,Epigenetic regulation,0.9248826291079812
+MCF7,UNC0379,0.01,Epigenetic regulation,0.9045454545454545
+MCF7,UNC0379,0.1,Epigenetic regulation,0.9015384615384615
+MCF7,UNC0379,1.0,Epigenetic regulation,0.7540106951871658
+MCF7,UNC0631,0.001,Epigenetic regulation,0.9147982062780269
+MCF7,UNC0631,0.01,Epigenetic regulation,0.8983957219251337
+MCF7,UNC0631,0.1,Epigenetic regulation,0.8949044585987261
+MCF7,UNC0631,1.0,Epigenetic regulation,0.905852417302799
+MCF7,UNC1999,0.001,Epigenetic regulation,0.8875739644970414
+MCF7,UNC1999,0.01,Epigenetic regulation,0.898989898989899
+MCF7,UNC1999,0.1,Epigenetic regulation,0.9116022099447514
+MCF7,UNC1999,1.0,Epigenetic regulation,0.8790931989924433
+MCF7,Valproic,0.001,Epigenetic regulation,0.8958333333333334
+MCF7,Valproic,0.01,Epigenetic regulation,0.8661710037174721
+MCF7,Valproic,0.1,Epigenetic regulation,0.8821548821548821
+MCF7,Valproic,1.0,Epigenetic regulation,0.8733766233766234
+MCF7,Vandetanib,0.001,Tyrosine kinase signaling,0.916083916083916
+MCF7,Vandetanib,0.01,Tyrosine kinase signaling,0.9074889867841409
+MCF7,Vandetanib,0.1,Tyrosine kinase signaling,0.8797250859106529
+MCF7,Vandetanib,1.0,Tyrosine kinase signaling,0.7785714285714286
+MCF7,Veliparib,0.001,DNA damage & DNA repair,0.8775510204081632
+MCF7,Veliparib,0.01,DNA damage & DNA repair,0.8916256157635468
+MCF7,Veliparib,0.1,DNA damage & DNA repair,0.8755186721991701
+MCF7,Veliparib,1.0,DNA damage & DNA repair,0.8646288209606987
+MCF7,WHI-P154,0.001,JAK/STAT signaling,0.8917525773195877
+MCF7,WHI-P154,0.01,JAK/STAT signaling,0.9083665338645418
+MCF7,WHI-P154,0.1,JAK/STAT signaling,0.8566775244299675
+MCF7,WHI-P154,1.0,JAK/STAT signaling,0.892128279883382
+MCF7,WP1066,0.001,JAK/STAT signaling,0.9099099099099099
+MCF7,WP1066,0.01,JAK/STAT signaling,0.9036144578313253
+MCF7,WP1066,0.1,JAK/STAT signaling,0.9018987341772152
+MCF7,WP1066,1.0,JAK/STAT signaling,0.9002695417789758
+MCF7,XAV-939,0.01,TGF/BMP signaling,0.9184549356223176
+MCF7,XAV-939,0.1,TGF/BMP signaling,0.8836477987421384
+MCF7,XAV-939,1.0,TGF/BMP signaling,0.8875739644970414
+MCF7,ZM,0.001,Cell cycle regulation,0.9173553719008265
+MCF7,ZM,0.01,Cell cycle regulation,0.9069767441860465
+MCF7,ZM,0.1,Cell cycle regulation,0.8457943925233645
+MCF7,ZM,1.0,Cell cycle regulation,0.8611111111111112
+MCF7,Zileuton,0.001,Metabolic regulation,0.8910256410256411
+MCF7,Zileuton,0.01,Metabolic regulation,0.8869565217391304
+MCF7,Zileuton,0.1,Metabolic regulation,0.9078947368421053
+MCF7,Zileuton,1.0,Metabolic regulation,0.908256880733945

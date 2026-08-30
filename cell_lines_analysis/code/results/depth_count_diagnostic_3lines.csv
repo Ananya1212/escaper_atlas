@@ -1,0 +1,4 @@
+line,n_esc,n_resp,median_counts_escaper,median_counts_responder,ratio
+A549,71354,13070,1301,1081,1.204
+K562,75330,10510,1015,958,1.059
+MCF7,143392,27980,2678,1459,1.836
